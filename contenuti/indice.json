@@ -1,191 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-11-20-21ef9884",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Kiev attacca Putin, Trump si collega con i Volenterosi",
-   "summary": "Kiev accusa Putin di essere un terrorista, mentre Trump e i Volenterosi discutono l'aiuto all'Ucraina e la possibilità di un dialogo con la Russia.",
-   "date": "2026-11-20",
-   "ref": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTXZCWmFlQl9IM1FsQXdzZWJaNlNnLUNza1NTSFlnRlF4RUdxeHd0WlpmYmEycUhycXp4QVpfejU0UVJLRW5OaEZJQVBKblhfMUo4UjFpZ3VUNDk5NGZsYlFFdjZmWm9FSERVVFNxNTBra1dWNkFNR21ZQ1Y3SU0zaGl5MS1rVXNrRF8wa251WHFzbko2NlBLZ3NVc1c4T2NocVJBYXQ1TVlaQXhKOUJXVEsyY3B0VGszR1VWaDEycFNyZ09XV2g4UUR0NDBmWjB4Y2FJT0RpZDVBTUozNE9rUHdHTnVQOVZkeG1IR3NB0gHzAUFVX3lxTE1ldkVlSEZxWTlmdWdNd2lPRGdiS3ZNTEx3X3ZzU0lZZDJpc2hQZmRVc3ZLS01TUTczTWlneWlvQ2hUVjlkVGpUNzdZRHN5cEN4TXlkOF9QMHBtTHh4ME9ObTNBUUNRemVXY2JZRzREVHBjMkFiTGNscnNyVy12YWxmRU9QNzk3QmhydUJxRTNBVjRxVkZRYmExcG1iUFFnc2YxSU5mNDZpZVh5Y3RBSk8tSGpLVVlsQ2ttZzVHSTBzWGZYZFJ0OWZYS190Z3F0cmNRdUphMVVIVFpHWk5yYklNek9IQ3o0dVN4dVZuTGN6cFphQQ?oc=5",
-   "headline": "Guerra Ucraina-Russia, le notizie in diretta | Kiev, duro attacco a Putin: «Va trattato da terrorista». I media: Trump dall'Air Force One si è collegato con i Volenterosi a Berlino. «Perché date altri miliardi di aiuto a Kiev?»",
-   "srcs": [
-    "Corriere della Sera",
-    "la Repubblica"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-20/n-2026-11-20-21ef9884.json"
-  },
-  {
-   "id": "n-2026-11-20-d69013e9",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Droni all’aeroporto di Genova: chiusura per due ore",
-   "summary": "Un allarme per la presenza di droni ha chiuso l’aeroporto di Genova per due ore, scatenando un’ondata di preoccupazione per la sicurezza aerea.",
-   "date": "2026-11-20",
-   "ref": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRDdWSE9iWE1zV3JWaU5kOHR5dzE1WnFDN1VnNXNoSm9UNFUzNmtPNVhBQ1RMUmhMMndqcU04SVFmZnI2UlVhMFY2eTZFUXo3NFZfMkZyNVRqM2k1aTkza3Z5Mk1TOG9HUGQ2NXoxclRHbHhpR1N5T0w4cHhrWU13T1lRTjVyUVBJcEpOdlFoR2tHRlNEUkFKT3RMcFBTUGQ4dHh1eDZDeUVLSjB0OWFDUHotcXR3akpiMXh4NmpFS2d2OWtFNzZHd0dCaDVzTHJQNGc1NnlaTVc2d3Fl0gHiAUFVX3lxTE1xM3Z3WHBVYzZ4Y21tNDUwazlQM19fZDZLblZlY0pPQ25aajc1NTVfS0dHZUxGQ0FDUm8zWVg1ZXBRbDJWa0xSWFVCWHVXVlpyX2NNaFdWQmx3b29PNUswbmhfOVlPbzg3TzhhRU04OElET3JTYTRlUV9Kb0N4QXVNRVFncHVvLUc1d0p3ZjlYMUZHTkFjcVYtVDRzQ0dxZlE2bFdUYzRkNjQyRXBZVVZ0anpENnEyeVVHdDdyMHY2YjZsakNZcGppZk56UWRXZHVnaTVTUl94MzNXX3J1QWtzeXc?oc=5",
-   "headline": "Genova, droni nei pressi dell’aeroporto: stop ai voli per due ore",
-   "srcs": [
-    "RaiNews",
-    "Sky TG24"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-20/n-2026-11-20-d69013e9.json"
-  },
-  {
-   "id": "n-2026-11-20-2b0ccec5",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Quando l'AI e un videogioco scatenano la speculazione globale",
-   "summary": "Anthropic e GTA VI sono diventati i protagonisti di un evento globale che ha messo in discussione l'economia, la tecnologia e il futuro dei media.",
-   "date": "2026-11-20",
-   "ref": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNWWdudHhvN3IzX1lGZVRHZ0FUZXlLSDB6UEwzbkUwWDNiWGFjT0NEQ1JRYlJHaGNBQUx6TGlwaElDNmxCajJPY1duVTFXb2FhTlB4QTQzc0RaMWpzLUp2UTdNLUdsM19ocTY4NW1DTjhLcXdqMDM4dmJXc0V2eHFQV1BoaGhEYm43RTY5Vlh1bV9nWjN1YUlpWjloQjJPd3NqN1Z0WGZyWldYcmhqYk5qa2VzTUdZeDFJSjhuQ2tITEFTSHNjc01tNHRSNjBVakN0enFNZE9HQWJ5cEpLanRuM2s5ODNPM3IycjMyVmpfUVBOUXN3ZUxwOTYwcWZvc01MNk9GaFJtLXpwOWtaQ3NPQUw1YXNGMFlYcy1BbjZUajR2OU4yTzgzaW5kS2VyUEs4VzZzMTVRbzQtZ1V2VUVCY1I5YzIxNGszcEUw0gHQAkFVX3lxTE9vaWxvZWc0aVF0blI2eUt3ZmNjYXNJTkhQQVpycjh4b1NEVXUxcE8zTW83NkJWdnZIVmJvNjVoZV9EYjh0VkhndEZkY3lyemdLdmVnV1ZCT2dQWWNRYkFoQ2EzYmktc3B4VmlQbVpOblRDQVVvaTFGS2ZHY05pd09UbVgzUGtzQ1Z1M1RHWVZCeVo0WTUtdGZIY0FWb1NxQk9vR0k1NlRsQ0o2ZVhCYXZGc1Q2dGMwbHVrSUFHamdzSnUzamFVUlRHTDJlb3Bpd2JrQUF6UkdVdXJpWUJfbHRCR1dmd01BSENLdENBMFZEU0FpNnZYenFUdFNCaklxeXppSnctZzE0S2JmRnVXZW1Na2FyRjBhZjBHWUljaGp4ZVVpTTJNcEIwSldGRHBsRndpQm80Ui1LeEVFOTdtMTJDaUF3cW1BeVRPMDVHZExLbw?oc=5",
-   "headline": "Anthropic e Gta VI, il doppio lancio dei record: perché l'economia globale guarda alle sorti dell'Ai e di un videogioco (e quali sono i rischi)",
-   "srcs": [
-    "Corriere della Sera",
-    "Sky TG24"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-20/n-2026-11-20-2b0ccec5.json"
-  },
-  {
-   "id": "n-2026-11-21-0cf2f78e",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Mps e Intesa Sanpaolo: un accordo e una protesta",
-   "summary": "Un accordo tra due banche italiane è andato a finire in una protesta e una dimissione, per un prezzo che non convince tutti.",
-   "date": "2026-11-21",
-   "ref": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRkJZOTJTR2hrcEc5Q283RE95YUhyMVE5UXZlVWNtQzM0SFNuazZOYjZFSG4zX1BoQ1E3dUNIVlUyNVpGRXVVbWRnVk5VWmEteEZjVDRjZ2ZwZDNWWkMySWtma3RrUE1xRzZocDllNjY5b1hFcEZrUnpDRkNEbWdiaTRYSmNaSlFYcjF3ZFU1aHBWbWJT?oc=5",
-   "headline": "Mps: il prezzo di Intesa Sanpaolo è giusto. Ma Passera protesta e si dimette",
-   "srcs": [
-    "la Repubblica",
-    "Il Sole 24 ORE"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-21/n-2026-11-21-0cf2f78e.json"
-  },
-  {
-   "id": "n-2026-11-21-130179d7",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Black Friday 2026: Quando e perché si compra tanto",
-   "summary": "Il Black Friday 2026 è iniziato e si tratta di una grande promozione online, ma non è solo un evento commerciale: ha radici storiche e influenze economiche.",
-   "date": "2026-11-21",
-   "ref": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeHo2M1NCVE0tTDBaTDNaRUlERnotX1gxLUNVWHBTY3o1Skg4R2tVNWpqUTk0ME9HeE16Z01UaDhra0M2R2ZzejFIaUI0LU1mSkFCUm5lYWxxV1BJeENva0M0NG41RXJBb1FNRVVLTWI1R1lsTFBLNGZNclMwTEFtZUxNa1dWWVg3WEtJNkNIZ2NPV1l0d2hFNkJpeUtDMk1RZ3N2WWcwbnlobWtMTXV0ZDBQYUdFYVpCV05aZExYNXVIVkx4djQyMjFLX0ZZVzBrODhqWDZR0gHbAUFVX3lxTFBObEtWcU94dU9SV2JFSDJHakItVnVNdVNwZHZ1R085R2dMVGJDTV9qYVdjSGU0VFR2a1k0ZmRqZTFjb05hTnhQYXlPOTV6Vkx1Ujc3MWdQNExxdnVWVnpHalBzakFYU3BKeE1sR2Nta2poVmJwcDgwRUlrS05FQWM4LXRWVWljSTVIRnlySWpsc2NTMWMyUnlkbW5PNUJuOWMzV0ZxN1AwU1U2aUxyWENlUHZzX2RrbGpvNUVRTndEZ0VkajVvLXExaS1LajZBcWRqUWxmVGlFNmdNNA?oc=5",
-   "headline": "È iniziato il Black Friday Amazon 2026, quando finisce e cosa conviene comprare",
-   "srcs": [
-    "Idealista",
-    "www.altroconsumo.it"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-21/n-2026-11-21-130179d7.json"
-  },
-  {
-   "id": "n-2026-11-22-aa160b9a",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Nave russa attaccata nel Baltico: tensione in Ucraina-Russia",
-   "summary": "Una nave russa è stata colpita da droni nel Golfo di Finlandia, mentre un cargo russo è stato attaccato nel Mar Nero, segnando un nuovo episodio di tensione nel conflitto tra Russia e Ucraina.",
-   "date": "2026-11-22",
-   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1g1SjhmTU1QUG9sUW1kV2JSdWdyVjdsVmRsVGoxS0g4NEpjNmVvVDItdWt5MG5YejB4V1ZNT3U3a05VYVRjRThKOVU2T243bWtpaGFsb3pod3RZVm9YMUppQ1YzUlRIcUtLdDQ4ZV9lQXQ2al9jZ0ZJOGczdjZQUG9ia2dIRGtN?oc=5",
-   "headline": "Mosca: Nave cargo russa attaccata. In Mar Nero colpita nave di Kiev",
-   "srcs": [
-    "Sky TG24",
-    "ANSA",
-    "Euronews.com"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-22/n-2026-11-22-aa160b9a.json"
-  },
-  {
-   "id": "n-2026-11-22-3295d291",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "L'AI ha risolto l'ipotesi di Riemann?",
-   "summary": "Un matematico ha annunciato di aver dimostrato l'ipotesi di Riemann grazie a un modello di intelligenza artificiale, un risultato che potrebbe cambiare la matematica.",
-   "date": "2026-11-22",
-   "ref": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOM1VLUXhMUVhQTkFwMEJ5aWFCbEktTGhodDZDZnVWVldhQ2ZDc3Eybm1ZUzdaeTZxR1dadHhCZWY4RGVjV082Qk5xRWhIMWNvWm5zY2hYRXNlbHJZakVVRFBCVXhZa093MzY3M3lRZ0QyNnMwZkNROF9WYVY1RFpSakZKU252OUdHdzN3dFkzWGtyV3ZxSGs2dy1FQ0hYcEVkWC1RemNYNzA2Rk1BRDNDTnF4djNVaEt4MTJNcGF1ZjQ3U0RyWmpzX2ZULWpsUFlDNU0xeER3Y0U3S25tV0ZyN3Nuck51aWFLWktFZXlwM0N3Rk5fZnVuVklDZkZmVFZaVWZKWnV5b3pBVUY0ZERMV3BfeTNucVJOTTc5VFVkVzZRdWlkcUgwMEVtS3REdUJn0gG2AkFVX3lxTE11amZRbWtlMFdSOGNBRFBQdUFPbHd6M1Jib29Zb3BJcEhTQWVvZlNfZVR0OVNqZzE5SDJiYVdWTTZJZ2k2NldGdWJSdEtMdzU5aHJTNXR5Qk5USUF0OU1ZQnhjVmFjcklCZi1yS2MzcElWajJ3a1Y1Vms4THlXR2pDcTBGMHFTdms4N1dRSnc2TU9KSEJ1VElSRlZmSVFDZjV5aDFOb3hBZFZOV0FiRHZzSXRLcmc2dWFtbm01c2lwcWd4cEtkS3ZlVFRQT2U2d0Zldncyb1BKemR3YVh4NWYzZXUxZ3g5NnZjRWZjdVNDa2dFQUpmZFRpa0pZb1JPcV9sZTdPQUxIY05ZQmRhQ1o0Q25QWno3aWRkSEZZdDZpVDZOOEN2b1E0bFZaQTI4cnpybFB4S0E?oc=5",
-   "headline": "Uno scienziato dice con l'AI di Anthropic ha dimostrato l'ipotesi di Riemann, «il sacro Graal della matematica»",
-   "srcs": [
-    "Corriere della Sera",
-    "Il Sole 24 ORE"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-22/n-2026-11-22-3295d291.json"
-  },
-  {
-   "id": "n-2026-11-22-84b17f18",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Trump minaccia tasse pesanti per data center fuori dagli Usa",
-   "summary": "Trump ha annunciato di tassare pesantemente le aziende che costruiscono data center all'estero per proteggere l'industria americana.",
-   "date": "2026-11-22",
-   "ref": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQem4zc21UdUJLSlJ4SzM3UDJnWXJzazVoZjIzcmd6SkVLRGhfNFhXb0NEdWNKY01laUJYY0w3UmJiU0tHV0FETEpGVEFERFBwVGN6NGMyMDRzQ3kxWld5UnNjcHBrb3NXNkJwY3k5VDBvaGV6SlJZRGRnc1ktdi1MeEw5b3FvWWhjd1M3M3htLUhvTkk2TWI5OGhOTVZ5MW5FSUVKR3hEcmd2UXlx?oc=5",
-   "headline": "Trump: «Tasseremo molto» le aziende se costruiscono data center fuori dagli Usa",
-   "srcs": [
-    "Il Sole 24 ORE",
-    "ANSA"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-22/n-2026-11-22-84b17f18.json"
-  },
-  {
-   "id": "n-2026-11-22-37fdb2a0",
-   "kind": "passione",
-   "mode": "scoperta",
-   "title": "La magia delle parole: imparare la retorica",
-   "summary": "La retorica è l'arte di usare le parole per convincere, e impararla ti aiuta a parlare meglio e a capire chi ti cerca di convincere.",
-   "date": "2026-11-22",
-   "ref": "topic:retorica:2026-11-22",
-   "headline": null,
-   "srcs": [],
-   "topic": "retorica",
-   "chapters": 4,
-   "file": "contenuti/2026-11-22/n-2026-11-22-37fdb2a0.json"
-  },
-  {
-   "id": "n-2026-11-23-eac4ad6b",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Greta Thunberg e la crisi dell'ambientalismo",
-   "summary": "Greta Thunberg, simbolo del movimento climatico, ha scatenato una discussione su come l'ambientalismo si confronta con le sue stesse idee.",
-   "date": "2026-11-23",
-   "ref": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZkdHcmd0RVVoODI2M0V6YmhTaGtia3VvWHJJM1lTUTNIa1hPNGxOMHBCaUZySnVkaUdmN2tmQkhRVDY0Nldxb295TVlOYlZqNWNMZlNsTGxha0k4ZkoyYUlEdWdGQ0JIcVNnTTExdUJZdFl3NElFQ0xzUU4xNWRlRVNCMGZUWUlDUllQMXQ1bFQ0WktQd1FnQWlleGFXVXZ0N241S2tGMHJIdTlkTnJlcFp1U2pUR3czV0VCOE1FQ3VIWXdBZnFBbUNCLTAtekVsWmI5UF9WMUY4YUZ5SVUya2NrTHJlUEFfNS1WRUhzRGg0RjExVlM2TEFxUTIwWGY4Yk1CdVV2M3JUaUE?oc=5",
-   "headline": "Greta Thunberg voleva salvare il pianeta, invece ha insegnato all’ambientalismo a diffidare di ciò che potrebbe salvarlo",
-   "srcs": [
-    "Il Foglio",
-    "RaiNews"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-23/n-2026-11-23-eac4ad6b.json"
-  },
-  {
-   "id": "n-2026-11-23-41491e2f",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "L'ipotesi di Riemann e l'intelligenza artificiale",
-   "summary": "Un'intelligenza artificiale ha potuto dimostrare un problema matematico secolare: l'ipotesi di Riemann.",
-   "date": "2026-11-23",
-   "ref": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbmUxZHd1SFpsX2laLVRqRUlaOXdDdGc3VHhFaFQwaG5PbkFJSE1nSmM1bDVZY3dEQzAyMlBBT3dBTElOVUJfaHY2dGo1Y19aTlVxbURKQ0M3RXFMWXd6WVJrTTcyeWE1dXZoSjhQamszdl80VEs5V214YmZjTXdycWdjbHVfQVU?oc=5",
-   "headline": "Claude sfida la matematica: dimostrata l’«ipotesi di Riemann»",
-   "srcs": [
-    "il manifesto",
-    "Corriere della Sera"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-23/n-2026-11-23-41491e2f.json"
-  },
-  {
    "id": "n-2026-11-24-7c111b2e",
    "kind": "notizia",
    "mode": "full",
@@ -748,8 +563,59 @@
    "topic": null,
    "chapters": 7,
    "file": "contenuti/2026-11-30/n-2026-11-30-55c4f055.json"
+  },
+  {
+   "id": "n-2026-12-04-a42c08f9",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Eisenkot e il Libano: una crisi di governo e tensioni",
+   "summary": "Eisenkot ha abbandonato Bennett per formare un nuovo governo, mentre in Libano si scatenano proteste e tensioni tra le forze politiche.",
+   "date": "2026-12-04",
+   "ref": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZFl5NTZESlctYl9UcGE2U0E0aTJHNThJdmt0SDZNWG44Z2ZvRjV1azYtaXl1eHVLc0d0N0JoTjJnSVc4S01UZFhCU25iTHgyYTR0QjQ5N21CSkgzeWlOQnpjdjE5Tk5oQTFIV2JQcTktQWVWNzhDUjF1RkxudWdUV2w1NEdqRFpTS2F2LWRvd2gwYThUNkVMWFI2VHlCT05Hb1pjV0VQWE1wTXd5Z0N6dDFWcWYtSXlkd3V1NldGeUJSWHZqWkZUVjhaNjNNRXY2MURmMnZ5XzBlUnNHMS0wSTdoZzl1djdWellZNVBES0ZEYU1QaTVGS2NQX2tXWXFjZjB3bXpHLWdpY29IQ3ZDUmtCQTNrYklqdFdXT0ZPV21Vd9IBpwJBVV95cUxPaldST0NWLTlHRmRwb0tmRjRSZUt2ZHFobnh6MDBZSUdBMDRINVFMdVJmcnhrYTNNTDUyaUM4R1M1OXV6UFZLVkxlZFV4M1FZQkQzak1IRll0M0diT0NqcjZ6SWFNT0dfcnNxXzBrbnUxWHFuNkpPWVpRTzhEeXg2Nkotam1sTTNNYWRzcDJrTFQ0MWpNZUdEa2VhZzRSR2l5eWQ5em5SNkxGM2tLbDh6Y2puZFNJLV9KdnA0MFR0cGtwYTkwVWowQzVNdzZUaHVVVTZnaWZDYUp6TmZZQjdRc0tYNW9McWpTcXpJTjVJZHVBY2VhVVlsQ2ZfWGxhTHJQdGdfQkxQU0pIQzBwOVF5S044R3F5QzZiN2NWMTMzR2NPQ1VBam1Z?oc=5",
+   "headline": "Eisenkot serra le fila per il nuovo governo, Bennett scaricato dai suoi deputati - Libano: tre soldati feriti durante proteste a Beirut",
+   "srcs": [
+    "RaiNews",
+    "Il Post"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-04/n-2026-12-04-a42c08f9.json"
+  },
+  {
+   "id": "n-2026-12-04-847bda3d",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Scuole chiuse a dicembre 2026: quando si fermano le lezioni",
+   "summary": "Le scuole chiudono a dicembre 2026 per il ponte dell'Immacolata, gli scioperi e le vacanze di Natale, con date diverse per regione.",
+   "date": "2026-12-04",
+   "ref": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbUxmaE5Ieno1bExsNklHRlJrLXFiN3JjdU5QWlVROXlYaUtFR1VKaDRRakZxMEV5eVAwRm5odUtfbHN6LUZQWVNuSFdTZ29OOE15bHpYNG9oTjlJdlhNZ0RPb3BydFNST0podTM2ek1GQmgtTUpSUDVBcU1EcnhXakRmQzl0dVpCY3ltVkZKanpzaEJpYjVlXzhHUDV6b1ZVVEF0bU0xUWo4dUFVMVVERFVwVjFZclQ3VUJyTnlWbDU5aGhQdGJiTWRRMGxBQknSAdQBQVVfeXFMUDhrMTNCZUdLd2pycVc3akRfcFBCWkNRcWdrV0RwSXByODFWSFRQTW1WeUFkMlV1bjBod25ySEhXaU9QelZlNWFPWk1JYUlnQldYcWdaLTFDTmQ3bkdIbEpKQ3U2U1o5anhaLTlOaU1DQkU2MnhfMW8xbzB6aHV0NXJDOXFRYkNjdGZ3NUYxRlY5WDQ5Z2hJb3k5Y3ZjMTZlb1EwZXRoTVNPOFA2Y2xHeDVCWjRJQ2JBeEtKd2Vuc2VpOEFmSlhxcElpYlVEVzRxTmc3VDQ?oc=5",
+   "headline": "Scuole chiuse dicembre 2026: date di scioperi, ponte dell'Immacolata e vacanze di Natale. Il calendario",
+   "srcs": [
+    "Il Messaggero",
+    "Virgilio Sapere"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-04/n-2026-12-04-847bda3d.json"
+  },
+  {
+   "id": "n-2026-12-04-49a85f34",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Le tedesche dominano il mercato delle auto diesel in Italia",
+   "summary": "Le auto tedesche occupano la maggior parte della classifica delle vetture diesel più vendute in Italia nel dicembre 2026.",
+   "date": "2026-12-04",
+   "ref": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV1hKdkdsYlVRbDYwbm9QbzdDU0lMVUY2STlYZjdfTzJCSVBuUENqeVhNSG05c2QyTkhqbmlGVDFGX0RWdm1hb3NmVVZTYzBuMmd0dHJWT0FRSVlhQ0VoczNvZFU3SjltdVczQUl6Rnh3bFBpQnFjM1UyX2tXTGM3ak1pR2pzcklsVjNzWUtfOXo3bzVxQk05b2dITURXajBTYm1kcnM4LVAzWWlOcl9EWTlR?oc=5",
+   "headline": "Le tedesche dominano la Top 10 delle auto diesel più vendute in Italia: non hanno rivali",
+   "srcs": [
+    "Virgilio",
+    "la Repubblica"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-04/n-2026-12-04-49a85f34.json"
   }
  ],
- "aggiornato": "2026-11-30T06:56:49.802138+00:00",
+ "aggiornato": "2026-12-04T13:35:52.780717+00:00",
  "modello": "qwen3:8b"
 }
