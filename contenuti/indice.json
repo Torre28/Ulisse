@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-11-24-7c111b2e",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "La guerra al largo dello Stretto di Hormuz",
-   "summary": "Tre petroliere sono esplose nello Stretto di Hormuz, mentre Teheran abbatte un drone Usa, segnando un nuovo episodio di tensione tra Iran, Usa e Israele.",
-   "date": "2026-11-24",
-   "ref": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMjlmbEhNNldjQmJETm1yaHVWT3EwRWlBdE9mUGVrcEpXQktaTkRWVXB6Qy1sZ1k3cHc0eU9uMlE2VmtQWmNCQ3RGbzJGME9tYXAtOUx4X2toekpDVUFGSFhCOXF6QTU5LWJ6UXNaM3REdXZySFJ1cDIxU09BSzZ0UUNWLXBKdkJEREZJS0syUTM3VXJWdUx4ZGN1eHVqUF9ESEptam42d1VDTzNiMGFqQzRn?oc=5",
-   "headline": "Iran, tre petroliere in fiamme nello Stretto di Hormuz | Teheran abbatte drone Usa",
-   "srcs": [
-    "Tgcom24",
-    "Sky TG24"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-24/n-2026-11-24-7c111b2e.json"
-  },
-  {
-   "id": "n-2026-11-24-2e415871",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Delitto del trapano: dopo 31 anni, la verità arriva",
-   "summary": "Dopo 31 anni, un uomo è stato condannato per l'omicidio di Luigia Borrelli grazie all'analisi del Dna.",
-   "date": "2026-11-24",
-   "ref": "https://www.ansa.it/sito/notizie/cronaca/2026/11/23/delitto-del-trapano-a-genova-carrozziere-condannato-a-30-anni_99601785-2511-4b8f-9944-35f6580afbc2.html",
-   "headline": "Delitto del trapano, dopo 31 anni arriva una condanna grazie al Dna",
-   "srcs": [
-    "la Repubblica",
-    "Primocanale"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-24/n-2026-11-24-2e415871.json"
-  },
-  {
-   "id": "n-2026-11-24-918d52ef",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Il Ponte sullo Stretto e i miliardi del Pil",
-   "summary": "Il Ponte sullo Stretto potrebbe generare 146 miliardi di Pil in 30 anni, un numero enorme che spinge a chiedersi se valga la pena costruirlo.",
-   "date": "2026-11-24",
-   "ref": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON0hIdXpBN1dZWm9VbnZJMHpfcXpGQWl2c2xWd2JnZGt3dFZyNjd0T2ZTZzNhanFJZXA1c0VrTlNxaUxSeEt5VFo2T0xIQk5zdE9ZdnRSVkVrS0ZoVTFpeXdEVHFVcDZSbjdMLU9GdUxnaWNLNVZRNjJzM25SNmp0YXQ5MDcxTEotWV82T1lOZ2J0NkdNQm41VU9EWk9KMFlwQlhvcVBKWVBBbnBfb3FINEk4Wk42aHNCQ2loTkN4dDFtMTlCclVEam9aMldlNUFpaUN6cDNB?oc=5",
-   "headline": "Il Ponte sullo Stretto vale 146 miliardi di Pil in 30 anni",
-   "srcs": [
-    "Giornale di Sicilia",
-    "Today"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-24/n-2026-11-24-918d52ef.json"
-  },
-  {
    "id": "n-2026-11-25-7f8749f2",
    "kind": "notizia",
    "mode": "full",
@@ -614,8 +563,101 @@
    "topic": null,
    "chapters": 7,
    "file": "contenuti/2026-12-04/n-2026-12-04-49a85f34.json"
+  },
+  {
+   "id": "n-2026-12-05-7b3c4fa5",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Farmaco gratuito per il tumore al pancreas: una promessa diventata legge",
+   "summary": "Il farmaco Daraxonrasib per il tumore al pancreas è stato reso gratuito a livello nazionale grazie a un accordo tra Aifa e il Servizio Sanitario Nazionale.",
+   "date": "2026-12-05",
+   "ref": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYVB5NmNIUF9yeHg3ZkszVFppX2ExeENRdXo4UHJaTGNDVzgxeTJBdWlRbmlLSlVJcGN4WVdlVzY0UlFHS1FGVmc0bkptUnB6SUxHUUFXeGpSdFF0VGJFMHFLMkJOLWdPeEFhaElfUVpSUjVBaFQ5bXVtZndEQlRINkJuM1g3T2NMdFpGcGpaSWo5R1NDS0xnU29Qa1RVS0ZtNFo1TkJ1VXVDdl9PQnJMRUVOUm9VTWM2WVpmdTNOeVdQUTJXSy1UWk5idGl4QldGRnZEYzJDT3pSMjVJWTZRVkpMdlNsN3hydkJwWVBVZVNmZ0VYSmluaW1JN0p4Z9IBgwJBVV95cUxNM2JmRUlnYmNld2dxZXB5UnUxbzdoZGJ5MG50Zl9nd0hWQTFHUWJhZENoWjkydEstX3ZEZWNFQUdKeTRSNVhOMjR3VE0zWkdIdFJscGNyQzBxbVVEdnlpc0RkZWdzT1hEYXZaZjNTRURQdmpsZ1FNNFFmSTRaSTIzQnl4bGpnakdudUkyY3FrT2RHV3dhb2tyX0pmWHhmdnN0bE8xX01fYjZwbDJlS2VRTzY4T0FSdXdFSW9TaHRTeExRNGJ4LThFd0xWZ0YyM1RwM0pkeGhSZUdJMW1SUlk3VlFRZHpkX1dxZms1dGJaUGFhc3FnRFE3NjRjTWtLdng3OG04?oc=5",
+   "headline": "Tumore al pancreas, il nuovo farmaco sarà gratuito da Nord a Sud",
+   "srcs": [
+    "Corriere della Sera",
+    "Quotidiano Sanità"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-05/n-2026-12-05-7b3c4fa5.json"
+  },
+  {
+   "id": "n-2026-12-05-f93cce44",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "L'America torna a costruire",
+   "summary": "Gli Stati Uniti hanno approvato una legge per accelerare i progetti infrastrutturali, dopo anni di blocco e polemiche sul clima.",
+   "date": "2026-12-05",
+   "ref": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQmNUSjluNEhTak91UW5jRWRnRGZ0LS0tal8weURMR3NVRUdEVUM3bVczZUdMNzZiVU1zMF9QS3pqcWEwY1A4WU5pSWJWRmgwczhnb3h2U0tJSWNILWtJT1FkRUppdlBPeEdvOHVEYmhEb19Lekp3UVZFeHoxSllzNjk2TXZzVTFiWjVEY1RadHhzOFVicHFoNVFZTlZCbHJnRnF0azh5TjJONFhRZ3lqZjM0MlhQN2RSZTdqbzdwazk4VXlSX3c?oc=5",
+   "headline": "L'America torna a costruire!",
+   "srcs": [
+    "Corriere della Sera"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-05/n-2026-12-05-f93cce44.json"
+  },
+  {
+   "id": "n-2026-12-05-d5a40ad4",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "F-16 Usa precipita vicino a Hormuz, pilota salvato da nave-drone",
+   "summary": "Un caccia Usa è precipitato vicino allo Stretto di Hormuz, ma il pilota è stato salvato da una nave-drone americana.",
+   "date": "2026-12-05",
+   "ref": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQalFhSERzZlNXZG8wYVJyRXM5R0dZN1lDWVVVZURkSy1BUU9CU21JeVFQaXJMRXVoS1ZZS0NsYnNBN1FEWjd3ZVFtV3I5Qi1CZGppT25rRWlPbWVsZXIxTVQ4ZXhFY0owTndRNVF0R0NpSGpsTmh1LUlXOHVwSUNDTkhnZzdTbV9LY3JSN0xHaVdFU0NWU09OUWZXVU0tMFMyeVJJT19JYkFfdHZiaDN3MklGdXNsdlFaZmdDLXgtTWpLZHF1VE1oV3JhaFlIeWttcWg5S3p0YndEaDJDV2doNlNOVnhTS3VOZFF3bVJiZWNYTjVZYlRYWEZGc3ctWGVKcDVPMw?oc=5",
+   "headline": "Caccia F-16 Usa precipita vicino a Hormuz, pilota salvato da nave-drone americana - Ultima ora",
+   "srcs": [
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-05/n-2026-12-05-d5a40ad4.json"
+  },
+  {
+   "id": "n-2026-12-05-fd4959a9",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "Da un uccello all'altro: come si cambia",
+   "summary": "Scopri come piccole differenze, in tempi lunghissimi, hanno dato origine a occhi, ali e cervelli.",
+   "date": "2026-12-05",
+   "ref": "topic:evoluzione:2026-12-05",
+   "headline": null,
+   "srcs": [],
+   "topic": "evoluzione",
+   "chapters": 4,
+   "file": "contenuti/2026-12-05/n-2026-12-05-fd4959a9.json"
+  },
+  {
+   "id": "n-2026-12-05-20cbcbd6",
+   "kind": "fede",
+   "mode": "parola",
+   "title": "La messe e i discepoli: un appello per il mondo",
+   "summary": "Gesù invia i discepoli a lavorare nel campo della salvezza, mentre il mondo attende una risposta al suo desiderio di significato.",
+   "date": "2026-12-05",
+   "ref": "bibbia:Mt 9,35-38-10,1.6-8:2026-12-05",
+   "headline": "Mt 9,35-38-10,1.6-8",
+   "srcs": [],
+   "topic": null,
+   "chapters": 5,
+   "file": "contenuti/2026-12-05/n-2026-12-05-20cbcbd6.json"
+  },
+  {
+   "id": "n-2026-12-05-6f2c48a6",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Weekend a Roma: Cosa succede e perché",
+   "summary": "A Roma si svolge un weekend pieno di eventi culturali, sportivi e sociali, con musei gratis e concerti.",
+   "date": "2026-12-05",
+   "ref": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSHZGM0FPc0Y5dVhqWW5qcFA2djFlX1BZQy1tanVROUtTU2hkMXRYVzZZRGZ1RTA4Nzg5U3ZDbzN6Zno1eXp5OFF6ZDVrek5LYWVoU09abmhLM01JSF9oSmltYUlxb1ljaHU1X0lFUlF1bG9SdTJDYzlGYTNwV21rQW9vcw?oc=5",
+   "headline": "Weekend a Roma: 22 eventi da non perdere sabato 5 e domenica 6 dicembre",
+   "srcs": [
+    "RomaToday"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-05/n-2026-12-05-6f2c48a6.json"
   }
  ],
- "aggiornato": "2026-12-04T13:35:52.780717+00:00",
+ "aggiornato": "2026-12-05T05:26:26.571946+00:00",
  "modello": "qwen3:8b"
 }
