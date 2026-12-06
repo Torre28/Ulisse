@@ -1,150 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-11-25-7f8749f2",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Exit tax e la manovra del 2027",
-   "summary": "La manovra del 2027 ha riammesso 100 emendamenti, tra cui quello sull'exit tax per redditi fino a 2 milioni di euro.",
-   "date": "2026-11-25",
-   "ref": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN0pvYTdVNTdVSkdvb0pOc1pNM2sxaFk3cmk2Q1V0LUJGVU9Jb0gyZFJSVUZwZFVvbm53SVI5VE1yRHUyTHVnMlU3S19PUlVMbVAzNHNoMTdyYWJpbVYyOFJmQ3gyTWNmb1ZsU3MwcDBFZVRMTVkyQ3FsX2t6YmhfQzJWM2ZBVFVEM0xDNkVBcWJuOWo3X2g2a21YaU5BbGdUbV9iRkt1dnBncXp3TnVrM2lXTk9LUdIBuwFBVV95cUxQVTExSVFsdlVxWTBoejhiaUZwRk9KenNUVHRQNUJOMzBYSGFpTzlzSThwQU1TWno0anowM1lGU1VmamZIX1lvY0hRSDBvcmdMZzhOTDRsUUZMQXBNU0E5VDMxN2VqaWtEZE85d1VIeHdoQUkxSk5zZk5uclltLS1iZmUxWGpCQ2tsWVMxLWpUX1hMcE9JVE9KcFRacEtDV1VtY2E3Sl9vZmNlM0F4cDRoMld0ZzdmcmNUdU9n?oc=5",
-   "headline": "Manovra, riammessi 100 emendamenti: anche quello su \"exit tax\" con redditi fino a 2 milioni",
-   "srcs": [
-    "RaiNews",
-    "Sky TG24"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-25/n-2026-11-25-7f8749f2.json"
-  },
-  {
-   "id": "n-2026-11-25-711fff27",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Bonus mobili 2027: Cosa cambia e perché",
-   "summary": "Il bonus mobili 2027 cambia le regole per acquistare arredi e elettrodomestici, con detrazioni fino a 2.500 euro.",
-   "date": "2026-11-25",
-   "ref": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRU11bWN2QlF0NXZ2dU5PYnM4TmRIbmJVcTc4YzFnWVFMWGZDSmtTS0RMQURCUHFLRE9ZT2plakVyaHFYaWtiVWtydXZtS2ZPem9zeHF4QmNENWc3MllzRmxtZkRkYmF3WGlFUkRQWXZqc3RLeEZfWmc0QWRibmlWR1lqSFo3d3ZrMmFScVJ2OXFVUnMzeFZaUE1PdUlWUdIBowFBVV95cUxPMkdSR25xUEJ3b2dOLWxyNlhFWExlZlhGWjNoTk5aQVhtLWRQVEFEVmM4Q1BlQ0hYRTVUcW5rVDdSUThRc2ZYOFI2X3VmcmJtM3BINmJyMzNDaUd5cHpHaTJ0VmFNT0htRnRGcElUS0J1S0wwWm95Z2VwY1ZMbjhRdEU1bkp3a190VEViT3RFSnljWGgxZnVQbllLNHRWVkNRb1dZ?oc=5",
-   "headline": "Bonus mobili 2027, cosa cambia con Manovra 2027: detrazione fino a 2.500 euro",
-   "srcs": [
-    "QuiFinanza",
-    "Ipsoa"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-25/n-2026-11-25-711fff27.json"
-  },
-  {
-   "id": "n-2026-11-25-a78c822d",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Violenza sulle donne: un problema che non finisce mai",
-   "summary": "Nel Bresciano, in dieci mesi sono state 55 le persone arrestate per violenza contro le donne, con numeri che salgono a oltre mille denunce.",
-   "date": "2026-11-25",
-   "ref": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yaW9rcGtNU21zajFjVU9kaVJia25yNWxEWkpVNnc4eFNubkd0QXBnOUhCbWtBcGl4N0JyZmg3MjVUdnhIMGpQT3VqckNiMGFmaDdIMTJFbl81OUdvaEg2OVpHYnI1ZFdNZFRvQld1dzVJWGVQSjRnTEdaRFBlZw?oc=5",
-   "headline": "1.417 denunce e 84 arresti: i numeri della violenza sulle donne nel Bresciano",
-   "srcs": [
-    "BresciaToday",
-    "La Nuova Sardegna"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-25/n-2026-11-25-a78c822d.json"
-  },
-  {
-   "id": "n-2026-11-25-6f8d2f84",
-   "kind": "passione",
-   "mode": "scoperta",
-   "title": "Scacchi: il gioco che fa pensare",
-   "summary": "I scacchi sono un gioco antico che insegna a pensare in anticipo e a gestire il rischio.",
-   "date": "2026-11-25",
-   "ref": "topic:scacchi:2026-11-25",
-   "headline": null,
-   "srcs": [],
-   "topic": "scacchi",
-   "chapters": 4,
-   "file": "contenuti/2026-11-25/n-2026-11-25-6f8d2f84.json"
-  },
-  {
-   "id": "n-2026-11-25-162cee2f",
-   "kind": "fede",
-   "mode": "parola",
-   "title": "La perseveranza nella fede",
-   "summary": "Gesù annuncia che i suoi discepoli saranno perseguitati, ma li incoraggia a restare fedeli e a non temere nulla.",
-   "date": "2026-11-25",
-   "ref": "bibbia:Lc 21,12-19:2026-11-25",
-   "headline": "Lc 21,12-19",
-   "srcs": [],
-   "topic": null,
-   "chapters": 5,
-   "file": "contenuti/2026-11-25/n-2026-11-25-162cee2f.json"
-  },
-  {
-   "id": "n-2026-11-25-71aee882",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Furti nei supermercati: la banda del carrello e i raid",
-   "summary": "Una banda proveniente dall'Est Europa sta compiendo raid in supermercati, rubando migliaia di euro in pochi minuti con tecniche sorprendenti.",
-   "date": "2026-11-25",
-   "ref": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN09TQlQ3eExRMkE3Y2ozVmNxc1dkMEk1UWRhcldMYUVwdS02ZnVNTlhockVOc1ltdEd4cFpJWEhFcmJHWFZvQVZHelkzcUhONWVheXl3bmRoUV8yU0NGUlRoa202UTlpdTZZVFRPSjhvR01VNWFVamQySnZPVXViYmF1VjB0NkluNTRPSjNKVUtWQXZoaDVhYWVyUC1jYVBhb2h5TkxIUHBoSHpDOGRra21VTC04Ry1GS2hWSHlIU0dKVk5YaGxv0gGqAUFVX3lxTE9hY3FWbDNMMi1QaHVlV29DamFEZDFMSTdzQm9KVERqRnRkNG1FS01YSURyYllFaGdpb01SVHNORUlaWllYZHI0WmQ4N1Y0dDNHVjJKeFJLNXNzS1hfN2hYLTRhZDhXdnJiR3pveTBPU1YtWnc0TVFyQmpKZmNzU0FCQUZYY0puZlp3OGlpUm5rNlZ3bUpYb1VFOVg5OGJkbEZROFdoTWtBVzJn?oc=5",
-   "headline": "Furti nei supermercati, arriva la banda del carrello dall'Est Europa: raid da 5.000 euro a colpo, la tecnica a sorpresa e cosa rubano",
-   "srcs": [
-    "Leggo.it",
-    "Il Gazzettino"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-11-25/n-2026-11-25-71aee882.json"
-  },
-  {
-   "id": "n-2026-11-25-c94a3e66",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "L'asta BoT del 26 novembre: cos'è successo e perché conta",
-   "summary": "L'asta BoT del 26 novembre è un evento finanziario che ha visto la vendita di titoli di stato, con effetti sull'economia e sui mercati.",
-   "date": "2026-11-25",
-   "ref": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORnZiOVQycGVlbW1hWUw2ckwyQmtEMnRHbWhoTWh0aXpIOERtYWtteGFOX0h4ODBqVFlkaW5hZzBRVlhIUDZDLUtXUjhJRWEzdVo2b0pvRXB6NEJmc2dEWUdpUGZxOElmTkJCZFZmT1MxUVpZMVdrc29wU2YtaGViSzRyaExOV2RndEhpRnRUVWdZMEU?oc=5",
-   "headline": "Asta BoT 26 novembre: dettagli del titolo e consiglio",
-   "srcs": [
-    "www.altroconsumo.it"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-11-25/n-2026-11-25-c94a3e66.json"
-  },
-  {
-   "id": "n-2026-11-25-6d0dc79d",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "CEI e Zuppi: la Chiesa nel cuore della gente",
-   "summary": "La Chiesa italiana si prepara a un nuovo statuto, con il cardinale Zuppi che chiede di essere più vicina ai poveri e alla gente.",
-   "date": "2026-11-25",
-   "ref": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjBHa29zNjFBQ0dyQlZEZHd6aFVOVzg2RFY2eGt6SXF6djFiSVFqeTQ3UlBYOWlOQm1VcmVpZDktYnYzQlJDY1pYbG41VjlNdkVLaDZCUDFmSjFzWHZQSkYtZTN6YVZlYXJLTVlZVXBVOUtaV2g0MHpOU0gzVWtqQW9GQkhlTmhiaUl6RWlobGd3LTRxeGpN?oc=5",
-   "headline": "Al via l'Assemblea generale della CEI, Zuppi: la Chiesa sia \"dentro la vita della gente\"",
-   "srcs": [
-    "Vatican News"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-11-25/n-2026-11-25-6d0dc79d.json"
-  },
-  {
-   "id": "n-2026-11-25-faa68844",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Monia e il farmaco che potrebbe salvare la vita",
-   "summary": "Monia, una donna con un tumore al pancreas, chiede alla Regione l'accesso gratuito al farmaco Daraxonrasib, che potrebbe estendere la sua vita.",
-   "date": "2026-11-25",
-   "ref": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZVFxY0JMVl9RZG5OVjRVN2ItR3FpbmpiYzVkUmd1LTdyNUt4OWlMeW84OVhFZkJ5cjhrVW5SRmZRMFp6RmRHSVU4WnBuT3dRU2kxZnJuVHJxcVZhU3Z3RGc3U0RXTE4wYTVqMzZZdWdBYmJDbmhWbjhSZU1oZlBERXZJN0dkNVRucExBTFo3NjJianZXdXdrTk1uWHU3TGpC?oc=5",
-   "headline": "Tumore al pancreas, la battaglia di Monia arriva in Regione: \"Subito il farmaco Daraxonrasib\"",
-   "srcs": [
-    "ForlìToday"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-11-25/n-2026-11-25-faa68844.json"
-  },
-  {
    "id": "n-2026-11-26-cb474a35",
    "kind": "notizia",
    "mode": "full",
@@ -656,8 +512,56 @@
    "topic": null,
    "chapters": 3,
    "file": "contenuti/2026-12-05/n-2026-12-05-6f2c48a6.json"
+  },
+  {
+   "id": "n-2026-12-06-da70e94e",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Frontale: Un morto e un ferito grave",
+   "summary": "Un incidente stradale ha causato la morte di un uomo e un ferito grave, in un contesto di un mese di sinistri simili.",
+   "date": "2026-12-06",
+   "ref": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wcjJYcHltX0twNWRBTFNfZHhqQ05YekRPaGd3WGxHSmJuSUF0STBOejRuRDZfOHpLdURSenp0QUUzc3pPS1F4UmxuMENMeURFQl9td3dhT2w3N29fQ2JpUWhxVGVzQW5SZGc?oc=5",
+   "headline": "Frontale: un morto e un ferito grave",
+   "srcs": [
+    "Crema News",
+    "ViterboToday"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-06/n-2026-12-06-da70e94e.json"
+  },
+  {
+   "id": "n-2026-12-06-61968cea",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Gaza, una crisi che non finisce mai",
+   "summary": "Gaza vive una crisi umanitaria senza precedenti, con alluvioni, mancanza di aiuti e morti evitabili.",
+   "date": "2026-12-06",
+   "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazlJWXFobXQxTXBzWF9LdVVTOTY3UDBUcmo4UXlsZ1Z3eTVNRmo5TG9JUkRBX2NmZmVLd0hjUm9vSEVrb1c1ZjlORjhUaXAydTBnV19WNVRjV0hjRHhoQm1yaFl5bm85SWhJNV9PbWxhUlB3T0Z1OEh3azBrRnRCN18zNk45d1FmdXFNcDg3bmQtcHM3Y3ZKTTdQQ2pLVURiSTFpbGxn?oc=5",
+   "headline": "Municipi di Gaza dichiarano lo stato di disastro, «crisi senza precedenti»",
+   "srcs": [
+    "Il Sole 24 ORE",
+    "Open"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-06/n-2026-12-06-61968cea.json"
+  },
+  {
+   "id": "n-2026-12-06-e86f5cc4",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "Scacchi: il gioco che ti fa pensare",
+   "summary": "Scopri come i scacchi allenano la mente e nascono da un antico gioco indiano.",
+   "date": "2026-12-06",
+   "ref": "topic:scacchi:2026-12-06",
+   "headline": null,
+   "srcs": [],
+   "topic": "scacchi",
+   "chapters": 4,
+   "file": "contenuti/2026-12-06/n-2026-12-06-e86f5cc4.json"
   }
  ],
- "aggiornato": "2026-12-05T05:26:26.571946+00:00",
+ "aggiornato": "2026-12-06T10:40:44.433703+00:00",
  "modello": "qwen3:8b"
 }
