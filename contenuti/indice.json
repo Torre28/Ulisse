@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-11-27-902075b5",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Due tecnici italiani morti in Kuwait: un dramma tra guerra e diplomazia",
-   "summary": "Due tecnici italiani della Rheinmetall sono morti in un attacco con droni in Kuwait, aprendo un dibattito su responsabilità, sicurezza e relazioni internazionali.",
-   "date": "2026-11-27",
-   "ref": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xUnkzYi1xbmZ0WXdRcE1MLVAtYW80YUpyVDd2QjlQQ3RJX0xyTm42YndjbldTczlrcS1fVUNaSmowM19aZzBfV3ppNWphd2lMa082MDA1ZXNmRXdETDd0NnA3bVNTY1N6YXhUMXMzX1FtSHdyOVFwVkkzWQ?oc=5",
-   "headline": "Iran, due tecnici italiani della Rheinmetall morti in attacco in Kuwait",
-   "srcs": [
-    "Sky TG24",
-    "RaiNews"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-27/n-2026-11-27-902075b5.json"
-  },
-  {
-   "id": "n-2026-11-27-f6e06ae5",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Kiev non vuole estendere la guerra alla Libia",
-   "summary": "L'Ucraina ha chiarito di non voler estendere la guerra russa-ucraina alla Libia, mentre la Russia e l'Europa discutono su pace e energie.",
-   "date": "2026-11-27",
-   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNjZkTGtzSlhTdUdSbUNaNFJEOFF1LXltNmtCeGE3NEdlWkFsQzhIUkhtU0EwRXlCQ0MtSU05WG1jTl9ucGg5UnZtX1BweDlwSU1HZnoyaGo5V0J5cEVHMjR2MFRtZzJQd2hhSmxJZnRuMTFSMlhzU2lwTDg3SUhLb3N1T185QkdV?oc=5",
-   "headline": "Kiev: non abbiamo alcuna intenzione di estendere la guerra alla Libia",
-   "srcs": [
-    "Sky TG24",
-    "Tgcom24"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-27/n-2026-11-27-f6e06ae5.json"
-  },
-  {
-   "id": "n-2026-11-27-82984785",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Scuola, il decreto è legge",
-   "summary": "Un decreto sulla scuola è diventato legge, con regole nuove su chi entra in classe, multe ai genitori e sconti sugli e-book.",
-   "date": "2026-11-27",
-   "ref": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVEFwNnoyZFhJZTZJVHlweHdaa0U1QmlZb3hSRzd0LV93VHRsR0RTYlRoaFBZMXlTc3ZVcEp1ejFybkxZbnROaElvckktSlN4R1RWQ09rellPcDB0RW9saEdnTHpZZzVKVzJUMTBoU3VPckdpLXVkb291dVhlbGV3YjYweGtISEFRaUpLbWVwMlgzV3ppWjR1bUVZTmswWEVH?oc=5",
-   "headline": "Il decreto scuola è legge: tetto stranieri, divieto burqa e multe ai genitori",
-   "srcs": [
-    "Il Fatto Quotidiano",
-    "Il Sole 24 ORE"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-27/n-2026-11-27-82984785.json"
-  },
-  {
-   "id": "n-2026-11-27-cab228ca",
-   "kind": "passione",
-   "mode": "scoperta",
-   "title": "Prima di Roma: gli Etruschi e il loro mistero",
-   "summary": "Gli Etruschi furono un popolo antico che abitò la Toscana e altre regioni, con una civiltà affascinante e una lingua ancora non completamente compresa.",
-   "date": "2026-11-27",
-   "ref": "topic:etruschi:2026-11-27",
-   "headline": null,
-   "srcs": [],
-   "topic": "etruschi",
-   "chapters": 4,
-   "file": "contenuti/2026-11-27/n-2026-11-27-cab228ca.json"
-  },
-  {
    "id": "n-2026-11-28-34678253",
    "kind": "notizia",
    "mode": "full",
@@ -451,8 +386,104 @@
    "topic": null,
    "chapters": 7,
    "file": "contenuti/2026-12-07/n-2026-12-07-68c33b74.json"
+  },
+  {
+   "id": "n-2026-12-08-82b95407",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Zelensky e Meloni: amici, ma non si fermano",
+   "summary": "Zelensky e Meloni si dicono amici, ma continuano a combattere la Russia.",
+   "date": "2026-12-08",
+   "ref": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/zelensky-meloni-unamica-ma-continueremo-ad-attaccare-le-navi-russe.-_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html",
+   "headline": "Zelensky: 'Meloni un'amica, ma continueremo ad attaccare le navi russe'",
+   "srcs": [
+    "ANSA",
+    "RaiNews"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-08/n-2026-12-08-82b95407.json"
+  },
+  {
+   "id": "n-2026-12-08-0a90d422",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "La Scala e l'era Chung: un inizio di stagione",
+   "summary": "La Scala ha aperto la sua stagione con l'Otello di Verdi, segnando l'inizio dell'era di Chung, un direttore d'orchestra sudcoreano.",
+   "date": "2026-12-08",
+   "ref": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTVk2dUNSNmcxQjFxNS1HNktIaWdGN1ZTdUdVUlYtTzdhR3B3MDRiQ3NOcEVnbDNSUWZya2xiaTZxbjJfUUJCOVBRQkFaem0zcTBQejlJX2luTFB2SEJ1cTRsN0ZqWGNBTmJlOUNIeW1meHUyTUJkaHNpNFBSMUtwZlM4LXR4TE9uU053MU9zN3h3ZHIyR255T2VUYVZ2NGhhWTlJb2NzSGJxRFgxbnNsR2lwM1dBLWlhRW9XQnVCcVVpbHhia1VsbUxjX213Q0c3S0NQM3dsVnZpb1BTSWtwblZlcGh5bWFJZllTZ9IB8gFBVV95cUxOazBycExDVXZ5VUJBY2lRNVo3ODhOX1ltSVp6Umd6RlNjenQxZVZFV2wyV3g3cEh1d0dPeFptNGpzT2lKaVBYTVFBaHhZYl9CWFpUcGV0WnJ5OWx3ZUJlNjNsVEZNU3hJbGROMHdQVV9jUXhHMVhkbmthQThGYVBNWkZfekxUQThEZ0FDYm9iYVRPRFVaYXZYS0d4TUNUTFpkNXZCaUdIUlRlZ0xWX1FORWRYZ05WU3lzSE1Zd1R6aXRjOFR0aTNlRG1McktTSEoxTDRwNG9rV182RVFleVBmQVZlMFNFSWZla1VPVXpUelFkUQ?oc=5",
+   "headline": "La Scala inaugura con Verdi e l'Otello, inizia l'era Chung",
+   "srcs": [
+    "ANSA",
+    "Adnkronos"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-08/n-2026-12-08-0a90d422.json"
+  },
+  {
+   "id": "n-2026-12-08-552e6266",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Giorgetti chiede ai fondi pensione di investire in Italia",
+   "summary": "Il ministro dell'Economia Giorgetti invita i fondi pensione a investire in Italia per sostenere l'economia del paese.",
+   "date": "2026-12-08",
+   "ref": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQXzZleEFNWFdzUEl2LVZCc3g5RV90dGZrZThwR2FYa0x1cUF6bXkycHI5SDRBMDdyYjN1QllIWHdqTVg2TXlFY2JiRFdpemZPTVlsTDhRM1hMQ0F1RGZDaGgwMWlESzhBZFdCMzRSZXlBZXhPb3c1SXVuMEJjdGxxZU5KQ3Y1UHZQZklGQ05XaGxHNkZ5YU9yUEVvSUpLTE94VEtLUF9sczhNSGc5SHN1ZGw3OV9icjNCb1RUdHhBYWhGdEdmcFVSZy1MY3lIdGxIczJIckpsdkVHczJmd0ZaVlFwOFJ1MmM?oc=5",
+   "headline": "Giorgetti fa appello ai fondi pensione, investite in Italia",
+   "srcs": [
+    "ANSA",
+    "Corriere della Sera"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-08/n-2026-12-08-552e6266.json"
+  },
+  {
+   "id": "n-2026-12-08-d9fe6936",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "Firenze: la città che ha inventato il mondo",
+   "summary": "Firenze è una città che ha dato origine a molte idee moderne, da arte a economia, grazie a personaggi come i Medici e artisti come Botticelli.",
+   "date": "2026-12-08",
+   "ref": "topic:storia-firenze:2026-12-08",
+   "headline": null,
+   "srcs": [],
+   "topic": "storia-firenze",
+   "chapters": 4,
+   "file": "contenuti/2026-12-08/n-2026-12-08-d9fe6936.json"
+  },
+  {
+   "id": "n-2026-12-08-989716dc",
+   "kind": "fede",
+   "mode": "parola",
+   "title": "Maria e il «sì» che cambia il mondo",
+   "summary": "Maria ha detto «sì» al piano di Dio, aprendo la strada al salvatore. Oggi celebriamo la sua fede e il suo coraggio.",
+   "date": "2026-12-08",
+   "ref": "bibbia:Lc 1,26-38:2026-12-08",
+   "headline": "Lc 1,26-38",
+   "srcs": [],
+   "topic": null,
+   "chapters": 5,
+   "file": "contenuti/2026-12-08/n-2026-12-08-989716dc.json"
+  },
+  {
+   "id": "n-2026-12-08-c9bca68e",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Lavoro in più, stipendio uguale: Mercedes e i sindacati",
+   "summary": "Mercedes ha trovato un accordo con i sindacati per aumentare le ore di lavoro senza aumentare lo stipendio, per salvare le fabbriche.",
+   "date": "2026-12-08",
+   "ref": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBQmdpUlRZcHNWYzM4Um8tZnJscXNIWUhrTmUyQ0VoQl9yTy1jWE5pLW5SaXBkSmU0QXVJbElfc0ptdnlobUFrOG01em9MZkk3bTRxbVhKUEN1Snd6cWN3MXVGTlFhZEVSX2dsclM5WGpMcFU?oc=5",
+   "headline": "Mercedes: accordo per 2,5 ore in più a settimana a parità di stipendio",
+   "srcs": [
+    "HDmotori",
+    "La Verità"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-08/n-2026-12-08-c9bca68e.json"
   }
  ],
- "aggiornato": "2026-12-07T08:50:00.845814+00:00",
+ "aggiornato": "2026-12-08T09:04:29.617832+00:00",
  "modello": "qwen3:8b"
 }
