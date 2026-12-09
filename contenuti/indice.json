@@ -1,99 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-11-28-34678253",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Zelensky e l'attacco in Libia: un dietrofront e le conseguenze",
-   "summary": "Zelensky ha ritrattato un'operazione in Libia, dicendo di non aver coordinato l'azione con i partner europei, suscitando reazioni in Italia.",
-   "date": "2026-11-28",
-   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdDFMMlA1MlI0U0VyS1Y2MVZtNzZwWXZUVjRRVkJTTU95cUE0bU9GbGxxU0V1RXZCUU03WjVldnhVcm55VVRTS2lYRllhUzkzbjZzUTB4VUVsTk84d193NG5JQ0hEMllZYkNkZlBhQ3NDZElVcDB6cW8xbVRtSUVYNXRTRXh4b2lG?oc=5",
-   "headline": "Zelensky fa dietrofront su attacco Libia: “Non coordinato con partner'",
-   "srcs": [
-    "Sky TG24",
-    "AGI"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-28/n-2026-11-28-34678253.json"
-  },
-  {
-   "id": "n-2026-11-28-c720c558",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Marte: una roccia che parla",
-   "summary": "La NASA ha scoperto qualcosa di inaspettato rompendo una roccia su Marte, aprendo nuove domande su cosa possa significare.",
-   "date": "2026-11-28",
-   "ref": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHVVNW9lNG4yUWhhN3pNOFo2aGFiQmdfQ3ZGSl9qTlA1UmJCLVZ3UEVVNEs2MnhIcWJwbjRZeExnSUY1WENqWGxYNlpsdkRZaXpSODhIR3V6THkwamdBamQ4MVVhWDRxaXpRa21JTmQtRWlKYW14Y2lycURONFFfdUpIYnN1YzRSLUxORw?oc=5",
-   "headline": "Su Marte la NASA rompe una roccia e trova qualcosa che nessuno si aspettava",
-   "srcs": [
-    "Everyeye Tech"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-28/n-2026-11-28-c720c558.json"
-  },
-  {
-   "id": "n-2026-11-28-8bd8147a",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Una giovane fisica premiata: il ruolo delle donne nella scienza",
-   "summary": "Una giovane fisica di 23 anni ha vinto un premio per il suo lavoro, aprendo un dibattito su come le donne siano state escluse per secoli dalla scienza.",
-   "date": "2026-11-28",
-   "ref": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaUJGVVdBX3gtTU0yMUpmUGhWeE5BcHdmYVZIRmJEN28tdmQ0aTVYckhlbDVGR1R2V2RRVXMyb1dVNm50WHBoMmJmb2k1RGtsczVtdk9tZE93elcxQ1lpaDF6UTJfaG5uazFCUXJlWllMQ2dUbXh5a3RhZHgybDJaM3dvN25lQnRXXzJhWnFNZkxOQWNjZldvSWVJZmRORGxrdkVPS0k3WC1yaHdBVzNQc1Rqa3BSTnFTbDFRSWVxb0RCNVBicFJlUzdCLWZrRXhyR0JkSHpRYWozX216MGc?oc=5",
-   "headline": "A 23 anni premiata tra le giovani promesse della fisica: «Per secoli la scienza ha fatto a meno delle donne»",
-   "srcs": [
-    "IlPiacenza"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-28/n-2026-11-28-8bd8147a.json"
-  },
-  {
-   "id": "n-2026-11-28-2b7a16d8",
-   "kind": "passione",
-   "mode": "scoperta",
-   "title": "Perché l'Europa si è unita? La storia di un'idea strana",
-   "summary": "Dalla guerra alla pace, dall'acciaio al denaro: scopri come l'Europa si è fusa in una grande famiglia.",
-   "date": "2026-11-28",
-   "ref": "topic:storia-ue:2026-11-28",
-   "headline": null,
-   "srcs": [],
-   "topic": "storia-ue",
-   "chapters": 4,
-   "file": "contenuti/2026-11-28/n-2026-11-28-2b7a16d8.json"
-  },
-  {
-   "id": "n-2026-11-28-2db2654e",
-   "kind": "fede",
-   "mode": "parola",
-   "title": "Vigilanza e preghiera: il segreto per non essere inghiottiti",
-   "summary": "Gesù invita i discepoli a stare attenti e pregare per non essere sorpresi da un evento imprevisto, come un laccio che cade su tutti.",
-   "date": "2026-11-28",
-   "ref": "bibbia:Lc 21,34-36:2026-11-28",
-   "headline": "Lc 21,34-36",
-   "srcs": [],
-   "topic": null,
-   "chapters": 5,
-   "file": "contenuti/2026-11-28/n-2026-11-28-2db2654e.json"
-  },
-  {
-   "id": "n-2026-11-28-7f470cbe",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "L’attacco in Libia e la telefonata tra Meloni e Zelensky",
-   "summary": "L’Ucraina ha condotto un raid in Libia senza informare gli alleati, causando tensioni con l’Italia, che ha espresso preoccupazione per i rischi per la sicurezza nazionale.",
-   "date": "2026-11-28",
-   "ref": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLVWxOMjVvbExORHBDQ3R1RTcxMGpFeTQxUGE5VG40a3RFT3A3MzNqalh6WmozOTAyc3JjRUtCdmVRNFpTLVhqQXEtdHlYelktWEh4LUxEclR6emVMLVEyT0JGVEp3NmxXZjJsOGE0NFNOWWFGR3VHWFQyRQ?oc=5",
-   "headline": "Telefonata Meloni-Zelensky, il presidente ucraino: «Operazione in acque libiche condotta senza coordinamento con gli alleati",
-   "srcs": [
-    "Il Sole 24 ORE"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-11-28/n-2026-11-28-7f470cbe.json"
-  },
-  {
    "id": "n-2026-11-30-192ae611",
    "kind": "notizia",
    "mode": "full",
@@ -482,8 +389,58 @@
    "topic": null,
    "chapters": 3,
    "file": "contenuti/2026-12-08/n-2026-12-08-c9bca68e.json"
+  },
+  {
+   "id": "n-2026-12-09-3dac9a16",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Zelensky annuncia: 'Niente più linee rosse' nella guerra con la Russia",
+   "summary": "Zelensky ha detto che l'Ucraina non rispetterà più le 'linee rosse' per gli attacchi alla Russia, aprendo la strada a nuove strategie di guerra.",
+   "date": "2026-12-09",
+   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdhR0pLdkpJdC10Y2lLWEI0VHpZbTEzVm5kMTZzNUNxVWpOS0hsbzNSOW5CNHV5amVOemh0UjZ6NjdYUlBRdDgxSEw2THN6SXZTQ292UGk0RGRDNDhWaTlZVXh3ZlNJeUVZQjEwNEdHeFQ5SlNMS1RNaHhEb09jR2pKOGdXb2VG?oc=5",
+   "headline": "Guerra Ucraina Russia, Zelensky: \"Non ci sono più linee rosse\"",
+   "srcs": [
+    "Sky TG24",
+    "Tgcom24"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-09/n-2026-12-09-3dac9a16.json"
+  },
+  {
+   "id": "n-2026-12-09-3f1666f6",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "L'intelligenza artificiale al Quarter: quando il futuro si incrocia con il passato",
+   "summary": "L'intelligenza artificiale arriva al Quarter, un quartiere di Alghero, aprendo nuove possibilità e sollevando domande su come il futuro possa influenzare il presente.",
+   "date": "2026-12-09",
+   "ref": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpS0pVRnJGYVZFQ3htQnBRTndwYUlpRGN1ZUwxWURyODFUV1AyenZlbFFOTzFzdlN4UXdvNXZJaGJBOFc3ZUpjNmc3cDc1ZmdKb2hxQjFJR2s?oc=5",
+   "headline": "L’intelligenza artificiale arriva al Quarter",
+   "srcs": [
+    "Alguer.it",
+    "Euronews.com"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-09/n-2026-12-09-3f1666f6.json"
+  },
+  {
+   "id": "n-2026-12-09-5f3e3585",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Roma-Sporting, un pareggio senza gol",
+   "summary": "La Roma ha pareggiato 0-0 contro il Sporting Lisbona in una partita senza reti, con commenti diversi sui giocatori.",
+   "date": "2026-12-09",
+   "ref": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY1cxVFF6Nkd4YzVVZ0FvV2NIWFVoVGpNeVplZm1QYklkMzRjcEpGM3FLWU5jRmZ0Nmdvb1pPNGdIZjdTZnVoUThIaVdCUXBHaTVtV3FzVVZNeHNyTzRlZ1gzM24xMGxaM0l2ekZ4aFFVVDJJYXNjLVlXNzhZWUNPYlVBcTBqdHJwN1dnaTVUVXp5R2F1SFIxTVUyNC1mcVJKTmx5WGZnWnFZSkY0V2p6WHFSWEdHZ1MxX1R5V2pxQjBYcjJoc2VleTdGeXg4Z3ZCbmdJbndnTm5nQjNOYkFybWVZS19IZE1DTVBhcHpvVG5lQQ?oc=5",
+   "headline": "Le pagelle di Roma-Sporting 0-0: Svilar sempre presente, bella prova di Doumbia",
+   "srcs": [
+    "Eurosport.it"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-09/n-2026-12-09-5f3e3585.json"
   }
  ],
- "aggiornato": "2026-12-08T09:04:29.617832+00:00",
+ "aggiornato": "2026-12-09T06:19:51.865394+00:00",
  "modello": "qwen3:8b"
 }
