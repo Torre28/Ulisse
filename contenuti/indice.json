@@ -439,8 +439,59 @@
    "topic": null,
    "chapters": 7,
    "file": "contenuti/2026-12-09/n-2026-12-09-5f3e3585.json"
+  },
+  {
+   "id": "n-2026-12-10-521da4d2",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "La Fed alza i tassi, Trump attacca",
+   "summary": "La Federal Reserve ha aumentato i tassi d'interesse, suscitando un forte commento da parte di Trump, che accusa il governo Usa di danneggiare l'economia.",
+   "date": "2026-12-10",
+   "ref": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnV3SzhqUE5tMTZDUWN0QXZuRUZEVjlQMDZfZWxkU2ZIT0NmSXh0UzdmZ0dQYjlqQldxUkFOazY5Ti1aeUNxQ2YzeXMycTEtdGlhd2hrWU0xNHB6MTU2Nktvb2hDWTZpc2VoVVAtNC1wOFFycEJHVlZ4VGI5Vk9YNGFxNTVWT1BvRkoyMG9hRUU4ZEk?oc=5",
+   "headline": "Fed alza i tassi d’interesse al 4%-4,25%. Trump: «Fanno di tutto per distruggere l’economia»",
+   "srcs": [
+    "Il Sole 24 ORE",
+    "Morningstar"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-10/n-2026-12-10-521da4d2.json"
+  },
+  {
+   "id": "n-2026-12-10-a923b2f6",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Guerra Ucraina 2026: La notizia",
+   "summary": "Kiev riceve caccia francesi mentre Mosca annuncia un piano di occupazione di Zaporizhzhia.",
+   "date": "2026-12-10",
+   "ref": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTHZ5VnVwcWZOeHJWT1owaWc0Z0ZRbnBaanFBT09wTFlLX1JXTExfTmpNV2g3TGpVYVZhU1BrX096bllpU25tel9tSkR0a0ZXTFQxM1h2UWNhVkJEU0h0YVY1OHNHTjZhX0VXTHFON29xQ3h0UGhHdVIzMDFJbm5QZVRITW00dnozUnR6ZERyTk04UVZmU0xSZ25kcXUyVGJ2Mzd3ck51TXBSczQ?oc=5",
+   "headline": "Guerra Ucraina ultime notizie. Kiev: ricevuti caccia Mirage dalla Francia. Mosca: entro fine mese nostre truppe a Zaporizhzhia",
+   "srcs": [
+    "Il Sole 24 ORE",
+    "RaiNews"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-10/n-2026-12-10-a923b2f6.json"
+  },
+  {
+   "id": "n-2026-12-10-0c1df611",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Anthropic blocca Claude per la crittografia",
+   "summary": "Anthropic ha vietato a Claude di cercare nuovi modi per rompere la crittografia, preoccupato per i rischi di sicurezza.",
+   "date": "2026-12-10",
+   "ref": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZzVTVGRDdHV6cnI4M0NYR2h0ekRBcUwtLUZMV0l3MVdVMTlHOGdMcTVEYmw4Rll4QVhzaG0zNmhPcGxwaDB0QmwxYkRUb3M3NlR3NEhmS2ZveTVQMDlhdUtKaU5NY3NNYjNGbUNsaWRxb19URjJjZ2ItSWxLRWw5NDlOV3hTeTQ4WDlXSU4xQWJrdl9LajZDQVQ0SjJYWkU3Y1ptWU5wa1dmR014MHc?oc=5",
+   "headline": "Anthropic vieta di usare Claude per trovare nuovi modi di rompere la crittografia",
+   "srcs": [
+    "Il Sole 24 ORE",
+    "DDay.it"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-10/n-2026-12-10-0c1df611.json"
   }
  ],
- "aggiornato": "2026-12-09T06:19:51.865394+00:00",
+ "aggiornato": "2026-12-10T09:23:20.917463+00:00",
  "modello": "qwen3:8b"
 }
