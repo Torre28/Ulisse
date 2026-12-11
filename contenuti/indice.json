@@ -1,0 +1,237 @@
+{
+ "items": [
+  {
+   "id": "n-2026-12-09-6dc86dfe",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "L'attacco Houthi a Riad e la Kingdom Tower",
+   "summary": "Gli Houthi hanno attaccato la Kingdom Tower a Riad, causando 13 feriti, in un episodio che riflette la complessità della guerra nel Medio Oriente.",
+   "date": "2026-12-09",
+   "ref": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByN3dkc0lMMXdKdlptOUZkTWZLT0FJVC0xM0QtbksyUmdfXzhsOFAyZTZBNHhTZUdnTGp4Zzg1ZkFLc3ZTUWN6RGpONldJd2RrdmplTklOMlZNajVYVkhtVzY2OUFXa0xxMjE1MFN4VC1mR0ljY2V3dGlubw?oc=5",
+   "headline": "Guerra Iran, attacco Houthi a Riad: colpita la Kingdom Tower. Almeno 13 feriti. LIVE",
+   "srcs": [
+    "Sky TG24",
+    "Corriere della Sera"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-09/n-2026-12-09-6dc86dfe.json"
+  },
+  {
+   "id": "n-2026-12-09-36dcff9a",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Un ragazzo morto a Milano: Cosa è successo",
+   "summary": "Un 16enne è morto a Milano dopo essere stato accoltellato al petto nella notte, un episodio che ha scosso la città e sollevato domande su sicurezza e comunità.",
+   "date": "2026-12-09",
+   "ref": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43c0NFZVFwbFVzZTVfbkFIYzBEYUZGYms0OUk1VTI2QWhXQXBjS2IzTllYNXl3SDdMdk5wMDJLNFZwcXVLbTR0V0V3NnlMMFRmaTBPX1RsMTZyUzl5bkFqcjlRSHN0NlJhM3JwOV9SZE5fOFVxT1E0LQ?oc=5",
+   "headline": "Milano, 16enne accoltellato al petto nella notte muore in ospedale",
+   "srcs": [
+    "Sky TG24"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-09/n-2026-12-09-36dcff9a.json"
+  },
+  {
+   "id": "n-2026-12-09-6af34767",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Tassi in salita: perché aumentano e cosa cambia",
+   "summary": "I tassi di interesse aumentano quando la Banca Centrale pensa che l'inflazione sia troppo alta o che l'economia cresca troppo veloce.",
+   "date": "2026-12-09",
+   "ref": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUEJmc0REc0o1cW9oZHNCZENMeXJJZm8xa0Y1aFRHeDU5bm5qTnh3SzZHWEtMUWNCQmwxWm5yRWlsYThOVlpIOHAtS3dDbXhVcVlaS2lRNWhibnk1eElReGZ6QnZPTGZ6OVNvMDRjRVdObGFjOUl2U08zaDR0eHIwMXFreURVYlF1bnY2QzhOUzdaODVBU2NUSHhzOA?oc=5",
+   "headline": "La BCE aumenterà ancora i tassi di interesse nel 2027?",
+   "srcs": [
+    "Morningstar",
+    "Sky TG24"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-09/n-2026-12-09-6af34767.json"
+  },
+  {
+   "id": "n-2026-12-09-c7be79b3",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "L’allevamento e la crisi climatica",
+   "summary": "L’allevamento di animali è un’attività economica importante, ma ha un impatto significativo sul clima e sull’ambiente.",
+   "date": "2026-12-09",
+   "ref": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWFJaTERqSnVvTmkwZ1lMOWpmUm5xLVZvWmhTUXdMbldxbTB4cVB0ZVo1SGl4R05hRlhtaDdGMUhFRnFUcUZ0cGFtLXZqOGpraEdrWnlQYTJEeHVZUmZXSUctQ2wzVHJpRDFOMWdIb2NPVUdqZ3Q0Z0FVWWdtRzhWNWNmSERZOWtxR1Q1OU95N0w4SmtNV254YnRkbkhqMHVHT3ZoOUlMMUJCRklWS29XOEs2cWUwRm9SVGJvZFVicFhUUDI0NlBWVWVBQnJvVlBZTjg1NkZCdTA?oc=5",
+   "headline": "L’allevamento al tempo della crisi del clima",
+   "srcs": [
+    "la Repubblica",
+    "Avvenire"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-09/n-2026-12-09-c7be79b3.json"
+  },
+  {
+   "id": "n-2026-12-09-3dcc89c1",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Collasso della corrente atlantica: una minaccia globale",
+   "summary": "Il collasso della corrente atlantica potrebbe causare un cambiamento climatico drammatico e minacciare la vita come la conosciamo.",
+   "date": "2026-12-09",
+   "ref": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzFMcHJhVEZnUzhsN3BOZ3drTk5hY004MUhTdURLaTNXYnUzUld3OHhqTkpfYlI2Nk1DdXN1MVJ6anVkMUpxeXNYbjJPQ011WDF3SXJmcFVqUEsyQmdJYmJGZ2RieXpsOXhmSlg0QmFjTWY1LXFmdzNJaVhEZ3BLWmpSQ1ZCOHY5VFVYY2RWS2JtR3BQZHZYSTVMU0JvWjlBcDhvdHl4Nmo1c1BmamljONIBtgFBVV95cUxPbGs0NE4zcC1tUUI3VVJKLWxaaWNMMFlWbFNfMk1kQnR4dFRReGh3T3pYc0lLSzhudS1SelR2OFliOUtJT2g5VUVSRkt3X3B4NEtHNXR0aThMMnBrWTEzeHRmeEtVbnhaRTFaaUQ4VXYyX05nNHFMQTNmcXp2V0diUFMzWEFWOUZweHRvcHpEclVGNElIYTNjeHhULTBTRi14UHBVSE5adUxUZmhka1ZmNkdIdThGQQ?oc=5",
+   "headline": "«Il collasso della corrente atlantica è una minaccia esistenziale, colpirebbe quasi tutto ciò da cui dipendiamo»",
+   "srcs": [
+    "Il Messaggero"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-09/n-2026-12-09-3dcc89c1.json"
+  },
+  {
+   "id": "n-2026-12-10-67a4321b",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Meloni in Aula: la proposta Ue irricevibile",
+   "summary": "La premier Meloni ha criticato duramente la proposta di bilancio dell'Ue in Aula, provocando scontri con i 5 Stelle.",
+   "date": "2026-12-10",
+   "ref": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OSWlfczNrcHRzQmdmS1VTbHJpRjhOZ2tLTDZzMEJOOXMwVmRQcUVZOTFPZjk0M1B2MkJZWHFLei1meHllZDRYTW5nRWhaRGg2WkxjQ0FGM05ybUNjZkZnR0w3b0NOTjVuUHMtN01XOE9ldGpE?oc=5",
+   "headline": "Meloni in Aula: \"La proposta di bilancio Ue è irricevibile\". Bagarre con i 5 Stelle. LIVE",
+   "srcs": [
+    "Sky TG24",
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-10/n-2026-12-10-67a4321b.json"
+  },
+  {
+   "id": "n-2026-12-10-0ec48b89",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Putin e l'arsenale nucleare: una minaccia globale",
+   "summary": "Putin ha affermato che l'arsenale nucleare russo è superiore a quello della Nato, un annuncio che ha scosso il mondo.",
+   "date": "2026-12-10",
+   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1RQMkZlQjRSS2c5SkNNVVFHeG9obHJIdnZib2lCNzRmd3h4NlJtNFVUaXY3NlI1bndFdmJXRkxaamJpSlU0Sl93VTU1dFdYaFNxeDM1dlIxY09VS1BNbnpOVG5WVUZELTV0NEZfTlVSMUpWcDFxaTBENTBUN0MzNGl2a2pfWTIy?oc=5",
+   "headline": "Guerra Ucraina, Putin: \"Nostro arsenale nucleare superiore a quello dei Paesi Nato\". LIVE",
+   "srcs": [
+    "Sky TG24",
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-10/n-2026-12-10-0ec48b89.json"
+  },
+  {
+   "id": "n-2026-12-10-472cddda",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Incidente al Poetto: un incidente stradale a Quartu",
+   "summary": "Un'auto si è ribaltata al Poetto di Quartu, causando un ferito grave.",
+   "date": "2026-12-10",
+   "ref": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGY1bjMwaUVSTmdtRzN0M1VPMVpkandpQkZQNXNTSU8xamNPbXFZR0EyNGtiZWZwODJVcGZJT3huVFkybmNZYjVGc0xGeVhsandxYUxmWC0zS1RHZm5qY2szaEJoOXU5YldnUTRSWl9HbDE4aVg4NlRoYnpWaGFKMXFpQnFtaE4xNm9XMllxSWlrTzhkemdMbElOOWZMN3FyenhXM3JUQmpEbjjSAbMBQVVfeXFMUHJua011LXhqQ1k0QkF6N001U1JINlJZNDkxaUU0a3dXZERGdWg4UDNQVFpqV2tncUxqSDFQaW1XLVlibWdvX1hjMlpBOW9sZHVJamprNUthRl9XX2wtdnE0LXZwWXRnMmpCbWFBSndraWRwa2YzaXlLSWpOcTA5TnBGdy12OFFKTUlyc3F0cXRkNTJmMDhtR2NQeFpJUDc1WUlIXzE0M2h6bllOWTlNTl9SaGM?oc=5",
+   "headline": "Incidente al Poetto di Quartu, auto si ribalta: un ferito grave",
+   "srcs": [
+    "L'Unione Sarda",
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-10/n-2026-12-10-472cddda.json"
+  },
+  {
+   "id": "n-2026-12-10-f16c75c2",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Un ergastolo per un omicidio di vigilessa",
+   "summary": "Un ex comandante dei vigili è stato condannato all'ergastolo per l'omicidio di una collega, un caso che ha suscitato dibattiti su giustizia, responsabilità e femminicidio.",
+   "date": "2026-12-10",
+   "ref": "https://www.ansa.it/sito/notizie/cronaca/2026/12/10/omicidio-vigilessa-confermato-ergastolo-per-lex-comandante_fc73ec01-69ff-4f35-8c9b-6363796b74a5.html",
+   "headline": "L'omicidio della vigilessa, confermato ergastolo per l'ex comandante",
+   "srcs": [
+    "Sky TG24",
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-10/n-2026-12-10-f16c75c2.json"
+  },
+  {
+   "id": "n-2026-12-11-99102e63",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "PHOTOANSA 2026: crisi e AI al Maxxi",
+   "summary": "Un evento al Maxxi ha parlato di crisi globali e del ruolo dell'intelligenza artificiale nel futuro.",
+   "date": "2026-12-11",
+   "ref": "https://www.ansa.it/sito/notizie/speciali/photoansa_2026/2026/12/10/photoansa-2026-al-maxxi-tra-crisi-globali-e-sfide-dellintelligenza-artificiale_84c3cd5a-5294-4f1d-ab09-4e6ed0ea4e61.html",
+   "headline": "PHOTOANSA 2026 al Maxxi, tra crisi globali e sfide dell'intelligenza artificiale",
+   "srcs": [
+    "SettimanaNews"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-11/n-2026-12-11-99102e63.json"
+  },
+  {
+   "id": "n-2026-12-11-260fabd4",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Un'auto esplosa a Kiev: un attacco in centro città",
+   "summary": "Un'auto esplosa a Kiev ha causato vittime, segnando un nuovo episodio di tensioni nella guerra tra Ucraina e Russia.",
+   "date": "2026-12-11",
+   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSGhNUWo5RXVYWWdqdzlHSTRKRU40MmlLRV9hVVhmRERuS2haNjN1RmZXb2tTSjJfOXJMbTZ3dDA2cTNLV3pKMGVUUGxQRnZvcThtTG40RUlEU1Z6LVZnZ1hWUGxXT0RUS1RYRy1RUU12bFZZalRYQnQ1eV8xUkdJVFlFV1dESWJf?oc=5",
+   "headline": "Sindaco Kiev: 'Auto esplode in centro città, ci sono vittime'. LIVE",
+   "srcs": [
+    "Sky TG24"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-11/n-2026-12-11-260fabd4.json"
+  },
+  {
+   "id": "n-2026-12-11-a98571d2",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Milei e il bilancio",
+   "summary": "Milei dimostra che un governo può mantenere il controllo economico e godere di un buon consenso popolare.",
+   "date": "2026-12-11",
+   "ref": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVWhlUUs1VVI5WUxBNUI3djNQazBDc1VvbjZEYTE2Q29qVlRVVFE1dDJXX0hQMnc3a3RyQjdMWV9uVXJKTVgwRXI4SUFFb3VEcl81dk1ZZTJHcmNFa2lXZkVINWhFZkJZeVZQaEJ5OUVVRXFwam9vS0dnMk1XRk9lM1ltblZZakJHamt1cw?oc=5",
+   "headline": "Bilancio e consenso non sono incompatibili, l’esempio di Milei",
+   "srcs": [
+    "La Nuova Bussola Quotidiana"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-11/n-2026-12-11-a98571d2.json"
+  },
+  {
+   "id": "n-2026-12-11-937c9229",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Le Borse asiatiche in crisi: perché l'AI e la Fed hanno scosso il mercato",
+   "summary": "Le Borse asiatiche sono crollate per timori su come l'intelligenza artificiale e le decisioni della Fed influenzeranno l'economia globale.",
+   "date": "2026-12-11",
+   "ref": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWpoUXBnOUFlVWNSSXRsZEcwOG93bGZucTFvREhNbnV6SFBRMGVtQzF5M3NRcXFDdktFS3RONV84ckd1WERqblBKZkhkakNoaUxPeVJFQUZsa19yV011QU94di16a0pWQ0FBc2J6ZDJsdUR2a0FhRmFEUDlVdlpENG01T3hvYzZSRllhMDQ0bWd0MFBlUjVNMXRnRQ?oc=5",
+   "headline": "Fed e timori sull’Ai affondano le Borse asiatiche",
+   "srcs": [
+    "Il Sole 24 ORE"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-11/n-2026-12-11-937c9229.json"
+  },
+  {
+   "id": "n-2026-12-11-548191cb",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "La Borsa scende: perché e cosa significa",
+   "summary": "La Borsa di Milano ha perso il 3% oggi, seguendo un calo in tutta l'Europa per motivi legati all'economia globale.",
+   "date": "2026-12-11",
+   "ref": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-milano-scivola-a-3-con-leuropa_8275c078-555c-457f-a383-c94f7d3fcda5.html",
+   "headline": "Borsa Milano scivola a -3% con l'Europa",
+   "srcs": [
+    "Borsa Italiana"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-11/n-2026-12-11-548191cb.json"
+  }
+ ],
+ "aggiornato": "2026-12-11T11:22:11.512597Z",
+ "modello": "qwen3:8b"
+}
