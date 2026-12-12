@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-11-30-192ae611",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Una mamma cade da trattore e protegge la figlia",
-   "summary": "Una donna di 37 anni, cadendo da un trattore, ha protetto la figlia di 4 anni con il corpo, ma è rimasta gravemente ferita.",
-   "date": "2026-11-30",
-   "ref": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjkwRWc4aG14SVRmeVB5ZW15cnlvMHpaeHVoRjdzRTRLS1ZLcG05QTg3OUZNUG01eE9wd25wOWgtMlBVVERTalBPdlhrZzVDUVk3V3JpVDlkeURHNzh4YWM2eW9LRlQ2QnVOal9odXlXenBvckc0Vm14bllhQUV5TV9jNVI1Q0JsQmVyVHZORHhtbDZD0gFoQVVfeXFMUEc5ek14dGdyaXZkRVVpSGhuUXNwU1lqME1oMjg0MDhNbUxDOUJsd0M1cHc3V1hiY3dhMHNJRkZvZkZ4NlVvS1hqeTFTNVBPR0xTLUlPYWQ2aHVQOXYyNEc4d2twSTRvSUo?oc=5",
-   "headline": "Cremona, cade da trattore con figlia in braccio: grave una 37enne",
-   "srcs": [
-    "Tgcom24",
-    "Today"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-30/n-2026-11-30-192ae611.json"
-  },
-  {
-   "id": "n-2026-11-30-2e014793",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Scontri tra ultras: quando la passione si trasforma in violenza",
-   "summary": "Un mezzo in fiamme e un'autostrada chiusa: una rissa tra ultras di Fiorentina e Napoli sull'A1 racconta la tensione tra tifoserie e le conseguenze di una passione estrema.",
-   "date": "2026-11-30",
-   "ref": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObFY2anllaXpRSGNHaTBzeVE5RWVlRnU3UW04RUEtTTYxLWZzVHNEelRzMmxmOHNNcTVsSFZfZ3BTX09QdDQxVjlsRWNDaUNCb285X0dXeXI2bEJ4Y2Qya0otWFB6bzRiV3FkUTdiV2FzUmZRd183Q0hQREVER0c3RFRvN2R6T2FYdF9GdTV3UjVHbHBBNFVZUVRZSXhkeFNkR1JPNDhkVzJtZDBIU1BqWkR4dlZMOS1sTmtqa0REN3JsT3BaWXJtNHNrRWZsTktZOFp3RdIB2gFBVV95cUxNZnZtREhGUlM2NFh5bUVUY3RsTU1LeXNtMmg5cEZrWkVIclZ4ai11ejhIZmQ2bFJhdWNxb0wtU3ZvZ1AwWjhzb09FT2JnTGlTV19Qc3I1WG5HY2t4SE80QkR5VmthNGY0aEdyclZPbE1LaDdRb0NXd1lnSDZ2bjJIdVRlLVJPMkhNT0JZZ3U5SThIYmYzbVZnUGdFbUU3VmFRRS02ZC0tMVVvUDBaT01TVi1PNEl5cFAxb1AxSkQ0eTU2Z0JOLTZyd3hQZVBaMVhjd2dqcWNtWmprdw?oc=5",
-   "headline": "Scontri tra ultras di Fiorentina e Napoli sulla A1: un mezzo in fiamme e autostrada chiusa",
-   "srcs": [
-    "La Gazzetta dello Sport",
-    "Corriere della Sera"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-30/n-2026-11-30-2e014793.json"
-  },
-  {
-   "id": "n-2026-11-30-55c4f055",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Gianni De Gennaro, funerali e incertezza politica",
-   "summary": "La morte di Gianni De Gennaro ha scatenato funerali solenni e tensioni politiche, con il governo Meloni che potrebbe cambiare rotta.",
-   "date": "2026-11-30",
-   "ref": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSmdDYUNkOXBWbXdPbXQ5OFZZU1JEeXFDSldwUE1ITW9DbUFPVjhidV9TblJhWFJuT1JXVG92blU5RFlfLTNfc3R3Nzd5WU52QllKSDFoV0YzdVp3U2RQX0xEcnVtY2pYbUhXVVh6UWtkQndtektROXh5QnRBa3FaLUdJWWFHd0stWnh2Y3hpMFAtdG44c0xYQ2U3M2xpa0tOcmZCcGVjc2lTYnFKMENfSHg0TEJmTlpRTWM0NHQ1OGwyZUVlbXVJb29STWpjOUdJc0pFc0swOHVWYlpFNDZz0gHkAUFVX3lxTE55aFVOMzFIdDBLZ2NlYzB3RU9KVnRBUll2dExReUVfX2xQRDhGUnlqckhtclk5TW9rVUszNDZtM0NORFA3U2NvR1BRU0xuM0Z4V3dBZGdYWmVDYi01LXRhNDNnSXFPTXVtX2hUemswMjBJMHNuR2FMd0gzUzBOZVhKU2lkV0VnWlVueDB5SWpBMXlfQ2MxR0VveWV4WS10Z05DSEhpS1dyd18xWmhnZXU3Sk51VWw4U1pqMWZFSXRxRF9hNmxILWN0R1ozcDdWQzhBalRfYzJlM2ZKOEtUNHhWUzJWVw?oc=5",
-   "headline": "De Gennaro, domani i funerali solenni con Mattarella, Tajani, La Russa e Piantedosi. Ancora in forse la premier Meloni (che riceve Merz a Palazzo Chigi)",
-   "srcs": [
-    "Corriere Roma",
-    "Open"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-11-30/n-2026-11-30-55c4f055.json"
-  },
-  {
    "id": "n-2026-12-04-a42c08f9",
    "kind": "notizia",
    "mode": "full",
@@ -490,8 +439,152 @@
    "topic": null,
    "chapters": 7,
    "file": "contenuti/2026-12-10/n-2026-12-10-0c1df611.json"
+  },
+  {
+   "id": "n-2026-12-12-24422ab2",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Israele e il governo Eisenkot: un cambio di rotta",
+   "summary": "Il governo di Benjamin Eisenkot potrebbe segnare una svolta in Israele, con nuove priorità su Gaza, i coloni e i rapporti con l'Iran.",
+   "date": "2026-12-12",
+   "ref": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYldoRl93TFdxSmRPZU12YlpLS0ZNM0lWWFZpUWFzay00a2prVUZmTkxuMjNYYV93b2dpbERJV0hUeVRYYnhlazA3SENlblR1VEFjbEdTMjRLUG9pYzczM2ZpcURyT3RtSTQxb0IwVkhKdVRIYWkwQ2F0N2Z5UTduZDEtdHkxTlg5R003SElUUVpWMG01MXIycHI0U2lkRHUxUUdhR0FCbmg5SWVmQTlreEszVjhIaXdRNTBvS2NXQmZOYWl1LTdRcjN3?oc=5",
+   "headline": "Israele, cosa cambia ora con il governo Eisenkot: dai coloni all’Iran a Gaza",
+   "srcs": [
+    "la Repubblica",
+    "Tgcom24",
+    "AGI"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-12/n-2026-12-12-24422ab2.json"
+  },
+  {
+   "id": "n-2026-12-12-1516b1d3",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Sparatoria in un centro islamico a Milwaukee",
+   "summary": "Una sparatoria ha causato due morti in un centro islamico a Milwaukee, tra cui l'assalitore, che aveva 19 anni e una svastica sugli abiti.",
+   "date": "2026-12-12",
+   "ref": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNnY2SUl0a2REZTRYN0tOWFRNTV9VTFhSZFhTUEFHSFBXTVlFQjRGa2stdjRDd2dVUXFHb25OTmF4cUtmb1h0Y1F0RGtjSEtCX0l0eFZySmVYdTdXOHEzQW9LZW1qWlc3THJzS1lYZGwwSUV2VmlqUmVjckxWMUZqYnByZmRUTmlUeWFJMGY1dmFTM0sxUUlqOGJIZUJqTGFsNlpOU3FhczIzNkFWczU5OXNMNkxGVUlxcUUzZ1BjbXFKUGsybzZud1c0V3ZQckVCMEZkdHRyQjVkYXNpbW0zeHIzV3FMSXNHVnhFWXJpdWZaclRBeXJCWXBpajk0bDBuNW9JbHh6c0hDdXlHQkc5bnFaYXNxM3plWGxoRtIBogJBVV95cUxOdHB1dVpLQk9Yd1NNMjRuZ1BIS0xOd1NWTG5ycmRJRDRhQnlsTEJvY3pVMXlHUllWUkFJTmV5TV9tS0RIYThFTVFTSEptVjFKSWI2UlBmdDRpSEVYZ3o0czVtZ0xzSlhURExXdkJPdWRZcDBzXzdoUDhXUWloMG43VGtYcjA5bnNuOHE1bG5XTEJ6Y19OQjRLNUNxdjBHMkstY3cwTkhnVmdIRWwyZ2JwWjZmQWp4ay1ZaHpQQW14Z25DTjJEU1ZLVWVtQ3Vzem9IeFg0bXNuZllQTmo1Ry1NeHZDWHBYRlNXRlh0U2w4WVF2WFhieWZjbTFJZ19xa1lOcVJvS2ZTR1BsblZ5aXkxbE5IZWZnY3BSMnFjU1pZRUV1dw?oc=5",
+   "headline": "Milwaukee, sparatoria in un centro islamico. Assalitore è morto in ospedale",
+   "srcs": [
+    "RaiNews",
+    "Corriere della Sera"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-12/n-2026-12-12-1516b1d3.json"
+  },
+  {
+   "id": "n-2026-12-12-6725082b",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Natale in guerra: tregua, attacchi e decisioni",
+   "summary": "Nel 2026, durante le festività natalizie, Ucraina e Russia hanno accettato una tregua, ma intanto ci sono stati attacchi violenti e nuove decisioni politiche.",
+   "date": "2026-12-12",
+   "ref": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVTJ5VjZrcUVLQTR5Y3JUbVBwN3ZlcDRYeDJ6Q1ZvN2NsTExHeXJJNkR5YmZEbk5mOVA5UjNYM25ZdTR4dlhqbld6ZUpmTUpydTFrSTE1bEpfVm8wVTRpc2tTUzl5dXV1RXdJUDdMTFdmem91WkRKbmNWVkZTTElBcDlOQkxvdTJ3aTNEWGdNZHhZRjkzaUZpMVNpX1FKaXdDbEs5Qmh6NUvSAa4BQVVfeXFMTmhaZzQtSlZidVoxUnpERWIzcGNzdUY0bE1kaDdwX0hES0ltQlZGR2oyTTBhdFc0QUduc0VhTjlMRUt0VmI5Vkc3MFgwNDBmQ21TOFBJV3RtZXRmVnpPYktFR1FtekdzSklqVGd6WHlXNmtJbmFVeVBCdmVyMUhEaFA5Mk03V0ZoSWFoWEZ2TUZVN3BMcjh2VjdHWnlOMm1IOE5Oak96ZF9sQVVsT1NR?oc=5",
+   "headline": "Guerra Ucraina-Russia, le notizie in diretta | Zelensky accetta il cessate il fuoco per le festività. Attentato a Kiev: esplode autobomba, uccisi quattro ufficiali. Colpito bus a Zaporizhzhia: almeno 20 morti",
+   "srcs": [
+    "Corriere della Sera",
+    "Il Sole 24 ORE"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-12/n-2026-12-12-6725082b.json"
+  },
+  {
+   "id": "n-2026-12-12-70718b5f",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "La magia dei messaggi nascosti",
+   "summary": "Scopri come i messaggi diventano invisibili, da Cesare a Enigma e al tuo telefono.",
+   "date": "2026-12-12",
+   "ref": "topic:crittografia:2026-12-12",
+   "headline": null,
+   "srcs": [],
+   "topic": "crittografia",
+   "chapters": 4,
+   "file": "contenuti/2026-12-12/n-2026-12-12-70718b5f.json"
+  },
+  {
+   "id": "n-2026-12-12-b5470dfb",
+   "kind": "fede",
+   "mode": "parola",
+   "title": "Elia, Giovanni e il destino dei profeti",
+   "summary": "Gesù spiega ai discepoli che Elia è già venuto come Giovanni Battista, ma non è stato riconosciuto.",
+   "date": "2026-12-12",
+   "ref": "bibbia:Mt 17,10-13:2026-12-12",
+   "headline": "Mt 17,10-13",
+   "srcs": [],
+   "topic": null,
+   "chapters": 5,
+   "file": "contenuti/2026-12-12/n-2026-12-12-b5470dfb.json"
+  },
+  {
+   "id": "n-2026-12-12-7255afdc",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "La Superluna della Vigilia di Natale: un evento luminoso",
+   "summary": "La Superluna del 12 dicembre 2026 sarà la più luminosa del 2026 e si osserverà in tutta Italia.",
+   "date": "2026-12-12",
+   "ref": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORk9tWWRaRTI4d3BEQTZEMFZuVTZPdHVNWFcyTERKSDhuTktmOWxYU0FUM3EzblFnQ2tKN1UwQTZ3RGJpMWtQUVgxaEV5aUxxYVF2QWdjcjhZNzViZmxlclZmR2RFYnVRTTF2NEF0bjhQNktlSWlPX2EtbkNvRG1tVmlFUUtwSE1PM3VEX09CWXhMV1lHcmJGbWMwUl9VajU3Sm5mcTE2MGgtUnZMY1FRdnNRcEpId3A5R3RORFprWlFQeTJyNzFUcTU3aWRGNFlsa0FDXy1iVUI?oc=5",
+   "headline": "La Superluna più luminosa del 2026 illuminerà la notte della Vigilia di Natale: come osservarla dall'Italia",
+   "srcs": [
+    "iLMeteo.it"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-12/n-2026-12-12-7255afdc.json"
+  },
+  {
+   "id": "n-2026-12-12-ae371c8f",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Pasolini e il male: libertà, sofferenza e resistenza",
+   "summary": "Pasolini parla di come affrontare il male: conservare la libertà di agire e non rassegnarsi all’inevitabile.",
+   "date": "2026-12-12",
+   "ref": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQanIzLU9OUkx4SUw0SHlFdldTejd3MGJLUVJaeTBhQXZnWUU1dERtalhfNUFQVjFVWHJuTk9UMmtTSUppWkYzSTh3dUdtVW1mS3lnVUJmNENycFVLY3dKeVBFTGRFdVhHelQxeTNmcHRseEh4YXJXSDI5SDZzN0xnVFdtWmxhVXROcFR4RS1oSm9BVTlycXlic3ZlV1hPRXd3MVE?oc=5",
+   "headline": "Pasolini: di fronte al male conservare la libertà di agire, non rassegnarsi all’inevitabile",
+   "srcs": [
+    "Vatican News"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-12/n-2026-12-12-ae371c8f.json"
+  },
+  {
+   "id": "n-2026-12-12-d122f8b9",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "La Fed alza i tassi: cosa cambia per i mutui in Italia?",
+   "summary": "La Federal Reserve (Fed) ha deciso di alzare i tassi di interesse, e questo potrebbe influenzare le rate dei mutui in Italia.",
+   "date": "2026-12-12",
+   "ref": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVW9xYWpvSThESGYtYXdkcXo4NFd5dm9ZQnc3Q2ktOHRRZ2hBakdTdzRSZnpxSV9jWnVTa0tIZElqcjZLVDFRaDlodHN6UnR3MDZrR2xxRjJJbnlkZ2FkcnVaZ0liTVZIR0JjNmhodTlUaDBnX1h4eWhELXpRRDFFR3l0YlFLVU9tZW9vcmRNQzduTWxRMkhJZFNJYmR6ZlRTR0xYUC1lVnlIUy0zOWtEZ1RnU2JvWERuaXB0N0VMSFhiemo3UDdUMmczaVFRQTBrOVFlS2xOeS1jNmc4aEthVg?oc=5",
+   "headline": "I broker alzano le previsioni sui rialzi dei tassi dopo l'orientamento restrittivo della Fed",
+   "srcs": [
+    "MarketScreener Italia"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-12/n-2026-12-12-d122f8b9.json"
+  },
+  {
+   "id": "n-2026-12-12-9a79cef5",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Sanremo 2027 e la canzone del bagnetto",
+   "summary": "Primogenito ha cantato una canzone scritta nel bagnetto di sua madre durante Sanremo 2027, scatenando emozioni intense in diretta.",
+   "date": "2026-12-12",
+   "ref": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY2ZxTnlJeUpfVklhZVBCZ2dZTGhnT2pMY2tZWXQ4dHFPazJaU3V6WEczTy1FM2xpTTVVcXZhaEMyMnFzYVdqdmFjUTlHYXV4VkMxbnhBa2Q1TGhvMXJPbjNjTVFkSDZ1ZUxnc3o0bDVzNktZb1MxNERVcTNKNmVTd0YxWkZSS244TlhjRnVtQVEtWEFWT3pfcXJjZG1ZWWpscFVVbnRUZGEzYUV1ZGh1VGlleWpwNXFLUzlKM0tjcEFFN3pjUzU5U0FScHU2cS1zNzJjRktZUWtaYmR5dUprZFJReVdZM19mXzlTOGE1WmQ?oc=5",
+   "headline": "Sanremo 2027, Primogenito scoppia a piangere in diretta: “Ho scritto questa canzone nel bagnetto di mia mamma”",
+   "srcs": [
+    "Il Fatto Quotidiano"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-12/n-2026-12-12-9a79cef5.json"
   }
  ],
- "aggiornato": "2026-12-10T09:23:20.917463+00:00",
+ "aggiornato": "2026-12-12T08:21:49.322192+00:00",
  "modello": "qwen3:8b"
 }
