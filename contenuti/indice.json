@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-06-da70e94e",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Frontale: Un morto e un ferito grave",
-   "summary": "Un incidente stradale ha causato la morte di un uomo e un ferito grave, in un contesto di un mese di sinistri simili.",
-   "date": "2026-12-06",
-   "ref": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wcjJYcHltX0twNWRBTFNfZHhqQ05YekRPaGd3WGxHSmJuSUF0STBOejRuRDZfOHpLdURSenp0QUUzc3pPS1F4UmxuMENMeURFQl9td3dhT2w3N29fQ2JpUWhxVGVzQW5SZGc?oc=5",
-   "headline": "Frontale: un morto e un ferito grave",
-   "srcs": [
-    "Crema News",
-    "ViterboToday"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-06/n-2026-12-06-da70e94e.json"
-  },
-  {
-   "id": "n-2026-12-06-61968cea",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Gaza, una crisi che non finisce mai",
-   "summary": "Gaza vive una crisi umanitaria senza precedenti, con alluvioni, mancanza di aiuti e morti evitabili.",
-   "date": "2026-12-06",
-   "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazlJWXFobXQxTXBzWF9LdVVTOTY3UDBUcmo4UXlsZ1Z3eTVNRmo5TG9JUkRBX2NmZmVLd0hjUm9vSEVrb1c1ZjlORjhUaXAydTBnV19WNVRjV0hjRHhoQm1yaFl5bm85SWhJNV9PbWxhUlB3T0Z1OEh3azBrRnRCN18zNk45d1FmdXFNcDg3bmQtcHM3Y3ZKTTdQQ2pLVURiSTFpbGxn?oc=5",
-   "headline": "Municipi di Gaza dichiarano lo stato di disastro, «crisi senza precedenti»",
-   "srcs": [
-    "Il Sole 24 ORE",
-    "Open"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-06/n-2026-12-06-61968cea.json"
-  },
-  {
-   "id": "n-2026-12-06-e86f5cc4",
-   "kind": "passione",
-   "mode": "scoperta",
-   "title": "Scacchi: il gioco che ti fa pensare",
-   "summary": "Scopri come i scacchi allenano la mente e nascono da un antico gioco indiano.",
-   "date": "2026-12-06",
-   "ref": "topic:scacchi:2026-12-06",
-   "headline": null,
-   "srcs": [],
-   "topic": "scacchi",
-   "chapters": 4,
-   "file": "contenuti/2026-12-06/n-2026-12-06-e86f5cc4.json"
-  },
-  {
    "id": "n-2026-12-07-deec26ea",
    "kind": "notizia",
    "mode": "full",
@@ -617,8 +569,59 @@
    "topic": null,
    "chapters": 7,
    "file": "contenuti/2026-12-16/n-2026-12-16-60612ccd.json"
+  },
+  {
+   "id": "n-2026-12-17-07085c43",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Un errore di tiro, quattro vittime: come un incidente può scatenare una guerra",
+   "summary": "Un errore dell'Idf ha ucciso quattro soldati Onu in Siria, mettendo in discussione la sicurezza e la neutralità dell'organizzazione.",
+   "date": "2026-12-17",
+   "ref": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM21kQk1SSk1zeHREQkgtLTFTODI5dXZYQXo2OV93M0xrV1habDBlVDNWR0NnX3hJSTkxQ0paU1NsYVI0OG9za05oa1gyUlJxWlloeHZnQUY1b2xiYmtlZ2RUVlJLNXB1QnJHUHlSblptQWxLYTMwa0VBQTZWTUh4czJBMGVTR1NJZ20yRTNRNGRKYUdVMzV2MTZIdG1QVjFBQzA5Vg?oc=5",
+   "headline": "L’Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
+   "srcs": [
+    "Il Sole 24 ORE",
+    "Sky TG24"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-17/n-2026-12-17-07085c43.json"
+  },
+  {
+   "id": "n-2026-12-17-0088ed3b",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Un aliscafo contro gli scogli a Ponza",
+   "summary": "Un incidente marittimo a Ponza ha visto un aliscafo urtare uno scoglio, causando feriti tra cui il comandante.",
+   "date": "2026-12-17",
+   "ref": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlpxNWRaZkR4QWZOd25NRENUYWpMVmllQ0xYM1lIRHNuUzJHeE0tRGV4TF9TVEctelVVQ2hZU2NIaUdkOXNsOGVWZ1ZFMmZFNGRKd1RuTl9EMXRvUTAtTFl4dUZHUlRiWGpWSUsxZkQzT2RpaEM0MWdkWk8xTlpqMU1LLUFEbHE1VjVhdkY5NFVRNXZfOE5FUGdINnFweTlxVzZmMGQzY0p0WkVkaFhjZENqY2h3aFlEREYwNUJ4ZFJ2RlhG0gHKAUFVX3lxTE9FR29naG9oR0V1TmlMLVV0MVppRjlPbzBRYTdWd3RoSTlVOEVzZ0ZKXzM2Nm5TTkQxY05PMHAyQUo4ZkxldUNKMktvRnJLS19Ua1AweW9xUEdra3p0cEo5Z2lqZ0JiWlR2YTAzU01NR3JxdndFa0dCVHhGWXlGcmp2ZkdlbmU3SF8yYjdzM1Y2YjYzUDFicmJUODlCOGFMOXRnR2hqbllOMUZPWHEyVUpDRE16Uk0tSFc1UUc0ZjNOVzZuZTVBMmJXUHc?oc=5",
+   "headline": "Ponza, un aliscafo sugli scogli. 7 feriti, due gravi tra cui il comandante",
+   "srcs": [
+    "RaiNews",
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-17/n-2026-12-17-0088ed3b.json"
+  },
+  {
+   "id": "n-2026-12-17-15bf46e0",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Piazza Affari in rosso: il lusso pesa",
+   "summary": "Le Borse europee, tra cui Piazza Affari, chiudono in calo per la crisi del settore lusso.",
+   "date": "2026-12-17",
+   "ref": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObU5iZUduT0J1MjhsN0pVQnBDUXlzTUFWaHNGTHczNHh5b3BOd3dUUDRfTWNtVG9rcXp3MDJVc1lvZ2tMQjJxZ0RKaEdvVUtqZnJhMGlWdVFFV3RmYlZDU3BVSEJIMW9WWm5HUFF0MUdJLXNsTmdBRzBBSHpURHN4djZjdlJ5dTJYZzUwOGFUZnNtLTBTQXpzQ082WWZReDVPM041aTRLeTltUUFtSGxmZ3FwOTRpcUlfMTRRWlpiTmEtWkF6T05IekgtWk1NQTBweWVOeHltUWpuVnZZX3Jsd0w0dHdQdkJ6?oc=5",
+   "headline": "Giù Piazza Affari, appesantita dal lusso, con le altre Borse europee",
+   "srcs": [
+    "Borsa Italiana",
+    "Websim"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-17/n-2026-12-17-15bf46e0.json"
   }
  ],
- "aggiornato": "2026-12-16T10:04:54.715687+00:00",
+ "aggiornato": "2026-12-17T08:32:35.968788+00:00",
  "modello": "qwen3:8b"
 }
