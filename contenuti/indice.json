@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-07-deec26ea",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "F-16 Usa precipita a Hormuz: fuoco amico o missile iraniano?",
-   "summary": "Un F-16 Usa è precipitato nello stretto di Hormuz: le fonti parlano di fuoco amico o attacco iraniano, in un contesto di guerra e tensioni nel Medio Oriente.",
-   "date": "2026-12-07",
-   "ref": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Dem1DaVhPMTlZZldIai1VMTZVX2dDczZBSFBpTU1WelF5amRqa2VjZTRJNXVGejZCN0ZaZlp5cW5XeFNRSlpOUGlMdDBzeHVESFJydVZlcGIyT1F4QVNhZ2RwWjFhNXNxQ1VqSjBzdU5RZElyLXB1dHNrVQ?oc=5",
-   "headline": "Guerra Iran, Usa: \"F-16 precipitato a Hormuz è stato colpito da fuoco amico\"",
-   "srcs": [
-    "Sky TG24",
-    "Corriere della Sera"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-07/n-2026-12-07-deec26ea.json"
-  },
-  {
-   "id": "n-2026-12-07-38bad798",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Monossido e incendi: due incidenti a Grosseto e Milano",
-   "summary": "In due città diverse, Grosseto e Milano, si sono verificati incidenti pericolosi legati al monossido di carbonio e a un incendio, con diverse persone in ospedale.",
-   "date": "2026-12-07",
-   "ref": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd0dadmo1WFZXU3U2OXlUMFBSNTFmdFNjUHliUG5WbVVESU1wanRadEVVM3Bxc3paS0wxeFFsN1Z6RDBvMHpWRThCVlNBbER0ZVdDQmIyeFdLNlBaeTh6b3gxUThwTkkwXzlfUkpXVUVMclE0UnY2czB3TUNCMEp5elZlQ0YxVGVKc0E3Q0R30gGTAUFVX3lxTE9MZzNkV3ZrLTQ0a1BLYTFid3p5V3FoeXVrNXhJN05ZSzFmcTJVSzFGNW5CeTJOaHdsM2VUZVVob1ctZEtoblJFdjZjS1ctN18zQVpPbk1oZGtGOEJ1WDNrU3VuVC1uN2Y5R202bk5UYk9DUEVBRHlVNXRnRTlhc0toelNfalJvV3Z0eXhJeExrb2pLRQ?oc=5",
-   "headline": "Monossido nella palazzina, 20 persone in ospedale",
-   "srcs": [
-    "ToscanaMediaNews.it",
-    "MilanoToday"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-07/n-2026-12-07-38bad798.json"
-  },
-  {
-   "id": "n-2026-12-07-68c33b74",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Leone a Sant'Eligio: una parrocchia che non abbandona nessuno",
-   "summary": "Il Papa ha visitato una parrocchia di periferia a Roma, dove la solidarietà e la giustizia sono il cuore della comunità.",
-   "date": "2026-12-07",
-   "ref": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYV94N3RNemJqRERqaUoyTEVVQ1R0elJubVFNby04OHJaOVZMUUVleHo3UFVRT25nWUczblA5ZHk2dWwyY3ZlQVFWcVBTZjhpOG51NXBJdWtqdENLOEhyXzBza3JHYS16c2lvcDVkSVp0QVprdm81ZEMtUS1wdnlRYUlpYkhJTExWMFhWVkdDMzItRTVsazJELXlieS1pVUExMWk2QTNwQnlGZVU?oc=5",
-   "headline": "Leone a Sant'Eligio, la parrocchia dove nessuno è lasciato \"fuori\" o \"da solo\"",
-   "srcs": [
-    "Vatican News",
-    "Avvenire"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-07/n-2026-12-07-68c33b74.json"
-  },
-  {
    "id": "n-2026-12-08-82b95407",
    "kind": "notizia",
    "mode": "full",
@@ -620,8 +569,166 @@
    "topic": null,
    "chapters": 7,
    "file": "contenuti/2026-12-17/n-2026-12-17-15bf46e0.json"
+  },
+  {
+   "id": "n-2026-12-18-7bb18471",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Conte e M5s si scontrano su armi all’Ucraina",
+   "summary": "Conte e il M5s si sono scontrati su una proposta di mediazione per le armi all’Ucraina, con il M5s che ha rifiutato la proposta.",
+   "date": "2026-12-18",
+   "ref": "https://www.ansa.it/sito/notizie/politica/2026/12/17/no-di-m5s-alla-proposta-bonelli-fratoianni-anche-loro-sono-per-le-armi_ce7841ce-bf14-49a6-8311-34c10346b08e.html",
+   "headline": "No di M5s alla proposta Bonelli-Fratoianni, 'anche loro sono per le armi'",
+   "srcs": [
+    "ANSA",
+    "la Repubblica"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-18/n-2026-12-18-7bb18471.json"
+  },
+  {
+   "id": "n-2026-12-18-559dfc7c",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Un segnale radio da una stella vicina",
+   "summary": "Una stella vicina ha emesso un segnale radio misterioso: potrebbe essere un segno di vita aliena, o un fenomeno naturale mai visto.",
+   "date": "2026-12-18",
+   "ref": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFlGYVpTZ2dmVF9OWEIyMXNGR2tURmZvX3lzQ3hXczhhRjNjbUlxdFhqUVBEdS1FU2lvcjV1bF9YR2JnWmRGQXQyOG5PQ2NKRm1hU1dPdnlPeEJMdHlfajNNdm43T2stZzNpdjdyOWRnVEY2eUVnZmpLSEt2bHVOdWpubUZVNGlvZ2dkbEpfX3BtTG84RlNET0R5R1o1SDdOQ09meXAwV3l2TEVTR2hwam9fdzJTZ3NhVlMw0gHAAUFVX3lxTE40Wkg5WUtwSllRbzZYY2VKUFlXVmVvNnVPTFQ5Mi1YWGVMTjQxU3JDRWgxSnpBR1pZUW9GM29sX3RyM3hna3Jma3hhN1hXeFFSS2RqQ2loNnc0NVhHelM3WWZYSXBvczY5ODBTOXBJek1jY0Y2SDNmNmh5ZV9PSnVnMThYcGhYWkVQM3JTaGQ1TTNfSktHWWpsUzdrSE1aVmt3MmFkVnc3RlJwWDhibVduOW0xbzAtQ0NzWWtkQ19jRQ?oc=5",
+   "headline": "Una stella vicina ha emesso un segnale radio misterioso: cosa si nasconde dietro?",
+   "srcs": [
+    "Libero",
+    "Media INAF"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-18/n-2026-12-18-559dfc7c.json"
+  },
+  {
+   "id": "n-2026-12-18-b38a99e6",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Eisenkot sospende le bombe, Trump aspetta",
+   "summary": "Il premier israeliano ha fermato le operazioni militari in Siria e Libano dopo un attacco contro un'unità delle Nazioni Unite, mentre si prepara a incontrare Trump.",
+   "date": "2026-12-18",
+   "ref": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/idf-sospende-lanci-di-mortaio-in-siria-e-libano-dopo-attacco-a-base-onu_a47316b6-df4f-467b-8398-9fa66e69b50a.html",
+   "headline": "Eisenkot ferma le bombe in Libano e Siria, martedì da Trump",
+   "srcs": [
+    "Corriere della Sera"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-18/n-2026-12-18-b38a99e6.json"
+  },
+  {
+   "id": "n-2026-12-18-f8c08663",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "Fotografia: Luce, tempo e immagini che raccontano",
+   "summary": "Impara a vedere come la luce, il tempo e la composizione creano una fotografia che non solo cattura un momento, ma lo racconta.",
+   "date": "2026-12-18",
+   "ref": "topic:fotografia:2026-12-18",
+   "headline": null,
+   "srcs": [],
+   "topic": "fotografia",
+   "chapters": 4,
+   "file": "contenuti/2026-12-18/n-2026-12-18-f8c08663.json"
+  },
+  {
+   "id": "n-2026-12-18-fda92953",
+   "kind": "fede",
+   "mode": "parola",
+   "title": "Gesù nato da Maria e il ruolo di Giuseppe",
+   "summary": "Il Vangelo di oggi racconta come Gesù è nato e il ruolo di Giuseppe, che ha scelto la misericordia e la fede.",
+   "date": "2026-12-18",
+   "ref": "bibbia:Mt 1, 18-24:2026-12-18",
+   "headline": "Mt 1, 18-24",
+   "srcs": [],
+   "topic": null,
+   "chapters": 5,
+   "file": "contenuti/2026-12-18/n-2026-12-18-fda92953.json"
+  },
+  {
+   "id": "n-2026-12-18-de7175d9",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Sanzioni Ucraina-Russia: Cosa è successo",
+   "summary": "L'Unione europea ha adottato nuove sanzioni contro la Russia per rispondere all'invasione del 2022 e sostenere l'Ucraina.",
+   "date": "2026-12-18",
+   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVUNjWVg4MEhHT1VzY3ZSZmJBYWNjdDN4cDZXaU9zZUgwYkVHUDJ3NjVGdVJqZmc5cXV4TE5QMnFTVXYwSjRWNkdBLUJSVGFTM3RhNndfMmNnX0RLMnVHWUtpbXc0Rm9LWEVlVHFOajVwQ1haOTVnOHVyd25aRVUydlZ4c0VNejNt?oc=5",
+   "headline": "Guerra Ucraina, il Consiglio Ue adotta ufficialmente le nuove sanzioni alla Russia",
+   "srcs": [
+    "Sky TG24"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-18/n-2026-12-18-de7175d9.json"
+  },
+  {
+   "id": "n-2026-12-18-5971eda3",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Endrick chiede di andare via: un giocatore e un club in bilico",
+   "summary": "Endrick, giocatore del Real Madrid, ha espresso il desiderio di lasciare il club per unirsi al Milan, scatenando un dibattito su mercati e scelte personali.",
+   "date": "2026-12-18",
+   "ref": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX1FfVTFLdEtPYnRPRzN4RHJ0U0VwNHhzSXY3WDExTjhBZ1hPSmJsYWZ5cFkxaHBwdVdfREFzSmxuOW5lb0JORGppWFJCUk5qZWRUMzdINTVLVlVUbnpFVXZYbkRWb1NUVFh2eXpZb0s2eUcxRlAtemJMUTJENUFYTE5qOUxQSkRyLTRIaVVtNW5hbmhaMHFxZnZSWmw5UU55Mlc3WUdfRHFpdGh3U0U3VHhoa1RDYWY3bzFqZWNDcm45SkUxS0VrYXRGTm9YYmI1RnlPMGk3VdIB3AFBVV95cUxQV1paM24tSmxLMU1WN1pGUmNJeW9WeUY5YjlIbDgxRTIzYVgyWjR4dkZaVnhhZGNkLXEwR0RQdnpyWGtyQk5aYnVVQXNQUW0yRGxTVEZyZ0FHblRtT2xta25KT3Y1NUR6MDBfR0dPa25tSEMtNEhQZUI4eU1vWVdna29fb0FUbTZjOXBvdkUxMzE3eDU3YXpSbzBlVmo2T1FBOGVtZmZyVHY4ZVdubTNuZVZVRldpdVI4cTAxZUJ1TmdZamtxVzVMUklvYzF4WnAtR0ctSms2dUt6M0x5?oc=5",
+   "headline": "Endrick replica a Mourinho: \"Voglio lasciare il Real\". Il Milan ci prova, idea Forbs in alternativa",
+   "srcs": [
+    "La Gazzetta dello Sport"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-18/n-2026-12-18-5971eda3.json"
+  },
+  {
+   "id": "n-2026-12-18-e648865d",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Guerra Iran: il silenzio dei lanci e l'attacco alla base Onu",
+   "summary": "Un attacco alla base Onu in Siria ha portato Israele a sospendere i lanci mortaio in Siria e Libano, segnando un momento cruciale in una guerra complessa.",
+   "date": "2026-12-18",
+   "ref": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5MDZpLTB5bHR0VWtrWjNHdEZtWDVlNWwwMmVCVEdmTnVzSkFHVTFsQ0dLbi1fMDNBYkc0SnpWWHZuenV2VHlPWHpaZG1INDB4QXBFdXN5MTJvb1dfa2xKUFktdDRFR1F1UldrZHREUEM4ZXZ1ZnNrZHd0MA?oc=5",
+   "headline": "Guerra Iran, Idf sospende lanci mortaio in Siria e Libano dopo attacco a base Onu",
+   "srcs": [
+    "Sky TG24"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-18/n-2026-12-18-e648865d.json"
+  },
+  {
+   "id": "n-2026-12-18-6fe15507",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Atalanta, poker agli ottavi: vince Conference League",
+   "summary": "L'Atalanta ha battuto 4-0 il Mjällby e ha vinto direttamente gli ottavi di Conference League.",
+   "date": "2026-12-18",
+   "ref": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnZhbi1ocVpDM3J1VTQ2M0pTRGVSOVd1U3c5RXpUbmE0SFZYMldZQ0N5YVNoLVAxMjRYWVIwbjRHUXk4VHQtWXJXRVFPRU1TMUNPQ0FKMFhVQlBDb1Y3Sk8tUE9UVkJjLXJuTHVyS3lWUU5KSnpWNDJrLThHZHVaUWxPb3RKcXUycW5XWDkxdTBpbWRUYWM4bGJRdGc1OS14Q1E?oc=5",
+   "headline": "Atalanta, poker per gli ottavi: Mjallby ko 4-0",
+   "srcs": [
+    "Sky Sport"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-18/n-2026-12-18-6fe15507.json"
+  },
+  {
+   "id": "n-2026-12-18-da67093c",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Perugia vince il girone al Mondiale per club 2026",
+   "summary": "La Sir Perugia ha vinto tutti i match del girone al Mondiale per club 2026 e si è qualificata per le semifinali.",
+   "date": "2026-12-18",
+   "ref": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUXg0aFB1TzExaUcwenREQ1BnNHZvU2VBUjI3VDBTT0dKajhFeEF2Wm83YnNHeVk4eS1sdXRRdnZUVFgzbVU0UHEzYy1JNWxCNlJRLXBEeFZNODRKOGVYMF9idF9jUlJyVzFqbF9LRUxkeVZFcEM4eFJ3c1Bzc0hMM3ZNanVLdHltcFdHN19wZWZaQUpuY1BHeHdqRnBCc3NHeF9yRE9NTnd4SnR0bzI3QlZ5WXF1aHNzSVJjZtIBwgFBVV95cUxNN2d0MW9SaWdLNzBPU09oRXlOSjBsWGlfLVpqZ0Y1Ry01QUVKZGpGcjFrcmpQSmlLeUN1ZW9ISzVrMnVtNVYwNllMYllyRHZ2M2UyY0JvaFlab1A3a19PdjN1aF9wV3RDTHp0TzJ0SHhnRlo2TF82RWJZOGFua3g5X2JmeF9nVzdONFlZNHdaeGJMdWh6UVVSQ3ZJRGRsanhmZGJ6enAxcTM0Ym5nak81cEUxSzVBQURoS1dLcVlhSVN0Zw?oc=5",
+   "headline": "LIVE Perugia-Jakarta 3-0, Mondiale per club volley 2026 in DIRETTA: i Block Devils chiudono il girone a punteggio pieno",
+   "srcs": [
+    "OA Sport"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-18/n-2026-12-18-da67093c.json"
   }
  ],
- "aggiornato": "2026-12-17T08:32:35.968788+00:00",
+ "aggiornato": "2026-12-18T05:00:10.215886+00:00",
  "modello": "qwen3:8b"
 }
