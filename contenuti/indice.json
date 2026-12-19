@@ -1,102 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-08-82b95407",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Zelensky e Meloni: amici, ma non si fermano",
-   "summary": "Zelensky e Meloni si dicono amici, ma continuano a combattere la Russia.",
-   "date": "2026-12-08",
-   "ref": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/zelensky-meloni-unamica-ma-continueremo-ad-attaccare-le-navi-russe.-_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html",
-   "headline": "Zelensky: 'Meloni un'amica, ma continueremo ad attaccare le navi russe'",
-   "srcs": [
-    "ANSA",
-    "RaiNews"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-08/n-2026-12-08-82b95407.json"
-  },
-  {
-   "id": "n-2026-12-08-0a90d422",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "La Scala e l'era Chung: un inizio di stagione",
-   "summary": "La Scala ha aperto la sua stagione con l'Otello di Verdi, segnando l'inizio dell'era di Chung, un direttore d'orchestra sudcoreano.",
-   "date": "2026-12-08",
-   "ref": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTVk2dUNSNmcxQjFxNS1HNktIaWdGN1ZTdUdVUlYtTzdhR3B3MDRiQ3NOcEVnbDNSUWZya2xiaTZxbjJfUUJCOVBRQkFaem0zcTBQejlJX2luTFB2SEJ1cTRsN0ZqWGNBTmJlOUNIeW1meHUyTUJkaHNpNFBSMUtwZlM4LXR4TE9uU053MU9zN3h3ZHIyR255T2VUYVZ2NGhhWTlJb2NzSGJxRFgxbnNsR2lwM1dBLWlhRW9XQnVCcVVpbHhia1VsbUxjX213Q0c3S0NQM3dsVnZpb1BTSWtwblZlcGh5bWFJZllTZ9IB8gFBVV95cUxOazBycExDVXZ5VUJBY2lRNVo3ODhOX1ltSVp6Umd6RlNjenQxZVZFV2wyV3g3cEh1d0dPeFptNGpzT2lKaVBYTVFBaHhZYl9CWFpUcGV0WnJ5OWx3ZUJlNjNsVEZNU3hJbGROMHdQVV9jUXhHMVhkbmthQThGYVBNWkZfekxUQThEZ0FDYm9iYVRPRFVaYXZYS0d4TUNUTFpkNXZCaUdIUlRlZ0xWX1FORWRYZ05WU3lzSE1Zd1R6aXRjOFR0aTNlRG1McktTSEoxTDRwNG9rV182RVFleVBmQVZlMFNFSWZla1VPVXpUelFkUQ?oc=5",
-   "headline": "La Scala inaugura con Verdi e l'Otello, inizia l'era Chung",
-   "srcs": [
-    "ANSA",
-    "Adnkronos"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-08/n-2026-12-08-0a90d422.json"
-  },
-  {
-   "id": "n-2026-12-08-552e6266",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Giorgetti chiede ai fondi pensione di investire in Italia",
-   "summary": "Il ministro dell'Economia Giorgetti invita i fondi pensione a investire in Italia per sostenere l'economia del paese.",
-   "date": "2026-12-08",
-   "ref": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQXzZleEFNWFdzUEl2LVZCc3g5RV90dGZrZThwR2FYa0x1cUF6bXkycHI5SDRBMDdyYjN1QllIWHdqTVg2TXlFY2JiRFdpemZPTVlsTDhRM1hMQ0F1RGZDaGgwMWlESzhBZFdCMzRSZXlBZXhPb3c1SXVuMEJjdGxxZU5KQ3Y1UHZQZklGQ05XaGxHNkZ5YU9yUEVvSUpLTE94VEtLUF9sczhNSGc5SHN1ZGw3OV9icjNCb1RUdHhBYWhGdEdmcFVSZy1MY3lIdGxIczJIckpsdkVHczJmd0ZaVlFwOFJ1MmM?oc=5",
-   "headline": "Giorgetti fa appello ai fondi pensione, investite in Italia",
-   "srcs": [
-    "ANSA",
-    "Corriere della Sera"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-08/n-2026-12-08-552e6266.json"
-  },
-  {
-   "id": "n-2026-12-08-d9fe6936",
-   "kind": "passione",
-   "mode": "scoperta",
-   "title": "Firenze: la città che ha inventato il mondo",
-   "summary": "Firenze è una città che ha dato origine a molte idee moderne, da arte a economia, grazie a personaggi come i Medici e artisti come Botticelli.",
-   "date": "2026-12-08",
-   "ref": "topic:storia-firenze:2026-12-08",
-   "headline": null,
-   "srcs": [],
-   "topic": "storia-firenze",
-   "chapters": 4,
-   "file": "contenuti/2026-12-08/n-2026-12-08-d9fe6936.json"
-  },
-  {
-   "id": "n-2026-12-08-989716dc",
-   "kind": "fede",
-   "mode": "parola",
-   "title": "Maria e il «sì» che cambia il mondo",
-   "summary": "Maria ha detto «sì» al piano di Dio, aprendo la strada al salvatore. Oggi celebriamo la sua fede e il suo coraggio.",
-   "date": "2026-12-08",
-   "ref": "bibbia:Lc 1,26-38:2026-12-08",
-   "headline": "Lc 1,26-38",
-   "srcs": [],
-   "topic": null,
-   "chapters": 5,
-   "file": "contenuti/2026-12-08/n-2026-12-08-989716dc.json"
-  },
-  {
-   "id": "n-2026-12-08-c9bca68e",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Lavoro in più, stipendio uguale: Mercedes e i sindacati",
-   "summary": "Mercedes ha trovato un accordo con i sindacati per aumentare le ore di lavoro senza aumentare lo stipendio, per salvare le fabbriche.",
-   "date": "2026-12-08",
-   "ref": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBQmdpUlRZcHNWYzM4Um8tZnJscXNIWUhrTmUyQ0VoQl9yTy1jWE5pLW5SaXBkSmU0QXVJbElfc0ptdnlobUFrOG01em9MZkk3bTRxbVhKUEN1Snd6cWN3MXVGTlFhZEVSX2dsclM5WGpMcFU?oc=5",
-   "headline": "Mercedes: accordo per 2,5 ore in più a settimana a parità di stipendio",
-   "srcs": [
-    "HDmotori",
-    "La Verità"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-08/n-2026-12-08-c9bca68e.json"
-  },
-  {
    "id": "n-2026-12-09-3dac9a16",
    "kind": "notizia",
    "mode": "full",
@@ -727,8 +631,170 @@
    "topic": null,
    "chapters": 3,
    "file": "contenuti/2026-12-18/n-2026-12-18-da67093c.json"
+  },
+  {
+   "id": "n-2026-12-19-c99a7989",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Condono e silenzio-assenso: il dramma dei privilegi",
+   "summary": "Oggi il governo ha dato il via libera al «silenzio-assenso» per il condono idroelettrico, ma ha fallito nel reintrodurre il condono del 2003, un tema caldo da mesi.",
+   "date": "2026-12-19",
+   "ref": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+   "headline": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
+   "srcs": [
+    "Il Sole 24 ORE",
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-19/n-2026-12-19-c99a7989.json"
+  },
+  {
+   "id": "n-2026-12-19-18daff4b",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Luigi Mangione e l'omicidio del CEO: un caso che ha scosso il mondo",
+   "summary": "Luigi Mangione è stato condannato a 35 anni di carcere per l'omicidio del CEO di UnitedHealthCare, un evento che ha suscitato grande scalpore e dibattito.",
+   "date": "2026-12-19",
+   "ref": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/luigi-mangione-condannato-a-poco-piu-di-35-anni-di-carcere_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html",
+   "headline": "Luigi Mangione condannato a poco più di 35 anni di carcere",
+   "srcs": [
+    "ANSA",
+    "Corriere della Sera"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-19/n-2026-12-19-18daff4b.json"
+  },
+  {
+   "id": "n-2026-12-19-ee2dc46d",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Il senatore che tutti temono: le audizioni al Senato",
+   "summary": "Un senatore statunitense è al centro di audizioni al Senato per accuse di violazioni del controllo degli esporti e sicurezza nazionale.",
+   "date": "2026-12-19",
+   "ref": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vNUlBUllmb3BoaVBCTW1VbVJRNVFXRVRVai1vMzZkLVlDYmluZ1ljSVJ6VGQtN0VuN3N5Y042MjNOOUh5QkhFaEpQclhGZndmeU96TTRjX2ZFQ1VGbVhyVTVxUkRxMGpOZ1p3emhoWmtFY0toc1pSNlhOZDBfZw?oc=5",
+   "headline": "Il senatore statunitense che tutti temono alle audizioni",
+   "srcs": [
+    "Il Post",
+    "Yahoo Finanza"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-19/n-2026-12-19-ee2dc46d.json"
+  },
+  {
+   "id": "n-2026-12-19-9096c4e1",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "I vulcani: la Terra che respira sotto i piedi",
+   "summary": "Scopri perché i vulcani non si sentono, come si formano e quali sono i più famosi in Italia.",
+   "date": "2026-12-19",
+   "ref": "topic:vulcani:2026-12-19",
+   "headline": null,
+   "srcs": [],
+   "topic": "vulcani",
+   "chapters": 4,
+   "file": "contenuti/2026-12-19/n-2026-12-19-9096c4e1.json"
+  },
+  {
+   "id": "n-2026-12-19-2c293521",
+   "kind": "fede",
+   "mode": "parola",
+   "title": "Giovanni, il figlio della fede",
+   "summary": "La nascita di Giovanni il Battista è un segno di Dio che supera le leggi della natura e ci invita a credere con gioia.",
+   "date": "2026-12-19",
+   "ref": "bibbia:Lc 1, 5-25:2026-12-19",
+   "headline": "Lc 1, 5-25",
+   "srcs": [],
+   "topic": null,
+   "chapters": 5,
+   "file": "contenuti/2026-12-19/n-2026-12-19-2c293521.json"
+  },
+  {
+   "id": "n-2026-12-19-0a44937f",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Perché i regali incartati male fanno bene",
+   "summary": "I regali incartati male possono essere più apprezzati perché stimolano la curiosità e la fantasia.",
+   "date": "2026-12-19",
+   "ref": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MMEdOZDFPWEthMm55cmFVSzJYTXp2Q1RvNU81TThuWUN3YWZBRUMtLUozY2ZUMl9vcGJWMnNjVnR1QjgwZVc0SDRCdnBjRUZ4LU5ER2xhY25KQ1JROTRrUnlibU9PQQ?oc=5",
+   "headline": "In difesa dei regali incartati male",
+   "srcs": [
+    "Il Post",
+    "Fanpage"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-19/n-2026-12-19-0a44937f.json"
+  },
+  {
+   "id": "n-2026-12-19-923a07b4",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Milleproroghe 2027: cosa cambia e perché",
+   "summary": "Il Milleproroghe 2027 blocca gli aumenti delle multe, proroga la carta d’identità cartacea fino al 2027 e introduce nuove misure per i medici e i servizi sanitari.",
+   "date": "2026-12-19",
+   "ref": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2N0RDFsLW9ReTJyWkdGbTlIa3RwelNuSWdsWExWcVY1ZnF6aUlhNzVZbFl0M1VSR3M4TzBpR3pNelg1dV9RclJRZkJfYWc4cXRVckhKeHR0VW9yVmh1UWU5NUtERFA2UHQ3YkE0U1M0WnNSVzlUdVJJanI1a21meXVSbTBodXZrbERtbEpUYkkzY002?oc=5",
+   "headline": "Milleproroghe 2027, carta d’identità cartacea e multe: tutte le novità in arrivo",
+   "srcs": [
+    "QuiFinanza",
+    "Il Sole 24 ORE"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-19/n-2026-12-19-923a07b4.json"
+  },
+  {
+   "id": "n-2026-12-19-a56cd240",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "La Banca del Giappone alza i tassi: cosa significa",
+   "summary": "La Banca del Giappone ha aumentato i tassi di interesse al 1,50%, il livello più alto da 31 anni.",
+   "date": "2026-12-19",
+   "ref": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSDFYcDlpLU9PQy1pX1dWcEVFemVIVmdzd0VHSEtOa19hNTdXeTQ1SzJWWVUxVkstZWtNQ3lhWXFway16Vl8tRVloZVptMGxvUUFNRTBPaE1Qa0JaYkl1aFFNTHp6aHNPS2FWRjlqa2hNSU1NalAzV2hidUpXZzAxMVJDTjJVaUpya1pQLVRBS1NtRkVUNldNeDdwWUlUUzJKU3pIczBYTHRlSzczUEh1OGkyeFYyZnlHNWhfdTU4QVhtRXNJVjdJZWE1Z29RMTh1VmVucG5SLTM3MmF2NWRWVA?oc=5",
+   "headline": "Bank of Japan alza i tassi all'1,50%, ai massimi dal 1995",
+   "srcs": [
+    "ANSA",
+    "Websim"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-19/n-2026-12-19-a56cd240.json"
+  },
+  {
+   "id": "n-2026-12-19-12dbb806",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Quando il telefono non è più un alleato",
+   "summary": "La voglia di non rispondere al telefono può nascondere un bisogno di pace mentale e una critica alla dipendenza digitale.",
+   "date": "2026-12-19",
+   "ref": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQW5sY08tQmttbWE5bWN4NERpUG9lOU51bFZkZDBweEVmUnRncGw3enZ2dzU5Ql9XNnVCWWZKWEhuemtPWG9SWEg5em9heHFYZC1xR29zRGJOWVJfOU9HWTlPS3Y0ZHIwdTBiLTJKb2tWZlFyeFdkOE16VkxMeEZ3cGFxMC1LTDV3eDk1YjhyYnU1MlVEc3ZhdW5Oel9tVS1RLXhjN2FGSGZINHFla1h6WWhZd2dqZw?oc=5",
+   "headline": "Provi fastidio quando squilla il telefono? Ecco cosa si nasconde dietro la voglia di non rispondere a nessuno",
+   "srcs": [
+    "Studenti.it"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-19/n-2026-12-19-12dbb806.json"
+  },
+  {
+   "id": "n-2026-12-19-20aef059",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Roma, eventi natalizi e Cinecittà aperta",
+   "summary": "A Roma, Cinecittà ha aperto le porte al pubblico per tre giorni per festeggiare il Natale con mostre e spettacoli.",
+   "date": "2026-12-19",
+   "ref": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeU1iZ0FJbXZSeG5QUC1UVVhIZ1c2b08tc2UyMFUxeWx5cGZsSnllU1VwNXRETjh3Wkxaa2ZHNEI3YUhaUUVwbHl0S3kxNFNLV0lXUHZEMGo1Mmd6b05GNFlHTlZvWkVUenJBb0ttVTBISjBxMFBFS2FVVVZPZVdKUXlZaDhwMmp3b3M2UkFxenA5Q1pxVUdBSnhMUW00OF9MN1Rpci00a1ltNXNjN0pBUFB5Vk9xS0kwS2hfVzd5SHhYTHfSAbcBQVVfeXFMUGpjQ3B6S1kzVUtxbzlHYUM0OEpldmwwRlFYNHV5R05mWWttTk83TWNEbGhkZUtCdG9fbUdVdGZFMUpicmN3Yko2V0lVdUdNaU9fQ1BPVnZSTUlURVZJc1hDWlRTZUtpSzRBTEtYcXJSUk9TUXBoNnlGUjNPV21ydUVmN19IWmY2OVNfa3dFR3FqVjZrTDZISmlOMHNBazBYUmEyNDVTS1hjTklLclRydkZYNmxIX24w?oc=5",
+   "headline": "Roma eventi weekend. Cinecittà aperta, Lo Schiaccianoci all'Olimpico e il mercatino natalizio alla Gnamc",
+   "srcs": [
+    "Il Messaggero"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-19/n-2026-12-19-20aef059.json"
   }
  ],
- "aggiornato": "2026-12-18T05:00:10.215886+00:00",
+ "aggiornato": "2026-12-19T05:13:29.885095+00:00",
  "modello": "qwen3:8b"
 }
