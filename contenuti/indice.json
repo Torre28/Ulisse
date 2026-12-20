@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-09-3dac9a16",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Zelensky annuncia: 'Niente più linee rosse' nella guerra con la Russia",
-   "summary": "Zelensky ha detto che l'Ucraina non rispetterà più le 'linee rosse' per gli attacchi alla Russia, aprendo la strada a nuove strategie di guerra.",
-   "date": "2026-12-09",
-   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkdhR0pLdkpJdC10Y2lLWEI0VHpZbTEzVm5kMTZzNUNxVWpOS0hsbzNSOW5CNHV5amVOemh0UjZ6NjdYUlBRdDgxSEw2THN6SXZTQ292UGk0RGRDNDhWaTlZVXh3ZlNJeUVZQjEwNEdHeFQ5SlNMS1RNaHhEb09jR2pKOGdXb2VG?oc=5",
-   "headline": "Guerra Ucraina Russia, Zelensky: \"Non ci sono più linee rosse\"",
-   "srcs": [
-    "Sky TG24",
-    "Tgcom24"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-09/n-2026-12-09-3dac9a16.json"
-  },
-  {
-   "id": "n-2026-12-09-3f1666f6",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "L'intelligenza artificiale al Quarter: quando il futuro si incrocia con il passato",
-   "summary": "L'intelligenza artificiale arriva al Quarter, un quartiere di Alghero, aprendo nuove possibilità e sollevando domande su come il futuro possa influenzare il presente.",
-   "date": "2026-12-09",
-   "ref": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpS0pVRnJGYVZFQ3htQnBRTndwYUlpRGN1ZUwxWURyODFUV1AyenZlbFFOTzFzdlN4UXdvNXZJaGJBOFc3ZUpjNmc3cDc1ZmdKb2hxQjFJR2s?oc=5",
-   "headline": "L’intelligenza artificiale arriva al Quarter",
-   "srcs": [
-    "Alguer.it",
-    "Euronews.com"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-09/n-2026-12-09-3f1666f6.json"
-  },
-  {
-   "id": "n-2026-12-09-5f3e3585",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Roma-Sporting, un pareggio senza gol",
-   "summary": "La Roma ha pareggiato 0-0 contro il Sporting Lisbona in una partita senza reti, con commenti diversi sui giocatori.",
-   "date": "2026-12-09",
-   "ref": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQY1cxVFF6Nkd4YzVVZ0FvV2NIWFVoVGpNeVplZm1QYklkMzRjcEpGM3FLWU5jRmZ0Nmdvb1pPNGdIZjdTZnVoUThIaVdCUXBHaTVtV3FzVVZNeHNyTzRlZ1gzM24xMGxaM0l2ekZ4aFFVVDJJYXNjLVlXNzhZWUNPYlVBcTBqdHJwN1dnaTVUVXp5R2F1SFIxTVUyNC1mcVJKTmx5WGZnWnFZSkY0V2p6WHFSWEdHZ1MxX1R5V2pxQjBYcjJoc2VleTdGeXg4Z3ZCbmdJbndnTm5nQjNOYkFybWVZS19IZE1DTVBhcHpvVG5lQQ?oc=5",
-   "headline": "Le pagelle di Roma-Sporting 0-0: Svilar sempre presente, bella prova di Doumbia",
-   "srcs": [
-    "Eurosport.it"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-09/n-2026-12-09-5f3e3585.json"
-  },
-  {
    "id": "n-2026-12-10-521da4d2",
    "kind": "notizia",
    "mode": "full",
@@ -793,8 +743,59 @@
    "topic": null,
    "chapters": 3,
    "file": "contenuti/2026-12-19/n-2026-12-19-20aef059.json"
+  },
+  {
+   "id": "n-2026-12-20-4cae4843",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "L'allarme su una 'Chernobyl dell'IA'",
+   "summary": "Un ricercatore di Google ha lasciato il lavoro e avvertito che lo sviluppo dell'IA potrebbe diventare un pericolo simile a Chernobyl.",
+   "date": "2026-12-20",
+   "ref": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWGVxMEJsN3VCUkgwMk1uaVRJM2dxMGZ5NVpLZzhwbVJhTGhfQVJKY3dLWVVGbDhfbDBmczd0N2JPcDBVaFpJT2tKOVRMV3o2bC1MWGNYOUFibmNaVl9zMTZtM05xaDVwVURNY3g5VWNNdWJXS3dtd2tSRlhmX0pzQXQ0RUI5UU5CRTRwSXV6RHZrNHZvN3F1b1JVTmVNbGozMkRncXhJU2p5bms3X1Z1NXAweWsxeXpTTlUtUjFNUktmNG1NUkNrYXRUVGRxZzF6N1hBTzFaeTlUUzZZMm8zeGdIeFpUQXPSAewBQVVfeXFMUGpnX2F4a0lzOXZjemg2M0hwdXhHV1c3NENCcTlNM1ppdUJaQVNETlpKaV9YWUh5M1pmQ05YUW50RS1QQTlpSnIxUm1BVVJ3eVdvbThiWEpQRGhLdDluclZYMWFkX2JLOGU5cGk4cVZqaE1XWjAtcEJzUmgwVVp0Q1ZSVzNaSE5oTU9EREZBTlJyVWV1TGk1YkJiNmFfb090THMtWDhZUHY5S2ljVE5USzZ0THZjbWg4VjNLLVNvUFJhcm5tLUs1QWNjUGpNcFRPSUtkbVN1N1JmNEdDd1dYX29QVXVUN2FLVHFSTVE?oc=5",
+   "headline": "Ricercatore di Google si dimette e lancia l'allarme su una possibile 'Chernobyl dell'IA'",
+   "srcs": [
+    "RaiNews",
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-20/n-2026-12-20-4cae4843.json"
+  },
+  {
+   "id": "n-2026-12-20-480361c0",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Bisio e Siani a Verissimo: una lezione di veneto e un film che torna",
+   "summary": "Alessandro Siani e Claudio Bisio tornano a parlare di cinema e dialetto durante un'intervista a Verissimo, mentre il loro film 'Bentornati al Sud' fa parlare di sé.",
+   "date": "2026-12-20",
+   "ref": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRDQtQS1vVl9pSTBCdUROY2VtTE45T0ZFZ2pnWGZpVFFlQWpwM0M4NlBtOUx3WmFtNHZ1SzhVOXU2b3ZPYkZjTXZEWkpWeWVaOVhpekNTVlFVeXY2RnZRaV9KNkpZTGgxQ0hTRE02N2ZuZWdXWlUtQ0U4Qko4SjlBQ3RIQzRRT2h1Q3hXR3hnMHB6WHZMVnNRdndXUXd2amZodXoydWlIOER5cjRiM2FJYk5OQ2puS1k4ZzlWSlF6QVpXS2lpMDkyMdIBaEFVX3lxTE0xUWc1dmhVVVFtaDZMbnhPcFk1dVlNY3FrNkxnX2swMlQ4UFM4UmpFREs0aTlWSmtXTElaQzFwZXNkTEdVTmFyYU8zR0YtckRqY3RRSjg3aHJJUlRnYTBjZlZCaGwtRVRW?oc=5",
+   "headline": "Alessandro Siani e Claudio Bisio a lezione di veneto da Silvia Toffanin",
+   "srcs": [
+    "Tgcom24",
+    "La Stampa"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-20/n-2026-12-20-480361c0.json"
+  },
+  {
+   "id": "n-2026-12-20-289a6453",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Influenza e Covid: un aumento preoccupante",
+   "summary": "Influenza e Covid stanno aumentando in parallelo, con numeri preoccupanti in Italia.",
+   "date": "2026-12-20",
+   "ref": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVEpRZ2k4azAxd2xQNmNSOVdOdlpPY29aSHZwS0dCNkhHTWtHbFJjSDVnSjVPazhuTGcwZUEtX0FiS0lsa3ZfbF9nTTFsSG1nYWxqU3pFRmhfSk0zMnVIX1Blek1NU1hZR3I3c3dnMXBJNmlLVWNpQTBKaFozSEkxb2pSRE52Z3diUFRIbE5ycnYxclVwWEtHRVFmY19fTVBWR0sxdkpJY2s3V2JlU1NqQ1N6alE2eGRON1RyN3pUbTlfWE00UkxfeWVkLTd2amJNNXh3a0I1UkN5by1pc19KYk5ZVjFoZjJXWDltZGE3NVNwNndoUHU1NzlB0gH_AUFVX3lxTFBiR19iZHdWOEhMeU9NWDRhaFRmeW9QbEVuSUdtdlFmWUZSZDZGVVdlekxBWjF3amp6U2ZtNUJLWEhfNDg1N0cyaFg2MkRVa05EbjlyRGZGRWpiYld1bVBqUHBWOVhteklicDRjd2M2MjFSNmQwMVk4Z1hya2dSUnRsZXpJM1ZPREpVMjNSRkhGZWQxZjNMVVJiaVkycDlrTVRtRXA4SVItOS04cGpZTnlYbFB6eVR6cXdNTU9aZnEzS3RNeW96amZUWXNqOVBvT2taNmtYX2t6SnFydXNqWWNEeGdvcVdqb3dmekJ0N05KMm1tLXJHVkNfS1hEMFUtQQ?oc=5",
+   "headline": "Influenza, crescono le infezioni respiratorie: 670mila casi in 7 giorni. Il Covid corre",
+   "srcs": [
+    "RaiNews",
+    "Quotidiano Sanità"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-20/n-2026-12-20-289a6453.json"
   }
  ],
- "aggiornato": "2026-12-19T05:13:29.885095+00:00",
+ "aggiornato": "2026-12-20T07:02:03.510335+00:00",
  "modello": "qwen3:8b"
 }
