@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-10-521da4d2",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "La Fed alza i tassi, Trump attacca",
-   "summary": "La Federal Reserve ha aumentato i tassi d'interesse, suscitando un forte commento da parte di Trump, che accusa il governo Usa di danneggiare l'economia.",
-   "date": "2026-12-10",
-   "ref": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnV3SzhqUE5tMTZDUWN0QXZuRUZEVjlQMDZfZWxkU2ZIT0NmSXh0UzdmZ0dQYjlqQldxUkFOazY5Ti1aeUNxQ2YzeXMycTEtdGlhd2hrWU0xNHB6MTU2Nktvb2hDWTZpc2VoVVAtNC1wOFFycEJHVlZ4VGI5Vk9YNGFxNTVWT1BvRkoyMG9hRUU4ZEk?oc=5",
-   "headline": "Fed alza i tassi d’interesse al 4%-4,25%. Trump: «Fanno di tutto per distruggere l’economia»",
-   "srcs": [
-    "Il Sole 24 ORE",
-    "Morningstar"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-10/n-2026-12-10-521da4d2.json"
-  },
-  {
-   "id": "n-2026-12-10-a923b2f6",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Guerra Ucraina 2026: La notizia",
-   "summary": "Kiev riceve caccia francesi mentre Mosca annuncia un piano di occupazione di Zaporizhzhia.",
-   "date": "2026-12-10",
-   "ref": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTHZ5VnVwcWZOeHJWT1owaWc0Z0ZRbnBaanFBT09wTFlLX1JXTExfTmpNV2g3TGpVYVZhU1BrX096bllpU25tel9tSkR0a0ZXTFQxM1h2UWNhVkJEU0h0YVY1OHNHTjZhX0VXTHFON29xQ3h0UGhHdVIzMDFJbm5QZVRITW00dnozUnR6ZERyTk04UVZmU0xSZ25kcXUyVGJ2Mzd3ck51TXBSczQ?oc=5",
-   "headline": "Guerra Ucraina ultime notizie. Kiev: ricevuti caccia Mirage dalla Francia. Mosca: entro fine mese nostre truppe a Zaporizhzhia",
-   "srcs": [
-    "Il Sole 24 ORE",
-    "RaiNews"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-10/n-2026-12-10-a923b2f6.json"
-  },
-  {
-   "id": "n-2026-12-10-0c1df611",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Anthropic blocca Claude per la crittografia",
-   "summary": "Anthropic ha vietato a Claude di cercare nuovi modi per rompere la crittografia, preoccupato per i rischi di sicurezza.",
-   "date": "2026-12-10",
-   "ref": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZzVTVGRDdHV6cnI4M0NYR2h0ekRBcUwtLUZMV0l3MVdVMTlHOGdMcTVEYmw4Rll4QVhzaG0zNmhPcGxwaDB0QmwxYkRUb3M3NlR3NEhmS2ZveTVQMDlhdUtKaU5NY3NNYjNGbUNsaWRxb19URjJjZ2ItSWxLRWw5NDlOV3hTeTQ4WDlXSU4xQWJrdl9LajZDQVQ0SjJYWkU3Y1ptWU5wa1dmR014MHc?oc=5",
-   "headline": "Anthropic vieta di usare Claude per trovare nuovi modi di rompere la crittografia",
-   "srcs": [
-    "Il Sole 24 ORE",
-    "DDay.it"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-10/n-2026-12-10-0c1df611.json"
-  },
-  {
    "id": "n-2026-12-12-24422ab2",
    "kind": "notizia",
    "mode": "full",
@@ -794,8 +743,72 @@
    "topic": null,
    "chapters": 7,
    "file": "contenuti/2026-12-20/n-2026-12-20-289a6453.json"
+  },
+  {
+   "id": "n-2026-12-21-6e914165",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Guerra totale: rischio crescente",
+   "summary": "Un rischio di guerra totale cresce per via di tensioni tra Russia e Occidente.",
+   "date": "2026-12-21",
+   "ref": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmU0d2N6dWxpWUZmUWhJR0VFS3cxcmk5d2lKSzAtTXk4OExqSV9Lb1FmVkJzMzZyYlM4NnZYOHdJUU5ySld6Z2QtcC1ZZ0Y0YnU4YXNvQl9kWFdTZGpCYVZKVS1laWFqTlNIcDBsNFo4Q3ZVREJRMzZqWlpYemx3dTJmQlU1NGIyWkVxLVNtQXlJbXdyU05Rbw?oc=5",
+   "headline": "Cresce il rischio di una guerra totale",
+   "srcs": [
+    "la Repubblica",
+    "HuffPost Italia"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-21/n-2026-12-21-6e914165.json"
+  },
+  {
+   "id": "n-2026-12-21-debe3781",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Quando il presidente incontra il Papa",
+   "summary": "Il presidente Sergio Mattarella ha partecipato a sorpresa alla messa del Papa ai Parioli, un momento che ha suscitato interesse per il rapporto tra Stato e Chiesa.",
+   "date": "2026-12-21",
+   "ref": "https://www.ansa.it/sito/notizie/politica/2026/12/20/leone-messa-ai-parioli-a-roma.-mattarella-a-sorpresa-in-chiesa_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html",
+   "headline": "Leone, messa ai Parioli a Roma. Mattarella a sorpresa in chiesa",
+   "srcs": [
+    "ANSA",
+    "Sky TG24"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-21/n-2026-12-21-debe3781.json"
+  },
+  {
+   "id": "n-2026-12-21-9d4c0424",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Conversioni religiose in India: una legge che cambia",
+   "summary": "In India, il Karnataka ha modificato la legge sulle conversioni religiose, eliminando una norma che rendeva il cambiamento di fede un reato.",
+   "date": "2026-12-21",
+   "ref": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUThvVEVkdGhRYXhnOVhYdURLSFhtQ0F1eGdEV2FhOF9sM3Ztd1RPOEo5UUpUX3lvS082X3pXYVhXeVJSdE9yX1BkQTNSRlN1WFhrWklmTFdrWm9mSWNtVWJVZDFCOU1zT1A4UVQzWmE4VjMtTlFqdGtJNDJ0bzJqUUJtSzU3UDFDbGZIYWJydXdsNHgyNUFPdFYxRkFfQW1LLTV2cDdDZFFMSnNpQkhV?oc=5",
+   "headline": "India, il Karnataka rivede la legislazione sulle conversioni religiose",
+   "srcs": [
+    "Vatican News"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-21/n-2026-12-21-9d4c0424.json"
+  },
+  {
+   "id": "n-2026-12-21-95b5c964",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "Guarda il cielo e trova la Via Lattea",
+   "summary": "Scopri come osservare il cielo senza telescopi e impara a riconoscere le stelle, i pianeti e Plutone.",
+   "date": "2026-12-21",
+   "ref": "topic:astronomia:2026-12-21",
+   "headline": null,
+   "srcs": [],
+   "topic": "astronomia",
+   "chapters": 4,
+   "file": "contenuti/2026-12-21/n-2026-12-21-95b5c964.json"
   }
  ],
- "aggiornato": "2026-12-20T07:02:03.510335+00:00",
+ "aggiornato": "2026-12-21T06:26:27.057272+00:00",
  "modello": "qwen3:8b"
 }
