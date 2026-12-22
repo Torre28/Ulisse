@@ -807,8 +807,87 @@
    "topic": "astronomia",
    "chapters": 4,
    "file": "contenuti/2026-12-21/n-2026-12-21-95b5c964.json"
+  },
+  {
+   "id": "n-2026-12-22-48211c62",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Il Campo Largo trova un accordo",
+   "summary": "Dopo mesi di tensioni, il Campo Largo ha raggiunto un'intesa sul programma politico, con un sostegno all'Ucraina e nuove regole sulle tasse per gli ultra-ricchi.",
+   "date": "2026-12-22",
+   "ref": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma-sintesi-per-litalia_e11ae75e-44d3-4648-b098-7846714b8904.html",
+   "headline": "Il campo largo trova l'intesa sul programma, 'sintesi per l'Italia'",
+   "srcs": [
+    "ANSA",
+    "Sky TG24"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-22/n-2026-12-22-48211c62.json"
+  },
+  {
+   "id": "n-2026-12-22-d7cf57c0",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "I Neanderthal e i morti: un mistero svelato?",
+   "summary": "Un nuovo studio suggerisce che i Neanderthal non mangiavano i corpi dei loro morti, ma ne strappavano la carne per motivi diversi.",
+   "date": "2026-12-22",
+   "ref": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJoR3kwX1FlMTZhMlhfeWIyTEpXdkVSTDEtVUt1RnRES21yVWhZakdMTl9sSkxnX2VXNy1ZNUhKN3ZfM1RkVUV5b0hJX2s0QjdaSnZObDdXX3o0NVptWWNxc3NNdWtkM2xjRTVodXhORzEzWmVJMlA2SUZRdHltSjhyMGJHTHdsNFJLR19QbDg2ZktoWHRoSVpLVVNDTmt0LWFMcmRsdDJfbV84ZmFQUEd5NEVjTmxCcFN3ZmhDR3Y?oc=5",
+   "headline": "I Neanderthal strappavano la carne dai morti, ma non per mangiarla (probabilmente)",
+   "srcs": [
+    "Fanpage",
+    "Storica National Geographic"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-22/n-2026-12-22-d7cf57c0.json"
+  },
+  {
+   "id": "n-2026-12-22-39f3fbaa",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "La Chiesa pensa all'economia: dalla Rerum Novarum a oggi",
+   "summary": "La Chiesa ha sempre parlato di lavoro, giustizia e bene comune: scopri come si è sviluppata questa dottrina e perché è importante.",
+   "date": "2026-12-22",
+   "ref": "topic:dottrina-sociale:2026-12-22",
+   "headline": null,
+   "srcs": [],
+   "topic": "dottrina-sociale",
+   "chapters": 4,
+   "file": "contenuti/2026-12-22/n-2026-12-22-39f3fbaa.json"
+  },
+  {
+   "id": "n-2026-12-22-e209ae7f",
+   "kind": "fede",
+   "mode": "parola",
+   "title": "Il canto di Maria: un inno alla fede",
+   "summary": "Maria canta la sua fede in un inno che celebra la potenza e la misericordia di Dio, come esempio per tutti.",
+   "date": "2026-12-22",
+   "ref": "bibbia:Lc 1, 46-55:2026-12-22",
+   "headline": "Lc 1, 46-55",
+   "srcs": [],
+   "topic": null,
+   "chapters": 5,
+   "file": "contenuti/2026-12-22/n-2026-12-22-e209ae7f.json"
+  },
+  {
+   "id": "n-2026-12-22-8e2daa81",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Abramovich e le sanzioni: un miliardario e la guerra",
+   "summary": "Un miliardario russo potrebbe aver aiutato il governo russo a evitare le sanzioni internazionali, aprendo nuove domande sulla sua collaborazione con il Cremlino.",
+   "date": "2026-12-22",
+   "ref": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVg2X1VuWjVONF9MR0VFVktjZ0ROTElzWlZhVFRUMUtOdFJXNzNFb1hvNldycFlMVEJVNkF6dkRKRXVDcjZEdTlLWFBNSzVhVXAxQXg1RTRvM3g0SE9ybWZ0NkZZcWlHbkFnVG5odFhiejhFcXJaVW82ZlBHOWhEdFl4U1VHU2NibzdtQm9RLTNXbnNBUlVXcGptbXFYS3Y0Qmc5NWQzcXFTUzNYMm5Vek1fTjNPUU5kWW1sdXFZakHSAcYBQVVfeXFMTkZlcXE2UnA3Nk1PV04xUmhyX3REX3VBQmYwaUpZMGloMXNMSjFwRC16OTd5QXMyWjRiOTA3SnNub1RDNnZ5bjhDaVRXYWd2YUJqTEhEb1lmdGRWVTc1MnpKWmNuVWE3SkU3MXZYNXp2N1lnQ0RVcGU2Rjd3SDlLcUpsbDlubTF4ek91SUJTS0x6TXdSVzZzLVQycWtrT1EzajZ0bGdUTnFReDZLWXRWR05odmZ0aXdIcnpSVXVYam1NcUdjM3FB?oc=5",
+   "headline": "Abramovich «ha aiutato il Cremlino a eludere le sanzioni alla Russia». Il ruolo chiave (e misterioso) del miliardario a cui Putin disse: «Zelensky? Lo distruggo»",
+   "srcs": [
+    "Corriere della Sera",
+    "la Repubblica"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-22/n-2026-12-22-8e2daa81.json"
   }
  ],
- "aggiornato": "2026-12-21T06:26:27.057272+00:00",
+ "aggiornato": "2026-12-22T05:08:47.774417+00:00",
  "modello": "qwen3:8b"
 }
