@@ -1,150 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-12-24422ab2",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Israele e il governo Eisenkot: un cambio di rotta",
-   "summary": "Il governo di Benjamin Eisenkot potrebbe segnare una svolta in Israele, con nuove priorità su Gaza, i coloni e i rapporti con l'Iran.",
-   "date": "2026-12-12",
-   "ref": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYldoRl93TFdxSmRPZU12YlpLS0ZNM0lWWFZpUWFzay00a2prVUZmTkxuMjNYYV93b2dpbERJV0hUeVRYYnhlazA3SENlblR1VEFjbEdTMjRLUG9pYzczM2ZpcURyT3RtSTQxb0IwVkhKdVRIYWkwQ2F0N2Z5UTduZDEtdHkxTlg5R003SElUUVpWMG01MXIycHI0U2lkRHUxUUdhR0FCbmg5SWVmQTlreEszVjhIaXdRNTBvS2NXQmZOYWl1LTdRcjN3?oc=5",
-   "headline": "Israele, cosa cambia ora con il governo Eisenkot: dai coloni all’Iran a Gaza",
-   "srcs": [
-    "la Repubblica",
-    "Tgcom24",
-    "AGI"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-12/n-2026-12-12-24422ab2.json"
-  },
-  {
-   "id": "n-2026-12-12-1516b1d3",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Sparatoria in un centro islamico a Milwaukee",
-   "summary": "Una sparatoria ha causato due morti in un centro islamico a Milwaukee, tra cui l'assalitore, che aveva 19 anni e una svastica sugli abiti.",
-   "date": "2026-12-12",
-   "ref": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNnY2SUl0a2REZTRYN0tOWFRNTV9VTFhSZFhTUEFHSFBXTVlFQjRGa2stdjRDd2dVUXFHb25OTmF4cUtmb1h0Y1F0RGtjSEtCX0l0eFZySmVYdTdXOHEzQW9LZW1qWlc3THJzS1lYZGwwSUV2VmlqUmVjckxWMUZqYnByZmRUTmlUeWFJMGY1dmFTM0sxUUlqOGJIZUJqTGFsNlpOU3FhczIzNkFWczU5OXNMNkxGVUlxcUUzZ1BjbXFKUGsybzZud1c0V3ZQckVCMEZkdHRyQjVkYXNpbW0zeHIzV3FMSXNHVnhFWXJpdWZaclRBeXJCWXBpajk0bDBuNW9JbHh6c0hDdXlHQkc5bnFaYXNxM3plWGxoRtIBogJBVV95cUxOdHB1dVpLQk9Yd1NNMjRuZ1BIS0xOd1NWTG5ycmRJRDRhQnlsTEJvY3pVMXlHUllWUkFJTmV5TV9tS0RIYThFTVFTSEptVjFKSWI2UlBmdDRpSEVYZ3o0czVtZ0xzSlhURExXdkJPdWRZcDBzXzdoUDhXUWloMG43VGtYcjA5bnNuOHE1bG5XTEJ6Y19OQjRLNUNxdjBHMkstY3cwTkhnVmdIRWwyZ2JwWjZmQWp4ay1ZaHpQQW14Z25DTjJEU1ZLVWVtQ3Vzem9IeFg0bXNuZllQTmo1Ry1NeHZDWHBYRlNXRlh0U2w4WVF2WFhieWZjbTFJZ19xa1lOcVJvS2ZTR1BsblZ5aXkxbE5IZWZnY3BSMnFjU1pZRUV1dw?oc=5",
-   "headline": "Milwaukee, sparatoria in un centro islamico. Assalitore è morto in ospedale",
-   "srcs": [
-    "RaiNews",
-    "Corriere della Sera"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-12/n-2026-12-12-1516b1d3.json"
-  },
-  {
-   "id": "n-2026-12-12-6725082b",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Natale in guerra: tregua, attacchi e decisioni",
-   "summary": "Nel 2026, durante le festività natalizie, Ucraina e Russia hanno accettato una tregua, ma intanto ci sono stati attacchi violenti e nuove decisioni politiche.",
-   "date": "2026-12-12",
-   "ref": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVTJ5VjZrcUVLQTR5Y3JUbVBwN3ZlcDRYeDJ6Q1ZvN2NsTExHeXJJNkR5YmZEbk5mOVA5UjNYM25ZdTR4dlhqbld6ZUpmTUpydTFrSTE1bEpfVm8wVTRpc2tTUzl5dXV1RXdJUDdMTFdmem91WkRKbmNWVkZTTElBcDlOQkxvdTJ3aTNEWGdNZHhZRjkzaUZpMVNpX1FKaXdDbEs5Qmh6NUvSAa4BQVVfeXFMTmhaZzQtSlZidVoxUnpERWIzcGNzdUY0bE1kaDdwX0hES0ltQlZGR2oyTTBhdFc0QUduc0VhTjlMRUt0VmI5Vkc3MFgwNDBmQ21TOFBJV3RtZXRmVnpPYktFR1FtekdzSklqVGd6WHlXNmtJbmFVeVBCdmVyMUhEaFA5Mk03V0ZoSWFoWEZ2TUZVN3BMcjh2VjdHWnlOMm1IOE5Oak96ZF9sQVVsT1NR?oc=5",
-   "headline": "Guerra Ucraina-Russia, le notizie in diretta | Zelensky accetta il cessate il fuoco per le festività. Attentato a Kiev: esplode autobomba, uccisi quattro ufficiali. Colpito bus a Zaporizhzhia: almeno 20 morti",
-   "srcs": [
-    "Corriere della Sera",
-    "Il Sole 24 ORE"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-12/n-2026-12-12-6725082b.json"
-  },
-  {
-   "id": "n-2026-12-12-70718b5f",
-   "kind": "passione",
-   "mode": "scoperta",
-   "title": "La magia dei messaggi nascosti",
-   "summary": "Scopri come i messaggi diventano invisibili, da Cesare a Enigma e al tuo telefono.",
-   "date": "2026-12-12",
-   "ref": "topic:crittografia:2026-12-12",
-   "headline": null,
-   "srcs": [],
-   "topic": "crittografia",
-   "chapters": 4,
-   "file": "contenuti/2026-12-12/n-2026-12-12-70718b5f.json"
-  },
-  {
-   "id": "n-2026-12-12-b5470dfb",
-   "kind": "fede",
-   "mode": "parola",
-   "title": "Elia, Giovanni e il destino dei profeti",
-   "summary": "Gesù spiega ai discepoli che Elia è già venuto come Giovanni Battista, ma non è stato riconosciuto.",
-   "date": "2026-12-12",
-   "ref": "bibbia:Mt 17,10-13:2026-12-12",
-   "headline": "Mt 17,10-13",
-   "srcs": [],
-   "topic": null,
-   "chapters": 5,
-   "file": "contenuti/2026-12-12/n-2026-12-12-b5470dfb.json"
-  },
-  {
-   "id": "n-2026-12-12-7255afdc",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "La Superluna della Vigilia di Natale: un evento luminoso",
-   "summary": "La Superluna del 12 dicembre 2026 sarà la più luminosa del 2026 e si osserverà in tutta Italia.",
-   "date": "2026-12-12",
-   "ref": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORk9tWWRaRTI4d3BEQTZEMFZuVTZPdHVNWFcyTERKSDhuTktmOWxYU0FUM3EzblFnQ2tKN1UwQTZ3RGJpMWtQUVgxaEV5aUxxYVF2QWdjcjhZNzViZmxlclZmR2RFYnVRTTF2NEF0bjhQNktlSWlPX2EtbkNvRG1tVmlFUUtwSE1PM3VEX09CWXhMV1lHcmJGbWMwUl9VajU3Sm5mcTE2MGgtUnZMY1FRdnNRcEpId3A5R3RORFprWlFQeTJyNzFUcTU3aWRGNFlsa0FDXy1iVUI?oc=5",
-   "headline": "La Superluna più luminosa del 2026 illuminerà la notte della Vigilia di Natale: come osservarla dall'Italia",
-   "srcs": [
-    "iLMeteo.it"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-12/n-2026-12-12-7255afdc.json"
-  },
-  {
-   "id": "n-2026-12-12-ae371c8f",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Pasolini e il male: libertà, sofferenza e resistenza",
-   "summary": "Pasolini parla di come affrontare il male: conservare la libertà di agire e non rassegnarsi all’inevitabile.",
-   "date": "2026-12-12",
-   "ref": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQanIzLU9OUkx4SUw0SHlFdldTejd3MGJLUVJaeTBhQXZnWUU1dERtalhfNUFQVjFVWHJuTk9UMmtTSUppWkYzSTh3dUdtVW1mS3lnVUJmNENycFVLY3dKeVBFTGRFdVhHelQxeTNmcHRseEh4YXJXSDI5SDZzN0xnVFdtWmxhVXROcFR4RS1oSm9BVTlycXlic3ZlV1hPRXd3MVE?oc=5",
-   "headline": "Pasolini: di fronte al male conservare la libertà di agire, non rassegnarsi all’inevitabile",
-   "srcs": [
-    "Vatican News"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-12/n-2026-12-12-ae371c8f.json"
-  },
-  {
-   "id": "n-2026-12-12-d122f8b9",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "La Fed alza i tassi: cosa cambia per i mutui in Italia?",
-   "summary": "La Federal Reserve (Fed) ha deciso di alzare i tassi di interesse, e questo potrebbe influenzare le rate dei mutui in Italia.",
-   "date": "2026-12-12",
-   "ref": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVW9xYWpvSThESGYtYXdkcXo4NFd5dm9ZQnc3Q2ktOHRRZ2hBakdTdzRSZnpxSV9jWnVTa0tIZElqcjZLVDFRaDlodHN6UnR3MDZrR2xxRjJJbnlkZ2FkcnVaZ0liTVZIR0JjNmhodTlUaDBnX1h4eWhELXpRRDFFR3l0YlFLVU9tZW9vcmRNQzduTWxRMkhJZFNJYmR6ZlRTR0xYUC1lVnlIUy0zOWtEZ1RnU2JvWERuaXB0N0VMSFhiemo3UDdUMmczaVFRQTBrOVFlS2xOeS1jNmc4aEthVg?oc=5",
-   "headline": "I broker alzano le previsioni sui rialzi dei tassi dopo l'orientamento restrittivo della Fed",
-   "srcs": [
-    "MarketScreener Italia"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-12/n-2026-12-12-d122f8b9.json"
-  },
-  {
-   "id": "n-2026-12-12-9a79cef5",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Sanremo 2027 e la canzone del bagnetto",
-   "summary": "Primogenito ha cantato una canzone scritta nel bagnetto di sua madre durante Sanremo 2027, scatenando emozioni intense in diretta.",
-   "date": "2026-12-12",
-   "ref": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY2ZxTnlJeUpfVklhZVBCZ2dZTGhnT2pMY2tZWXQ4dHFPazJaU3V6WEczTy1FM2xpTTVVcXZhaEMyMnFzYVdqdmFjUTlHYXV4VkMxbnhBa2Q1TGhvMXJPbjNjTVFkSDZ1ZUxnc3o0bDVzNktZb1MxNERVcTNKNmVTd0YxWkZSS244TlhjRnVtQVEtWEFWT3pfcXJjZG1ZWWpscFVVbnRUZGEzYUV1ZGh1VGlleWpwNXFLUzlKM0tjcEFFN3pjUzU5U0FScHU2cS1zNzJjRktZUWtaYmR5dUprZFJReVdZM19mXzlTOGE1WmQ?oc=5",
-   "headline": "Sanremo 2027, Primogenito scoppia a piangere in diretta: “Ho scritto questa canzone nel bagnetto di mia mamma”",
-   "srcs": [
-    "Il Fatto Quotidiano"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-12/n-2026-12-12-9a79cef5.json"
-  },
-  {
    "id": "n-2026-12-13-f5891dda",
    "kind": "notizia",
    "mode": "full",
@@ -886,8 +742,152 @@
    "topic": null,
    "chapters": 3,
    "file": "contenuti/2026-12-22/n-2026-12-22-8e2daa81.json"
+  },
+  {
+   "id": "n-2026-12-23-c0b46c7a",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "La manovra 2027: cosa cambia e chi decide",
+   "summary": "La manovra 2027 è la legge di bilancio approvata dal Parlamento, che definisce le tasse, i sussidi e le spese dello Stato per l'anno successivo.",
+   "date": "2026-12-23",
+   "ref": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RdGxydHBWNnoxNW1PNlcwOGwtemxKY18xaXA5eWIzOXZRSWNpeUpvbGZkRG5JU3JpejJOTlB3eVRQczRBUmFjdlRRaVB2b1dkZjB1LUJqMnQ4Y1dBT1RfRlQ4U1FzVnlkQURXTkJnRFFhWGVB?oc=5",
+   "headline": "Principali misure della manovra 2027",
+   "srcs": [
+    "Ministero dell'Economia e delle Finanze",
+    "Il Sole 24 ORE"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-23/n-2026-12-23-c0b46c7a.json"
+  },
+  {
+   "id": "n-2026-12-23-84b71781",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Milleproroghe 2027: cosa prevede il decreto e perché è importante",
+   "summary": "Il Milleproroghe 2027 è un decreto che blocca alcune misure economiche e legali, permettendo loro di rimanere valide anche nel 2027.",
+   "date": "2026-12-23",
+   "ref": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSkYzSFczOHVldzVFbDNudTFWQjl3eUJtbUlQc2tiYjNCOFp0WXB6Yy1Gb0lfVm9uVUxDM0NGZlVaQk9JcGMwV3N1amxmd1R2bk1sdjV2TWJhbnQtMnBEbjRVZ2NXbnY5WnVQMndFZk56SFpMUjVIbW9kZkJsbDZvLVRHaDZQbk1hOEw4aEpSNWc0RHBTd2JQOHBrLU9yUFVDMkw0SnRjdE11WjFpM19OOEo5QnY5LXl3LVFPSFZR?oc=5",
+   "headline": "Milleproroghe, dalle multe congelate allo scudo penale dei medici anche nel 2027: via libera al decreto",
+   "srcs": [
+    "Il Sole 24 ORE",
+    "Fanpage"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-23/n-2026-12-23-84b71781.json"
+  },
+  {
+   "id": "n-2026-12-23-d3400390",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "La guerra tra Ucraina e Russia: un anno di conflitti",
+   "summary": "La guerra tra Ucraina e Russia continua, con attacchi incrociati e tensioni internazionali.",
+   "date": "2026-12-23",
+   "ref": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHl3amRsYmlOMkJSUWs4c1RtNXdqZFZCYlBhcDNMX2ppeFV6RkkyQ1FfQ005X0todHRqT2ZVRV9ZZW9yeXpWZE1ZYXcyS0VTa3hmTE90SUlqUFNnbWhFcGd2Sm82UUNWRHc4bS16Tnl6Q24zTlZfUTRFZjZ1eWRrQjRXYnA4WXRkS0RNRlJ5Z3V1QlY2QVZKcVZB?oc=5",
+   "headline": "Guerra Ucraina - Russia, le news del 22 dicembre. Attacco russo a Zaporizhzhia: sei morti e nove feriti",
+   "srcs": [
+    "la Repubblica",
+    "Corriere della Sera"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-23/n-2026-12-23-d3400390.json"
+  },
+  {
+   "id": "n-2026-12-23-6a910433",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "Chi ha dato forma alla fede cristiana?",
+   "summary": "Scopri come i Padri della Chiesa hanno trasformato il cristianesimo in una fede profonda e organizzata.",
+   "date": "2026-12-23",
+   "ref": "topic:padri-chiesa:2026-12-23",
+   "headline": null,
+   "srcs": [],
+   "topic": "padri-chiesa",
+   "chapters": 4,
+   "file": "contenuti/2026-12-23/n-2026-12-23-6a910433.json"
+  },
+  {
+   "id": "n-2026-12-23-9132c199",
+   "kind": "fede",
+   "mode": "parola",
+   "title": "La nascita di Giovanni e il nome della grazia",
+   "summary": "La nascita di Giovanni, figlio di Elisabetta e Zaccaria, è un momento di stupore e fede, dove il nome diventa segno di grazia e di missione.",
+   "date": "2026-12-23",
+   "ref": "bibbia:Lc 1, 57-66:2026-12-23",
+   "headline": "Lc 1, 57-66",
+   "srcs": [],
+   "topic": null,
+   "chapters": 5,
+   "file": "contenuti/2026-12-23/n-2026-12-23-9132c199.json"
+  },
+  {
+   "id": "n-2026-12-23-67b54a05",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Solstizio d'inverno: il giorno più corto e le sue radici",
+   "summary": "Il solstizio d'inverno segna il momento in cui il giorno è più corto e la notte più lunga, con origini antiche e un significato che va oltre la scienza.",
+   "date": "2026-12-23",
+   "ref": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcWxyNGtSbjhHY0lxbjZHWl9WR0dTUUJoeUJuUjNGeXRGUGowMGdsbDhHOEdoS2NfMjA3LTI0dUZiTkg4UzJBN2U0QzJiQ180bFRQVnY4SWhJbW95Vms0cl8wWHQ5WC1CUzJGbWRLalY0LU8xaHpwYWJWbURCQ1ZRckJwdE9rVzVNbHNNcUd6X1lWaVZUTkl0MjhJMFlaNl91NlFkTUFOdlJfaE16cUhVNHlTNTdSVTYybENFZzlqMFpwQQ?oc=5",
+   "headline": "Ecco il solstizio d'inverno: le origini storiche e cosa cambia",
+   "srcs": [
+    "Gazzetta di Parma",
+    "Quotidiano Di Puglia"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-23/n-2026-12-23-67b54a05.json"
+  },
+  {
+   "id": "n-2026-12-23-d9bd8d31",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "La Lazio vince la Supercoppa: un trionfo di Gattuso",
+   "summary": "La Lazio di Gattuso ha vinto la Supercoppa Italiana 2026 grazie a una doppietta di Isaksen e una vittoria decisiva contro l'Inter.",
+   "date": "2026-12-23",
+   "ref": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/23/la-lazio-di-gattuso-trionfa-in-casa-inter-prova-di-forza-ed-e-supercoppa_965ed1ad-9d99-4b8f-8b10-06996bbdd477.html",
+   "headline": "La Lazio di Gattuso trionfa in casa Inter, prova di forza ed è Supercoppa",
+   "srcs": [
+    "Sky Sport"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-23/n-2026-12-23-d9bd8d31.json"
+  },
+  {
+   "id": "n-2026-12-23-135f8eb2",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Armi e smentite: L'Italia e i 12 Eurofighter",
+   "summary": "L'Italia potrebbe aver inviato 12 Eurofighter all'Ucraina, ma la Difesa smentisce e dice che i documenti sono segreti.",
+   "date": "2026-12-23",
+   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTmlybFNrNV9fZzBaLWliOFVuM1NURXRWM0lWSE1BRER0NTlLY1QzT2pMZ3JCWjNGSjR4NzI3aHJnZjVMYko1RGtwTUlIV2RkbWt6dVJsSnR4YS14U1c3dFFPWExmYWpubDNUdUJHQUhiVnV4MVNQTWxfVmdDbzhLZy04TFVTTGF5?oc=5",
+   "headline": "Bloomberg: Da Italia Eurofighter in dismissione a Kiev. La Difesa nega",
+   "srcs": [
+    "Sky TG24"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-23/n-2026-12-23-135f8eb2.json"
+  },
+  {
+   "id": "n-2026-12-23-92f8a60f",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Quattro suore e 481.215 stelle: la mappatura del cielo da suore",
+   "summary": "Quattro suore del XIX secolo hanno mappato 481.215 stelle, unendo scienza e fede in un lavoro dimenticato ma importante.",
+   "date": "2026-12-23",
+   "ref": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ05vQ2N4SXpSVVY1SzBkR2p4MmFwUGxicE1WNkJMX3VFUGtKSU9SMW92U0tpOXB2WVFPZW1UVU9vRVFEa2tmVTZZaUo5eEpUYXktT3dTVFV1UEdyQmU3bEw1VF8xOWJUUjNlazJzdF9nbTl3NU9ScmlGMXZ0U2FEX0pOQzdpZ3ZpTnRwV1FsNHBkTFFSQk1JNlFMd3c3RUdiMTdHcTZlOE1UMDI5Tk1LYmt0RFhhQm9pZkE?oc=5",
+   "headline": "Quattro suore e 481.215 stelle, la storia dimenticata della mappatura del cielo",
+   "srcs": [
+    "Vatican News"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-23/n-2026-12-23-92f8a60f.json"
   }
  ],
- "aggiornato": "2026-12-22T05:08:47.774417+00:00",
+ "aggiornato": "2026-12-23T05:21:11.999571+00:00",
  "modello": "qwen3:8b"
 }
