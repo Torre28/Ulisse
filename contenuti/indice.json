@@ -1,150 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-13-f5891dda",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Trump chiede un accordo tra Zelensky e Putin",
-   "summary": "Trump invita Zelensky a negoziare con Putin per fermare la guerra, ma la Russia e l'Ucraina non si sono ancora accordate.",
-   "date": "2026-12-13",
-   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcVFncllsbXNwazJJV0JZRHlWZVNPT0hRYVZsQWRIVENrdXhXTHB2eW1nUjhxQk8xcWhNOGNTM2JwdUZnUk84dHQxQU5mYmRDaDBaRFUyZDBibzVuWDVUdHVKZmREazdzZGZDQzY1ZlpJdEhUd2VaMmRzZ1Z0c3ZBRnJZSUtjdXVU?oc=5",
-   "headline": "Guerra Ucraina, Trump: \"Zelensky deve trovare un accordo, Putin più propenso\". LIVE",
-   "srcs": [
-    "Sky TG24",
-    "ANSA",
-    "Tgcom24"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-13/n-2026-12-13-f5891dda.json"
-  },
-  {
-   "id": "n-2026-12-13-366ed936",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "L'omicidio di Riccardo Argint: una storia di violenza e mistero",
-   "summary": "Un 16enne è stato ucciso a Milano, e un altro ragazzo è stato fermato per aver organizzato l'appuntamento che ha portato al dramma.",
-   "date": "2026-12-13",
-   "ref": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/lomicidio-del-16enne-riccardo-argint-fermato-anche-il-secondo-ragazzo_bf4e574f-8b2d-4389-95bb-9d95a0663fb6.html",
-   "headline": "L'omicidio di Riccardo Argint, fermato anche il complice di Gatti",
-   "srcs": [
-    "ANSA",
-    "la Repubblica"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-13/n-2026-12-13-366ed936.json"
-  },
-  {
-   "id": "n-2026-12-13-6c493200",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Esplosione in Serbia: una tragedia tra guerra e tensioni",
-   "summary": "Un'esplosione in una fabbrica di ordigni in Serbia ha causato decine di morti e migliaia di feriti, suscitando ipotesi su un incidente o un sabotaggio.",
-   "date": "2026-12-13",
-   "ref": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQSkQxSUNNOW9yNWFIWVk1WE1teHgxR1dJbWRwTGw1Nzh4YVBRUi1jQllpdC1tcTFwMEhwczNqaW9jSV81dUpDYlFfY21Md1pyVzd6SE91dHRROTJBWlBEZFUxMmRxRlhjOGd5WVgxSFMyeXBpaVVsQ2Rsd0lQNDh6Q2hFcEszWEZ0XzZjQWhLc2ZtQnJfa1lnZExVSXQ1emU2eXlVbE5pWktkQlFCb04wNzFnRS1mSEVSODNyYW5lQnl6bnFyV1FQaHdEYlRzNVVLclZBUEpUZVdjSTNqQTBQdU91dHpLcmJ4UmFBMnA5MDJZZGRCTHhzX2VCcno1dkpQUThUaWl1YzI2MkloWC1LRTRSR3ZGT3pfSzdQSThEazfSAaYCQVVfeXFMUGJSVmh4T3hUYVhacDd4YUVSR2pMSnJWQlAzZWwyVU1rZl9UdG84ZGY3T3ZiLVJnV21LNjRvWC0zSC1wTjI5aHhxQUVDTlV1VEc3VVFrR2NNTjhiNDRyc1ctOE8yR01oa2Z0V1F5dW50LWZhZ2hoZkp6cFdOMEhYTVhJQi11MDFxbWlTei1KTnpFTTRwVDAtbEJ4TVQyTER4TktvTEJxdnFpUUNvdUFFVElGQzRWbTNOdmFpNDFTWTRrUHZRVHhWLXNndmdVQWdwTFg2WHZTMlNWdU84MW9SanROMFZBM3V5YTFiOGdLX0p0X2FhWTFRY2d5bnMtNGNHUkZsZEZralFvcDdQMFZfdk5pc1p6dFBlZ3pmOEpvYzhLU3h0SUR3?oc=5",
-   "headline": "Serbia, esplosione in fabbrica ordigni: 11 morti, oltre 1700 feriti. Incendio anche in altra azienda - Aggiornamento del 13 Dicembre delle ore 03:35",
-   "srcs": [
-    "RaiNews",
-    "Tgcom24"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-13/n-2026-12-13-6c493200.json"
-  },
-  {
-   "id": "n-2026-12-13-bed7de4e",
-   "kind": "passione",
-   "mode": "scoperta",
-   "title": "La musica che costruisce: il Barocco e la sua architettura",
-   "summary": "Scopri come la musica barocca si basa su una struttura precisa, come un edificio, e chi ha creato questa arte del suono.",
-   "date": "2026-12-13",
-   "ref": "topic:musica-barocca:2026-12-13",
-   "headline": null,
-   "srcs": [],
-   "topic": "musica-barocca",
-   "chapters": 4,
-   "file": "contenuti/2026-12-13/n-2026-12-13-bed7de4e.json"
-  },
-  {
-   "id": "n-2026-12-13-5c71a1ec",
-   "kind": "fede",
-   "mode": "parola",
-   "title": "Giovanni Battista: la voce nel deserto",
-   "summary": "Giovanni Battista è un testimone che annuncia la luce di Gesù, ma non è lui la luce. La sua missione è preparare il cammino per il Signore.",
-   "date": "2026-12-13",
-   "ref": "bibbia:Gv 1, 6-8.:2026-12-13",
-   "headline": "Gv 1, 6-8.",
-   "srcs": [],
-   "topic": null,
-   "chapters": 5,
-   "file": "contenuti/2026-12-13/n-2026-12-13-5c71a1ec.json"
-  },
-  {
-   "id": "n-2026-12-13-9edfe118",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Tagle e i Successori di Pietro: un dono e tre papi",
-   "summary": "Il cardinale Tagle ha rivelato di aver ricevuto un dono speciale da tre papi, un gesto che fa riflettere su come la Chiesa si confronta con il passato e il presente.",
-   "date": "2026-12-13",
-   "ref": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFZ2bTVWNVRDZVQwNS1Jd1VaVW9hV0RLb05RMUxaZWJ5M2NPZHVFdlZlRjlwaDV3TFRCcjZFelJqa2V4cDJpUnlOQ2ZEcWVRVTJiSnRWTVdNUkRrQXlTeXBNajlVNVRRRFQwMkp6OTBHVHRrMFNsTUR4allWcnpXX00yU1Q1Njh5MTFHWkVqaGNWNlI3M1Q0Qm9HXzB0ZEplVVlxM1lYUzQ?oc=5",
-   "headline": "Tagle: \"Il dono della mia comunione con gli ultimi tre Successori di Pietro\"",
-   "srcs": [
-    "Vatican News"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-13/n-2026-12-13-9edfe118.json"
-  },
-  {
-   "id": "n-2026-12-13-2c0b18d9",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Vendere casa per vivere in affitto",
-   "summary": "Una famiglia ha venduto la casa per liberarsi dai debiti e tornare a vivere in affitto.",
-   "date": "2026-12-13",
-   "ref": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbWhrckR5S3M2c00zWkgwbl9yWHVLbzhGNHJSQ0NRU3BjNUI1RzFYc2FIcllmckluVndraTBEVm1xOEQzSHI5eEtVNGlkUlJ5STRGNEI1TTUyTU1xaFFqQUlJbzJ5enFpQjY0eGRoNnQzMk1td2JmT0N6b0ZfOEhTTG9hU2pTbHRTdm1IdDFTaFhEREl5dWV2T29WZlFSY0hNbEx5bDRCNTh2RzBxTmtTU29BdE40bTl3TzFuT0VJNWhKS0xCZHV0VUVUY0ptc2fSAdQBQVVfeXFMUGg0dkUtb2p4ZU9rR3hHQTJTNk83Y1VFMjBaV3pjSkVHMlY4NzZUdUo0dnpKb1VVeGtNQjFINm1ncXVraWtvdjBPODNEOVU4d3pTYi13NFVTWTljTUNocjRQaG5QdEJKbkhqQ1R0c21xM1FDc3BxU3NLeXhDUXgyWWdFbXI0enYxWnNfQk42R2Fpc2R4aDlFcmVJRlpncHNiX2prbTdYWlZUOGgxWlEzRENoR1FIdFZ2NXBabXotSTlWa1dXZTYwRlZjX3ZPamk2QlFHOXA?oc=5",
-   "headline": "«Abbiamo venduto la nostra casa pagata 167mila euro con un mutuo al 3% per tornare in affitto: ora siamo liberi dai debiti»",
-   "srcs": [
-    "Il Messaggero"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-13/n-2026-12-13-2c0b18d9.json"
-  },
-  {
-   "id": "n-2026-12-13-d137ae01",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Ballando con le Stelle 2026: I finalisti della diciassettesima edizione",
-   "summary": "Nel 2026 si è conclusa la diciassettesima edizione di Ballando con le Stelle, con sette finalisti che hanno conquistato il pubblico con la loro passione e abilità.",
-   "date": "2026-12-13",
-   "ref": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN0oxRHp2OW1zcmR3b3d0X0pUR3hUVzdncDBhNE1NTWF2b09lNkdsY2VsQ1RzTnczeC12YnBtWmlCOHpvaTZBUlhDS3NEaEFQWWk5NHZXTDFQaTlfZVNkenZCazJsM0pDS1NSaU0xc3E5UmlUUUFPN3Y0M2ZIZnRPb05pdXBWSnktTE1LM2d2YkFxLTN3U1hmRHJlcF9UUXR5c2ZEWHZUc2lzRzR2Y2thZU43ZUlnZHRFRlMw0gHAAUFVX3lxTE9TVXJReXhFSU5Vck5zT1kyd0xLR0hvTDJhNS0xd0tfZC1oQ0JuX1BpWi1VVmpyczQzS2ttaVFnc2tiOU5YZ1ZKZ3loNDVaaUxvclQwZGpoTjdtbDl6bC1XMHREcEVJTzBaVENQS2NVM2FwbWhsd2poTTVtMzdUVHJNeEh0NkVGVlh1V0ZtdldVN0NnbFlfbk5OQVAyaWxzRmNYdFdmUVBobVVrX05rUGEyUGp1R1d1cEJZTUZHdUo4Yg?oc=5",
-   "headline": "Ballando con le Stelle 2026, chi sono i 7 finalisti: età, vita privata, maestri e storie dei concorrenti",
-   "srcs": [
-    "Il Messaggero"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-13/n-2026-12-13-d137ae01.json"
-  },
-  {
-   "id": "n-2026-12-13-2677fd03",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Nicolas Bossetti e il caso Yara: chi è e cosa è successo",
-   "summary": "Nicolas Bossetti, figlio di Massimo Bossetti, parla del caso Yara Gambirasio, un omicidio che ha scosso l'Italia nel 2017.",
-   "date": "2026-12-13",
-   "ref": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRHROMDVZSGxwT1A0NEZMT1RtLUNxdEIzT19VYWV5cm15Q2ZjVE4wWC1vOGRNRFRlTmZ1MjJ4dVJNWXZjSEtPQ290TzcyNTZXWWp2UjE5bWlVY1I4Y1B3bG95UjRZZHV0RTkxSy0zU0xsRWJoWWZJbThSQ21uMnhuX0V4WFJwYkZvWVB0emtuaXNnOEwxYzJ1eGdLZ0MwU0xUQmNJSi0xU1VORklQZ1FiSExmWUVSRlNuVHlLN01hNnFSYzdaempCOThwOUNMTXR0UXNxNlN2OUbSAccBQVVfeXFMUEk4VlpNQW5PT1FrMkVCWHVhWXZpTGdNVXJyejY0Z2dOdkRhSTdkSmw1LUJxWHVKZG8waEowNmswaG1kejNBekZJNE9pZENzR3EzV1J6al9aYlAyOVVBVWI2ZndRcDU3aDl5ZnB5T0Vxb2RMX1RzSnRXeVM0UXdaU3c4amhUT3hjSDZpb2xJMXNLNWJ3cE95WXNnajJ2ZDVQYnh6Wk5hU0ViNVVNY3RhMlRrTTVDYVVQQkU2T2owMHhyNWMyTG5LZw?oc=5",
-   "headline": "Nicolas Bossetti, chi è il figlio maggiore di Massimo: le due sorelle, i traguardi da atleta, la figlia appena nata: «Quando uscivo ero...",
-   "srcs": [
-    "Leggo.it"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-13/n-2026-12-13-2677fd03.json"
-  },
-  {
    "id": "n-2026-12-16-8c093a46",
    "kind": "notizia",
    "mode": "full",
@@ -886,8 +742,88 @@
    "topic": null,
    "chapters": 3,
    "file": "contenuti/2026-12-23/n-2026-12-23-92f8a60f.json"
+  },
+  {
+   "id": "n-2026-12-24-195a933a",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Milei e il bilancio: quando la politica si fa ridere",
+   "summary": "Javier Milei, presidente argentino, ha fatto ridere i deputati durante la discussione del bilancio 2027, imitando il loro atteggiamento durante la seduta parlamentare.",
+   "date": "2026-12-24",
+   "ref": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZHlyamtfX1p6VG5kSE01bzM5NGsyQ1ZVZWhCRlF2R3RlU2RLNmw3MDdPdmJCUnlxUEZnY2J5NW5vWWRaM0JQc1JsSnZUU3hFeHZSWXY2eUg3UTZub2RhRy1WN205clprNENVV1lMSVpJb0lORFB6d21lbG9BZjFYeG5YMG9mYlVMYWxQSGEwbXpITjdZcHFldQ?oc=5",
+   "headline": "Milei fa il verso ai deputati dopo la legge di bilancio ????????",
+   "srcs": [
+    "Il Fatto Quotidiano",
+    "Ipsoa",
+    "Sky TG24"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-24/n-2026-12-24-195a933a.json"
+  },
+  {
+   "id": "n-2026-12-24-6abb4e2b",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "La tregua di Natale tra Ucraina e Russia",
+   "summary": "Una tregua di 48 ore è iniziata tra Ucraina e Russia per il Natale, ma la guerra continua e la pace resta un sogno.",
+   "date": "2026-12-24",
+   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMFZIR1FQUFFvRFV6RUJMcWFqbU1SbW52Z2JBSXBHUk9DNFgzZFEteVVyUkREN0F4V2EtLUo1bVl6SkNncGZfcHVhb05yY0c2M2RTT1RsV2JIdklfZnBvUXRrTldZc1JXak9kd01wSVM3VGM1anR6NnZEMUNFX1RnaG1QWVdOTEF6?oc=5",
+   "headline": "Guerra Ucraina Russia, iniziata la tregua di Natale di 48 ore",
+   "srcs": [
+    "Sky TG24",
+    "Il Sole 24 ORE"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-24/n-2026-12-24-6abb4e2b.json"
+  },
+  {
+   "id": "n-2026-12-24-1f9d55c6",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "La Superluna fredda di Natale 2026",
+   "summary": "La Superluna fredda di Natale 2026 sarà la più grande e luminosa degli ultimi otto anni, un evento astronomico che si verifica quando la Luna è al perigeo e in fase piena.",
+   "date": "2026-12-24",
+   "ref": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPN294Nm1RRlk4LUFVTWNlX2FVVDk1Q01UYXFtMmZqMEpYeGJiNTFLRGJCVVQ4ZnBTU3ViRFVuMHlrWFhkSWEwV2w1YXlaVDliMko3VG1GOWtRMnY3QkE1bHYzZFpqNkpEZ1FCNHVkNEhBNU13bFo3X0tLS1YwV2dlb2VpOTlNcWF6NTA5QXJBVWtEMzlNQTNNdG5ndUh0elE0VW5CRnVqdEJZVU9PNUotcmRraU5zTzE4SUlPbHZvVXJIR0xXMXpFVTloNElOTVFaaDJkV0ZlajEtOGlRQ19TS1RyYnhoLUJNRlpCZkJrRE5IS19Qcld5aGVGUFZCM0tu0gGGAkFVX3lxTFBkcGFULUhhdzU1Y3VpTy0wZFZfTkY3akg2QmRGYXVzM01xaEJhNVQ0VlhGNXF4WmlaQVlOVEdZY1NRYVIxTGYyeUc4ellVZXpRdlB5d2V3UmF2cmIwZDZTVUxZU0wxcFJWcVZYTHk2MldlUkVaVEVaY0FlU29YU082UkFTZTBHTWptTU4xTFRSRVBQNW9IZTRoQ3FLVVg3LXZDWG85VG0wMjM4dDlWUWJMSldUclVOQ2RIc3pnMFNWcEtBQWIyWGZyb3hod1c3dXBXb2ZsYXNMUERfUmFER2FRNkhNbUlHU1dMVWhVZWdHcHh2U1kxeGltRUI0bkx6UmxEYU9pUnc?oc=5",
+   "headline": "Arriva la Superluna fredda di Natale: sarà la più grande e luminosa degli ultimi otto anni",
+   "srcs": [
+    "RaiNews",
+    "Leggo.it"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-24/n-2026-12-24-1f9d55c6.json"
+  },
+  {
+   "id": "n-2026-12-24-525ebd82",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "I funghi: i segreti del mondo sotterraneo",
+   "summary": "I funghi non sono né piante né animali, ma un regno a parte che collega i boschi con reti sotterranee incredibili.",
+   "date": "2026-12-24",
+   "ref": "topic:funghi:2026-12-24",
+   "headline": null,
+   "srcs": [],
+   "topic": "funghi",
+   "chapters": 4,
+   "file": "contenuti/2026-12-24/n-2026-12-24-525ebd82.json"
+  },
+  {
+   "id": "n-2026-12-24-1e0fe9b5",
+   "kind": "fede",
+   "mode": "parola",
+   "title": "Zaccaria e la luce della salvezza",
+   "summary": "Un brano del Vangelo di Luca che parla di una luce che porta salvezza, come quella di Gesù, e del legame tra Dio e Israele.",
+   "date": "2026-12-24",
+   "ref": "bibbia:Lc 1, 67-79:2026-12-24",
+   "headline": "Lc 1, 67-79",
+   "srcs": [],
+   "topic": null,
+   "chapters": 5,
+   "file": "contenuti/2026-12-24/n-2026-12-24-1e0fe9b5.json"
   }
  ],
- "aggiornato": "2026-12-23T05:21:11.999571+00:00",
+ "aggiornato": "2026-12-24T06:07:22.893929+00:00",
  "modello": "qwen3:8b"
 }
