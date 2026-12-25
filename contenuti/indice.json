@@ -822,8 +822,87 @@
    "topic": null,
    "chapters": 5,
    "file": "contenuti/2026-12-24/n-2026-12-24-1e0fe9b5.json"
+  },
+  {
+   "id": "n-2026-12-25-4ce7d37d",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Natale 2026: Tra tradizioni e nuove abitudini",
+   "summary": "Il Natale 2026 vede un mix di tradizioni antiche e nuove abitudini, con un focus su emozioni, sostenibilità e globalizzazione.",
+   "date": "2026-12-25",
+   "ref": "https://www.ansa.it/canale_lifestyle/notizie/societa_diritti/2026/12/24/il-natale-comera-e-come-e-le-nuove-abitudini-di-festeggiarlo_0f339d3e-ed3c-4981-a322-5917fdcde51f.html",
+   "headline": "Il Natale com'era e come è, le nuove abitudini di festeggiarlo",
+   "srcs": [
+    "Sky TG24",
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-25/n-2026-12-25-4ce7d37d.json"
+  },
+  {
+   "id": "n-2026-12-25-a8df6fb8",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "La guerra e la tregua di Natale",
+   "summary": "La tregua di Natale tra Ucraina e Russia è in corso, ma le accuse incrociate e le tensioni restano alte.",
+   "date": "2026-12-25",
+   "ref": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlAtaU1pQVhUVWZJU3lvUmx4VVRyUDdTd1ZkRC03azRlVkRnaFpYdk1iLV9TYTZzVldPQXdsNTRUYS1zOExQQjVmQ1JSSUhaUndpVXo4TzJpaWJueUpCUDZXRWV6R0VSQlVpcFdBRTJZalZ2ZEowblhFVzB1bzFmRlBvd2hjWkkyVlJlclo3Q2Vvc2VxMWNIYlNR0gGfAUFVX3lxTFBpbElZQkNFRkNIU19zSW1LbXhXRjNxdXRNV2JVRVRBaWVRS1dXR0JQRS02bkRXTDBKbWd6TjBVcmZGb2NwNVZzZU5Uc2pXalh6WFJwLVFxMGZqWjM0a1V3T3pGUlYtbzFOLTFZRVpMRnpLdmhDUmpOdURFLVNKMlJNT1dESWt3LVdXV3RRSzdhYU5PcjF5LTJPSmp6VXAzTQ?oc=5",
+   "headline": "Guerra Ucraina-Russia, le notizie in diretta | Accuse reciproche di violazioni fra Kiev e Mosca, ma la tregua di Natale regge. Zelensky: «Estenderla per due settimane». Putin: «Nessuna proroga discussa»",
+   "srcs": [
+    "Corriere della Sera",
+    "Il Foglio"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-25/n-2026-12-25-a8df6fb8.json"
+  },
+  {
+   "id": "n-2026-12-25-737c1d64",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Trump e Cuba: un intervento in arrivo?",
+   "summary": "Trump annuncia un possibile intervente Usa su Cuba dopo il Venezuela, ma la situazione è complessa e non è chiaro cosa potrebbe succedere.",
+   "date": "2026-12-25",
+   "ref": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQS0lTSnd1c0UybXlfZEJON1ducGJnYzJyNEk4YUlaWG1Qd0ZoRklRZkdIaFFEdGE5c212bU1DbXhFS1ljQkRpU2tJeWpnR005LVBYRXJVQlNmV2cxUXF3WUE4OWhYVjlBOUU3MUVCV09YS05hbC1wdFJkNEpDQVdQbnpXOTBZNzBpZ0ZHMTVMU1JZMFkzMV9vQ0VmRmJhMzIycEM4amNPd0lFN1B5NmxlNGl1N3UxVUxnOFJoanphT1BSdFhrcFo2MDJ6R1Q3V003TWtVbkRhT2tlelJoTG51alQtN0RGT0Vpbno1Rl9LLWRiVzJvY1lEeFJ5WjVUQdIBgwJBVV95cUxPanhWN0xFT09BX19GQ0Y3ZDBkaFBZeXhDUG5uWk1CczF5NWpVQTJBQWRVb3FHLU9INWlSRVQ1d2I0MGRkcWNlREhpTkdlZ0ZKOHFMQVpFVWFoajB3UC1qTFlfeUw5Q2pKaFBxbVdrbkhTbFlCOWNIOG5neW1VdERmbk5GSlU1ZVFCX1hqYjU3UkJhRjd6UDh0RWVTNi1TdEtWWWRtbFF3U1pwZ2E4WHdxNUdMUEVyYTZad3BTS3dvR1RlUzh3TmZaZU54blN2LXRVWUdZMW9HeWVvcHM2UEw4dzdodl81Zk5sSHgyY01nMDBJMHpXNGVJMGJGa1VUMDd2M0FV?oc=5",
+   "headline": "Dopo il Venezuela tocca a Cuba? Trump: \"Nelle prossime settimane decideremo se intervenire\"",
+   "srcs": [
+    "RaiNews",
+    "Il Sole 24 ORE"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-25/n-2026-12-25-737c1d64.json"
+  },
+  {
+   "id": "n-2026-12-25-60202408",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "La calligrafia: scrivere come un'arte",
+   "summary": "La calligrafia è un'arte che trasforma la scrittura in un gesto lento, concentrato e pieno di significato.",
+   "date": "2026-12-25",
+   "ref": "topic:calligrafia:2026-12-25",
+   "headline": null,
+   "srcs": [],
+   "topic": "calligrafia",
+   "chapters": 4,
+   "file": "contenuti/2026-12-25/n-2026-12-25-60202408.json"
+  },
+  {
+   "id": "n-2026-12-25-30e13167",
+   "kind": "fede",
+   "mode": "parola",
+   "title": "Il Natale di Gesù: un bambino e una gioia senza confini",
+   "summary": "La nascita di Gesù, raccontata nei Vangeli, è un evento che ha cambiato il mondo e continua a ispirare chi crede.",
+   "date": "2026-12-25",
+   "ref": "bibbia:Lc 2, 1-14:2026-12-25",
+   "headline": "Lc 2, 1-14",
+   "srcs": [],
+   "topic": null,
+   "chapters": 5,
+   "file": "contenuti/2026-12-25/n-2026-12-25-30e13167.json"
   }
  ],
- "aggiornato": "2026-12-24T06:07:22.893929+00:00",
+ "aggiornato": "2026-12-25T06:05:49.092093+00:00",
  "modello": "qwen3:8b"
 }
