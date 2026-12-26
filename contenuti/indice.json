@@ -901,8 +901,172 @@
    "topic": null,
    "chapters": 5,
    "file": "contenuti/2026-12-25/n-2026-12-25-30e13167.json"
+  },
+  {
+   "id": "n-2026-12-26-682a9920",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Kiev sotto attacco dopo la fine della tregua",
+   "summary": "Dopo la fine di una tregua, Kiev è sotto attacco e la guerra in Ucraina sembra riprendere.",
+   "date": "2026-12-26",
+   "ref": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXBpejg0Mkc2aTM2UUEtRWQ2MlduQjlic0JsNUtnUEJZMmVmSUdFbDFOb2VDM1IwcGMwaHlObWFmT29pOVFYWlJIaXhmaVg5cGlWZlhWQVFRZ1hreXdzbTNFd2pxNTdaU0lpX29ZN0VxLTlNamQ5UTFYTFJGWk1NS0NVZkF5ckliUnlwNFhOcl80aWtETl80cHFmQktBbDMxRkw1QXZGT2ZsbkIzMVhuNUY2R1htb1BpY1lDWUs5S2Z1V01ySzBnZ0VNRWpxb3lHZGl5QXhveXZkeV9GYVZQMVM3VzRRbkZwR25RQlQ1clN3ZHfSAfgBQVVfeXFMUGVIaklVcEVOdFlTeHBka3RqRmZSSGZ1TEpvSGdwRUN0aUMwM2NHai1pZ1hTRWFrdFhia2p1RWhxRUpuSkNnbXBNeXVXZGJWQ3ZUbDAzMzlSb0NPbmwxUG04QnEybHUwMl9kNk1GQ3cwanF4bTFtZGgtMUhvQ1d5aXh4UmxPREFwNEJKeWxBby10bjlRSmoxLUdPNjlDUEw5b0JDRFppLU9jM003QXNBYkE3WlFLUjhjYUk1R2JoV2hGMXZZajFyUlJOcXVqMElfbk92VjVCbnlrQnVWVnIyNEYwa01RWC1XUENzdnJNOUp6dE9DSzkzQmg?oc=5",
+   "headline": "Conclusa la tregua in Ucraina, Kiev sotto attacco",
+   "srcs": [
+    "ANSA",
+    "RaiNews"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-26/n-2026-12-26-682a9920.json"
+  },
+  {
+   "id": "n-2026-12-26-9b44ea14",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Ghiaccio che si rompe: turisti italiani nel lago di St. Moritz",
+   "summary": "Un incidente a St. Moritz ha visto alcuni turisti italiani cadere nel lago ghiacciato a causa dello scioglimento improvviso del ghiaccio.",
+   "date": "2026-12-26",
+   "ref": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/si-rompe-il-ghiaccio-turisti-italiani-finiscono-nel-lago-di-st.-moritz_b3f2d89b-730f-473c-9cb2-28d016c45e3d.html",
+   "headline": "Si rompe il ghiaccio, turisti italiani finiscono nel lago di St. Moritz",
+   "srcs": [
+    "ANSA",
+    "La Provincia Unica Tv"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-26/n-2026-12-26-9b44ea14.json"
+  },
+  {
+   "id": "n-2026-12-26-3372c412",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Un uomo muore schiacciato durante una riparazione il giorno di Natale",
+   "summary": "Un uomo di 31 anni muore schiacciato da un'auto mentre sta effettuando una riparazione, un incidente che si è verificato il 25 dicembre 2026.",
+   "date": "2026-12-26",
+   "ref": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaFpxcHlDMzZiX3cyOWY3aXhMdC1XYjBSOEJoQ3dFeWlSMXN0ZUROWHVocTNfV3ZfNnBPTlE4NnRmM05LcEhtQnNOSG9vNEFiN04zS3BWZUZvd19sdTRWeE16REo0b3dyMDF3YW40V1dyektpYkIzVy01bEZzU1RFX1V3bmtESTZqU2JmR196Zi1aWEhUbXgtdnhaYmdoWGlGWHBHQXgyOVloVDF5WWJXX3NvMGZvcUoxOVpvblFn?oc=5",
+   "headline": "Muore schiacciato dall'auto durante una riparazione, tragedia il giorno di Natale",
+   "srcs": [
+    "RavennaToday",
+    "la Repubblica"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-26/n-2026-12-26-3372c412.json"
+  },
+  {
+   "id": "n-2026-12-26-5c42088a",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "Perché un uomo che soffriva morì felice? Lo stoicismo ti spiega",
+   "summary": "Scopri come i filosofi stoici insegnarono a vivere con la sofferenza, usando la ragione e la libertà interiore.",
+   "date": "2026-12-26",
+   "ref": "topic:stoicismo:2026-12-26",
+   "headline": null,
+   "srcs": [],
+   "topic": "stoicismo",
+   "chapters": 4,
+   "file": "contenuti/2026-12-26/n-2026-12-26-5c42088a.json"
+  },
+  {
+   "id": "n-2026-12-26-501ac2bb",
+   "kind": "fede",
+   "mode": "parola",
+   "title": "Martirio e testimonianza: la luce del Vangelo",
+   "summary": "Gesù avverte gli apostoli sui pericoli della testimonianza e annuncia che la fede porterà alla sofferenza, ma anche alla salvezza. La lettura di Stefano ci mostra come la morte possa essere un passo verso la luce.",
+   "date": "2026-12-26",
+   "ref": "bibbia:Mt 10, 17-22:2026-12-26",
+   "headline": "Mt 10, 17-22",
+   "srcs": [],
+   "topic": null,
+   "chapters": 5,
+   "file": "contenuti/2026-12-26/n-2026-12-26-501ac2bb.json"
+  },
+  {
+   "id": "n-2026-12-26-83a71dd3",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Maltempo a Natale: il caos del tempo",
+   "summary": "A Natale del 2026, neve, vento e piogge hanno messo in ginocchio gli Stati Uniti e l'Australia, causando ritardi e cancellazioni di voli.",
+   "date": "2026-12-26",
+   "ref": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/25/neve-vento-e-piogge-torrenziali-il-maltempo-si-abbatte-sugli-usa-a-natale_8a5428f0-c98d-47ec-8d66-a3671da35c19.html",
+   "headline": "Neve, vento e piogge torrenziali: il maltempo si abbatte sugli Usa a Natale",
+   "srcs": [
+    "ANSA",
+    "Il Post"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-26/n-2026-12-26-83a71dd3.json"
+  },
+  {
+   "id": "n-2026-12-26-320bbc47",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Un alpinista salvato sul Cervino dopo una notte da incubo",
+   "summary": "Un alpinista polacco è stato salvato dopo un'intera notte trascorsa a 3.700 metri sul Cervino, bloccato da raffiche di vento a 160 km/h.",
+   "date": "2026-12-26",
+   "ref": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRGMzT0dXQUR4c1RJQ1ZQSU1xLW5rNGlLay1UdTR5Wm9CNFJNQ1BOX2RGNUF4cGRSeTZMb2hYY3p4LTJpY3hseDJ3T1RWT2l4SnR3bWlyZmhGcTVRV3c3VlJPTlJBRFVmRFlOSUpyZ1BmdEZsZmFGVmQ1Rk9QRGVxZk1VS1VQUHA2T0hFWXQweFNJLVVicXZrRWx5X3VlUmpHdWNYVjk4S3JrWWF6V3BwczBqcUVzdkxKb3dKdGZrQ05GSGhLUGZlbmM2czQ5N1NLQVlPc0dra3pUVnlsTU5oNk5mN2p1dHM?oc=5",
+   "headline": "Bloccato a 3700 metri sul Cervino la notte di Natale: salvato dopo difficili soccorsi per il vento",
+   "srcs": [
+    "La Stampa",
+    "la Repubblica"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-26/n-2026-12-26-320bbc47.json"
+  },
+  {
+   "id": "n-2026-12-26-16e36766",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Natale 2026: rissa e incidente nella notte di Natale",
+   "summary": "Nella notte di Natale nel Mantovano e nel Trevigiano sono successi una rissa con feriti e un incidente stradale con due morti.",
+   "date": "2026-12-26",
+   "ref": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ubjJqcGZGZTM1ZjBINWxxbDZPNl9PQTg2ZmQxZk5fS3JWNzEzbldhWjhwVEdweG4yZTVHZ18wd3lsbF9vSFRCRTVDVVlhb1hRd1RES0l2V3ZOdkVIMGc4M0xpWEN2X0pI?oc=5",
+   "headline": "Rissa nella notte di Natale nel Mantovano, 20 coinvolti e tre feriti",
+   "srcs": [
+    "Sky TG24",
+    "Il Giornale di Vicenza"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-26/n-2026-12-26-16e36766.json"
+  },
+  {
+   "id": "n-2026-12-26-6acf0158",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Bianco Natale in Alto Adige",
+   "summary": "In Alto Adige è caduta una nevicata record a Natale, con accumuli di neve fino a un metro.",
+   "date": "2026-12-26",
+   "ref": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zVDZTdzdhRHNNMnI4RkpJWFB2Tkdpb0diSFJvMTRpQTktSGtoeGM0Z3lQTE1yUTRJNC1oQ1lCNmhBS2tMUkFVXzJpc0pDbUhDRDVDNUlHYzQ0Ry15dUFGTm9DLTliYU94NW9RTElVN2hHbVp2?oc=5",
+   "headline": "In Alto Adige è bianco Natale",
+   "srcs": [
+    "MeteoLive",
+    "Fanpage"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-26/n-2026-12-26-6acf0158.json"
+  },
+  {
+   "id": "n-2026-12-26-730b1820",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Tragedia di Natale: un base jumper muore in montagna",
+   "summary": "Un base jumper inglese è morto dopo un lancio sul Monte Brento, trovato tra le rocce alla vigilia di Natale.",
+   "date": "2026-12-26",
+   "ref": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMG52MWN5THNKT3llMldSRGRRemhiQVZfZG1zZl90T1J5OWR3WXZVMkNDVWFoakJ5U2ZaTzZidGVZX1dROUNKQlU5alR6enBSdWgyYkFIUWdyZ3lXdTI1TnliT0M3OXFjdFdDZEw4N1dtVnc4MDQ1bXd2enMyZDY3dEZjS0Y0YU1pQzNYX3hlaWdjVHkxMjdKUUR0UGQydjZQcGlabm1wWUVxUXF4WVR5WTBQRURySXZ3djFlLW1hTUlCV2ZRM1FZc3VSVDRvWGZlR2xfZU5LNFB1dVJZcE5tb1JR?oc=5",
+   "headline": "Tragedia alla vigilia di Natale, base jumper muore dopo un lancio: trovato tra le rocce",
+   "srcs": [
+    "La Nuova Sardegna",
+    "NapoliToday"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-26/n-2026-12-26-730b1820.json"
   }
  ],
- "aggiornato": "2026-12-25T06:05:49.092093+00:00",
+ "aggiornato": "2026-12-26T05:18:46.670132+00:00",
  "modello": "qwen3:8b"
 }
