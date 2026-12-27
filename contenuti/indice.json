@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-16-8c093a46",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Missili su Kiev, Zelensky dice: 'Pronto a farmi da parte se Putin ferma la guerra'",
-   "summary": "Un attacco russo su Kiev ha causato morti e feriti, mentre Zelensky annuncia di essere pronto a dimettersi se la guerra finisce.",
-   "date": "2026-12-16",
-   "ref": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPd2M0MlV6WmtNdGxRZWVrNV9TV1pVbXNqa0xaQWtZRlE0dGhFaExtV1I1T09QU1NMUWRlYlFlQUFwbjZUeTdoMU9PcHB0eGlBMG9HTkZ6ek9fMzJNX3hpdDJYdFZiRGluRk1TVlcxSElrdW9JSHVFZnE1REo1dU1PQWNkdlprT2xkS1Z3dnVYck1xVktEV0lxaEtCYl9sdHByRU5sTUxIdzVndzFsc3g0WC1YLTdObTJxV0ZXQ3VnbXZSSWFsbjAzdDlHb3hfbzhMeFFxWWhGcVZSRk9jRlZvWVRWem1FcWZ5RWxwNXd2NU7SAfYBQVVfeXFMT2o4NHhlSlQyWWlYN0E1OWFncVBZMk9JbkVWU3l5Z3JYWmNFWlZnN2xkZ2w2YURYaE55bVk0WG9rZHZXamIwZ25TdEh1NFJJdzZpQUE3QmhuV1YxbXVNU3EtQ19YVVdUSmxVMlZWQzltRm1lTXFhZlBRLXBDb1c5U3RqVTd5NWN2Y19lOEtaSV9DQnY4NnN6Z0ZfaTg2cmZxNWszRTBCRktoZnZrVk1keTR3WE1VbjQ1VU5Ob3hfalhoUEhUblFhY2FPdnBwT0xhZ3RWT3N6WWtMN29VQXJXUE5iNmY5Zi1JemFnLVMwanFaWUNvblZ3?oc=5",
-   "headline": "Missili balistici su Kiev, 7 morti. Zelensky: \"Pronto a farmi da parte se Putin ferma la guerra\" - Russia, attacco missilistico colpisce un impianto industriale a Perm: cinque feriti",
-   "srcs": [
-    "RaiNews",
-    "la Repubblica"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-16/n-2026-12-16-8c093a46.json"
-  },
-  {
-   "id": "n-2026-12-16-60612ccd",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Un bambino muore sulle piste da sci: la tragedia di Val Senales",
-   "summary": "Un undicenne è morto in un incidente sulle piste da sci in Alto Adige, aprendo un dibattito su sicurezza e responsabilità in montagna.",
-   "date": "2026-12-16",
-   "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVnNiQWFKTExJYUZpWWRCMS1FS3A3NkpDOWp6M0ViaUtMaldub2NkV2NrWVJiblpVLXpNSVhxd21VVW1WcHFfanlySVpDUU1GZEtNZUhITE9oMy1YTG1BUHE3Z0o0ZTFyTHVHQTBST1p3VGlBbGZIdWcxakhZeFRkcHFVbVpBQms1UlRhSW1ITnpSRG00Y190UzJ6UlVPbnlqc1FpNXJR?oc=5",
-   "headline": "Tragedia in Val Senales, undicenne muore in un incidente sulle piste da sci",
-   "srcs": [
-    "Open",
-    "la Repubblica"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-16/n-2026-12-16-60612ccd.json"
-  },
-  {
    "id": "n-2026-12-17-07085c43",
    "kind": "notizia",
    "mode": "full",
@@ -1065,8 +1031,60 @@
    "topic": null,
    "chapters": 3,
    "file": "contenuti/2026-12-26/n-2026-12-26-730b1820.json"
+  },
+  {
+   "id": "n-2026-12-27-a7a3b8c6",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Ucraina: Russia viola spazio aereo, Zelensky prevede raid",
+   "summary": "La Russia ha violato il spazio aereo della Polonia e dell'Ucraina, con Zelensky che avverte di un possibile attacco massiccio.",
+   "date": "2026-12-27",
+   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZW1rSlQ1VkNvODdrY0hSR3NRSzdBMktnODJ1MjBXZTJGdmpSSWtNYm9US3E2VWJ0UGs2UFhITHFLaVZMNnpjNzFaZXdOTTctWkJaVzRCY1ZraVhKbWJNaHhXZ3NMQlE0cnhaWlZoajNscnk2cFd3TXBtZmlWWVI5OWhsTkw5aGdt?oc=5",
+   "headline": "Ucraina, Polonia: spazio aereo violato da Russia. Zelensky: Mosca prepara raid",
+   "srcs": [
+    "Sky TG24",
+    "Il Sole 24 ORE",
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-27/n-2026-12-27-a7a3b8c6.json"
+  },
+  {
+   "id": "n-2026-12-27-9d7e63b4",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Una ragazza muore nel Varesotto: la tragedia del parapendio",
+   "summary": "Una ragazza di 24 anni è morta precipitando da un parapendio in tandem nel Varesotto, mentre l'istruttore è rimasto illeso.",
+   "date": "2026-12-27",
+   "ref": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZk5ZTW5uZ2xUVnhWTG9vMnRQR1NQRm5BcHFGQjVteHRrQmF2a0JHVEpIZlBQeWk1UUZIYlVhbnlnWGdUUmVuS2tjYVh4SHJFb3RQRkYxOWw1VUZETEtBSVNKVnVrZFRUdWlqMm1rUWdkelRBWEUweWNZdmoxRTFJSEsyc0RVYThCU000cFBkQk1KT2xCNE5qeV9qNXFzWlkwVDhxbnZqVm1ZUzdJX3hqMlFObm05WHR4YU00X3pqalRBWWRNM09qa3BYb28yeTFRSzhkZHdzM1dKMzdnel9lRm1kN1Ryb2JrM0NxLVFBak50UXfSAfgBQVVfeXFMTy1rTVBtNFdtbThScFlxRFZZeVlkaWM3c0tnRnVla2ZyYTdYdHBsWDg4b2sxSDdOUHRIaFhBcURHaXV4d0dfMGQxRUpwUDd4aVZvWVVJcG8xRTZUM1RBaEh0ZnVtazc2NHUzN2M0TWI4WGxxU1RrWV9tazRsNnFtLW0zY1BMTFdTLV9ocmI2MWZ3bXlDTWRULXJLWTlYSjJUYWR5ajdjV3ZSYjBhX3o2SVBjcUl5TkUyRE5kXzhOeFFfSlNrQ0xJQUhyNFd6a01NajVrUWMxX2NDbGVDUVBsMmt3MW0waXp6Ym5XNy14LXpIS3BNZFdteVg?oc=5",
+   "headline": "Precipita dal parapendio, morta ragazza di 24 anni nel Varesotto. Illeso l'istruttore",
+   "srcs": [
+    "RaiNews",
+    "la Repubblica"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-27/n-2026-12-27-9d7e63b4.json"
+  },
+  {
+   "id": "n-2026-12-27-9c3a1c21",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Elezioni in Serbia: il presidente si sceglie tra studenti e opposizione",
+   "summary": "La Serbia torna alle urne per eleggere un nuovo presidente, con i giovani e l'opposizione che puntano a un cambiamento dopo gli anni di dominio di Vučić.",
+   "date": "2026-12-27",
+   "ref": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVZCWHJ4ZDQ0d2FUUDAybXpHUlVlR0FCT0daRFJYVHVheWFQdlRFWks2WmZIakg1ckJRblJyNDNKbWRUNm5NNkJ0UlQwZ2d1R3F3cml1d3NaeW13bGY0dzJ0MEZkTkRLZUVvMEVpQnlYZEw5cHZ3TlhnY2hjbmtoRkgzMzlVR2hGX3paV01kVFZnT0RMNk0tOFA0bXF3NWR5S0N2RF9JOFU5LXBsLVE?oc=5",
+   "headline": "La Serbia torna alle urne per il nuovo presidente: gli studenti puntano su Saičić, il partito di Vučić boicotta il voto. Chi sono i candidati",
+   "srcs": [
+    "Open",
+    "LiveSicilia"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-27/n-2026-12-27-9c3a1c21.json"
   }
  ],
- "aggiornato": "2026-12-26T05:18:46.670132+00:00",
+ "aggiornato": "2026-12-27T07:20:19.528169+00:00",
  "modello": "qwen3:8b"
 }
