@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-17-07085c43",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Un errore di tiro, quattro vittime: come un incidente può scatenare una guerra",
-   "summary": "Un errore dell'Idf ha ucciso quattro soldati Onu in Siria, mettendo in discussione la sicurezza e la neutralità dell'organizzazione.",
-   "date": "2026-12-17",
-   "ref": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM21kQk1SSk1zeHREQkgtLTFTODI5dXZYQXo2OV93M0xrV1habDBlVDNWR0NnX3hJSTkxQ0paU1NsYVI0OG9za05oa1gyUlJxWlloeHZnQUY1b2xiYmtlZ2RUVlJLNXB1QnJHUHlSblptQWxLYTMwa0VBQTZWTUh4czJBMGVTR1NJZ20yRTNRNGRKYUdVMzV2MTZIdG1QVjFBQzA5Vg?oc=5",
-   "headline": "L’Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
-   "srcs": [
-    "Il Sole 24 ORE",
-    "Sky TG24"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-17/n-2026-12-17-07085c43.json"
-  },
-  {
-   "id": "n-2026-12-17-0088ed3b",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Un aliscafo contro gli scogli a Ponza",
-   "summary": "Un incidente marittimo a Ponza ha visto un aliscafo urtare uno scoglio, causando feriti tra cui il comandante.",
-   "date": "2026-12-17",
-   "ref": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRlpxNWRaZkR4QWZOd25NRENUYWpMVmllQ0xYM1lIRHNuUzJHeE0tRGV4TF9TVEctelVVQ2hZU2NIaUdkOXNsOGVWZ1ZFMmZFNGRKd1RuTl9EMXRvUTAtTFl4dUZHUlRiWGpWSUsxZkQzT2RpaEM0MWdkWk8xTlpqMU1LLUFEbHE1VjVhdkY5NFVRNXZfOE5FUGdINnFweTlxVzZmMGQzY0p0WkVkaFhjZENqY2h3aFlEREYwNUJ4ZFJ2RlhG0gHKAUFVX3lxTE9FR29naG9oR0V1TmlMLVV0MVppRjlPbzBRYTdWd3RoSTlVOEVzZ0ZKXzM2Nm5TTkQxY05PMHAyQUo4ZkxldUNKMktvRnJLS19Ua1AweW9xUEdra3p0cEo5Z2lqZ0JiWlR2YTAzU01NR3JxdndFa0dCVHhGWXlGcmp2ZkdlbmU3SF8yYjdzM1Y2YjYzUDFicmJUODlCOGFMOXRnR2hqbllOMUZPWHEyVUpDRE16Uk0tSFc1UUc0ZjNOVzZuZTVBMmJXUHc?oc=5",
-   "headline": "Ponza, un aliscafo sugli scogli. 7 feriti, due gravi tra cui il comandante",
-   "srcs": [
-    "RaiNews",
-    "ANSA"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-17/n-2026-12-17-0088ed3b.json"
-  },
-  {
-   "id": "n-2026-12-17-15bf46e0",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Piazza Affari in rosso: il lusso pesa",
-   "summary": "Le Borse europee, tra cui Piazza Affari, chiudono in calo per la crisi del settore lusso.",
-   "date": "2026-12-17",
-   "ref": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObU5iZUduT0J1MjhsN0pVQnBDUXlzTUFWaHNGTHczNHh5b3BOd3dUUDRfTWNtVG9rcXp3MDJVc1lvZ2tMQjJxZ0RKaEdvVUtqZnJhMGlWdVFFV3RmYlZDU3BVSEJIMW9WWm5HUFF0MUdJLXNsTmdBRzBBSHpURHN4djZjdlJ5dTJYZzUwOGFUZnNtLTBTQXpzQ082WWZReDVPM041aTRLeTltUUFtSGxmZ3FwOTRpcUlfMTRRWlpiTmEtWkF6T05IekgtWk1NQTBweWVOeHltUWpuVnZZX3Jsd0w0dHdQdkJ6?oc=5",
-   "headline": "Giù Piazza Affari, appesantita dal lusso, con le altre Borse europee",
-   "srcs": [
-    "Borsa Italiana",
-    "Websim"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-17/n-2026-12-17-15bf46e0.json"
-  },
-  {
    "id": "n-2026-12-18-7bb18471",
    "kind": "notizia",
    "mode": "full",
@@ -1083,8 +1032,59 @@
    "topic": null,
    "chapters": 7,
    "file": "contenuti/2026-12-27/n-2026-12-27-9c3a1c21.json"
+  },
+  {
+   "id": "n-2026-12-28-d75ca296",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Trump minaccia Cuba, Raúl Castro chiede resistenza",
+   "summary": "Trump minaccia Cuba per le sue capacità militari, mentre Raúl Castro chiede unità e resistenza.",
+   "date": "2026-12-28",
+   "ref": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1dfYjF4VDRfcVFFdnN3MTJRS09JRzdjZ21ocW50V3E2dzFxRkJXLVdJcHFyZkZaY2FibHB6MjY3dFN4ZUNiNGM0UHVNSTNWcnRveF9kemdTc0ZuS2tTTVBHQWMwM291Qy1Nd3R3ZzJTcHQ3bnN0bUlTcldqb243SlZHczV6TkdsWUhCbFFJbXE5U1dlVWphdHU1cWVZSmoxYUZydWhVQUZxSG1VczNKX2E3Tk5WVzhZZ05SNNIBwgFBVV95cUxNNDlZV2t4TEhieXlMMklSbnpxUUUtUWl2QlZMMlRLX0Q1WWZVbmNfTVcyYnF2cGZTcGh0SXd2ZXMtUGFGUzFURk5neUJVVFpBWjRPNGhpUFd0NnMydmpEaDBTYW9XLXBjVG1IMkR1QThFSC1QMXdPbU1xelNQVWNaMnpVamtzUV9RWm1ZU3VhLU9zeEZuelNSaGNrTDFnMTZKWGk2TlJ2Qmw2ak40QVdDbk9TMVhGYVZRNVBTZ1NlQ21qZw?oc=5",
+   "headline": "Cuba, Raúl Castro spinge alla resistenza: ma all'Avana il potere è spaccato. Trump minaccia: «Fabbricano droni e missili»",
+   "srcs": [
+    "Corriere della Sera",
+    "la Repubblica",
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-28/n-2026-12-28-d75ca296.json"
+  },
+  {
+   "id": "n-2026-12-28-ecd2e805",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Raid in Ucraina, Putin e Trump: un discorso di pace in mezzo al caos",
+   "summary": "In Ucraina continuano i raid russi mentre Putin invita a una pace, citando Trump come interlocutore fidato.",
+   "date": "2026-12-28",
+   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUlREd3c5bkN3ODV2cExEZFprMktERTlSbW0wN1lFZ19fOG9DSDljZHo5bDhJMmVHRzdNa0dWZFRFV3BiT29LZVNKNkZFVmdXQ0ZEUFV5VnNWRFhNdnM0eFVLQVh3TlZLX2xmaGNQcVlwdVp1ZnlHSEg5aGU0R2xoRjZCOWo0eHNQ?oc=5",
+   "headline": "Nuovi raid e morti in Ucraina. Putin evoca la pace: 'Mi fido di Trump'",
+   "srcs": [
+    "Sky TG24",
+    "RaiNews"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-28/n-2026-12-28-ecd2e805.json"
+  },
+  {
+   "id": "n-2026-12-28-eb877051",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Negoziazioni e tensioni nel Medio Oriente",
+   "summary": "Negoziazioni dirette tra Usa e Iran cercano di evitare un'escalation, mentre il Yemen e la Siria vivono nuove tensioni.",
+   "date": "2026-12-28",
+   "ref": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWHUycExCbmpnSUx2a0tELVBZQy1aOWZ2TzJKc1RtMWJkOWZmUzFtaEJOTXpSekhxV0tVVHREazZUckYtQS04Yzl4NHRDeWpiM1drWHBtcHFkSU5heEhGeUlsX2tqb1NCX0daRFNlWTk4alo0cC1CSlBBOTdKdkx0WVhBMy16XzdEUTZNcUNYeTBqMC1RVTExYlk5TjFLWnBVRzVqYjAzZFA3eWxCVllKMFA0R0FYQklxRDJGbzRsUllKTHpkZVNQNk9ZNlNiV1ZvTU0tamtJYk9fX0NQd3BXdHFoMExpMEgta3lxNEdCRnJCMkpxdUFrb9IB_gFBVV95cUxPa3BsZHN3S0JJb2FReHBnX0hRRjdXdHFpbXpTNzVCckl0Z0swREdXOHRkMHJNenM3WTF5X25VM0tjSm04dVJhYV9XSFFSbDRtcFVmUzJJd0FTRUFSano0VTZ2Zmc1cmY4WGRtZFVibmhfNlF3Q1R2TjByT2QyNVNHeDVGZy1ua21YcjFpdVJWQXlnUDFRdUlKcFY0b1dRZmloWFI4VV9NUzRxeUw5dzZIbHhIamdUdDAyZ0dPN2RoU05BZGRHdmtKb0VSVmpPendpZHoyendCWGtGRWFNOUU5cDF1YUpXMFZCQVcwUk5wQ0F4LWZ5b2lGV3hMSHZ1UQ?oc=5",
+   "headline": "Axios: Vance e Bessent hanno proposto negoziati diretti a Teheran. Yemen, 18 morti dopo raid su Taiz - Gli Houthi rivendicano nuovi attacchi in Arabia Saudita",
+   "srcs": [
+    "RaiNews"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-28/n-2026-12-28-eb877051.json"
   }
  ],
- "aggiornato": "2026-12-27T07:20:19.528169+00:00",
+ "aggiornato": "2026-12-28T06:16:01.223759+00:00",
  "modello": "qwen3:8b"
 }
