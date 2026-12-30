@@ -1,168 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-19-c99a7989",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Condono e silenzio-assenso: il dramma dei privilegi",
-   "summary": "Oggi il governo ha dato il via libera al «silenzio-assenso» per il condono idroelettrico, ma ha fallito nel reintrodurre il condono del 2003, un tema caldo da mesi.",
-   "date": "2026-12-19",
-   "ref": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-   "headline": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
-   "srcs": [
-    "Il Sole 24 ORE",
-    "ANSA"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-19/n-2026-12-19-c99a7989.json"
-  },
-  {
-   "id": "n-2026-12-19-18daff4b",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Luigi Mangione e l'omicidio del CEO: un caso che ha scosso il mondo",
-   "summary": "Luigi Mangione è stato condannato a 35 anni di carcere per l'omicidio del CEO di UnitedHealthCare, un evento che ha suscitato grande scalpore e dibattito.",
-   "date": "2026-12-19",
-   "ref": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/luigi-mangione-condannato-a-poco-piu-di-35-anni-di-carcere_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html",
-   "headline": "Luigi Mangione condannato a poco più di 35 anni di carcere",
-   "srcs": [
-    "ANSA",
-    "Corriere della Sera"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-19/n-2026-12-19-18daff4b.json"
-  },
-  {
-   "id": "n-2026-12-19-ee2dc46d",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Il senatore che tutti temono: le audizioni al Senato",
-   "summary": "Un senatore statunitense è al centro di audizioni al Senato per accuse di violazioni del controllo degli esporti e sicurezza nazionale.",
-   "date": "2026-12-19",
-   "ref": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vNUlBUllmb3BoaVBCTW1VbVJRNVFXRVRVai1vMzZkLVlDYmluZ1ljSVJ6VGQtN0VuN3N5Y042MjNOOUh5QkhFaEpQclhGZndmeU96TTRjX2ZFQ1VGbVhyVTVxUkRxMGpOZ1p3emhoWmtFY0toc1pSNlhOZDBfZw?oc=5",
-   "headline": "Il senatore statunitense che tutti temono alle audizioni",
-   "srcs": [
-    "Il Post",
-    "Yahoo Finanza"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-19/n-2026-12-19-ee2dc46d.json"
-  },
-  {
-   "id": "n-2026-12-19-9096c4e1",
-   "kind": "passione",
-   "mode": "scoperta",
-   "title": "I vulcani: la Terra che respira sotto i piedi",
-   "summary": "Scopri perché i vulcani non si sentono, come si formano e quali sono i più famosi in Italia.",
-   "date": "2026-12-19",
-   "ref": "topic:vulcani:2026-12-19",
-   "headline": null,
-   "srcs": [],
-   "topic": "vulcani",
-   "chapters": 4,
-   "file": "contenuti/2026-12-19/n-2026-12-19-9096c4e1.json"
-  },
-  {
-   "id": "n-2026-12-19-2c293521",
-   "kind": "fede",
-   "mode": "parola",
-   "title": "Giovanni, il figlio della fede",
-   "summary": "La nascita di Giovanni il Battista è un segno di Dio che supera le leggi della natura e ci invita a credere con gioia.",
-   "date": "2026-12-19",
-   "ref": "bibbia:Lc 1, 5-25:2026-12-19",
-   "headline": "Lc 1, 5-25",
-   "srcs": [],
-   "topic": null,
-   "chapters": 5,
-   "file": "contenuti/2026-12-19/n-2026-12-19-2c293521.json"
-  },
-  {
-   "id": "n-2026-12-19-0a44937f",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Perché i regali incartati male fanno bene",
-   "summary": "I regali incartati male possono essere più apprezzati perché stimolano la curiosità e la fantasia.",
-   "date": "2026-12-19",
-   "ref": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MMEdOZDFPWEthMm55cmFVSzJYTXp2Q1RvNU81TThuWUN3YWZBRUMtLUozY2ZUMl9vcGJWMnNjVnR1QjgwZVc0SDRCdnBjRUZ4LU5ER2xhY25KQ1JROTRrUnlibU9PQQ?oc=5",
-   "headline": "In difesa dei regali incartati male",
-   "srcs": [
-    "Il Post",
-    "Fanpage"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-19/n-2026-12-19-0a44937f.json"
-  },
-  {
-   "id": "n-2026-12-19-923a07b4",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Milleproroghe 2027: cosa cambia e perché",
-   "summary": "Il Milleproroghe 2027 blocca gli aumenti delle multe, proroga la carta d’identità cartacea fino al 2027 e introduce nuove misure per i medici e i servizi sanitari.",
-   "date": "2026-12-19",
-   "ref": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2N0RDFsLW9ReTJyWkdGbTlIa3RwelNuSWdsWExWcVY1ZnF6aUlhNzVZbFl0M1VSR3M4TzBpR3pNelg1dV9RclJRZkJfYWc4cXRVckhKeHR0VW9yVmh1UWU5NUtERFA2UHQ3YkE0U1M0WnNSVzlUdVJJanI1a21meXVSbTBodXZrbERtbEpUYkkzY002?oc=5",
-   "headline": "Milleproroghe 2027, carta d’identità cartacea e multe: tutte le novità in arrivo",
-   "srcs": [
-    "QuiFinanza",
-    "Il Sole 24 ORE"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-19/n-2026-12-19-923a07b4.json"
-  },
-  {
-   "id": "n-2026-12-19-a56cd240",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "La Banca del Giappone alza i tassi: cosa significa",
-   "summary": "La Banca del Giappone ha aumentato i tassi di interesse al 1,50%, il livello più alto da 31 anni.",
-   "date": "2026-12-19",
-   "ref": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSDFYcDlpLU9PQy1pX1dWcEVFemVIVmdzd0VHSEtOa19hNTdXeTQ1SzJWWVUxVkstZWtNQ3lhWXFway16Vl8tRVloZVptMGxvUUFNRTBPaE1Qa0JaYkl1aFFNTHp6aHNPS2FWRjlqa2hNSU1NalAzV2hidUpXZzAxMVJDTjJVaUpya1pQLVRBS1NtRkVUNldNeDdwWUlUUzJKU3pIczBYTHRlSzczUEh1OGkyeFYyZnlHNWhfdTU4QVhtRXNJVjdJZWE1Z29RMTh1VmVucG5SLTM3MmF2NWRWVA?oc=5",
-   "headline": "Bank of Japan alza i tassi all'1,50%, ai massimi dal 1995",
-   "srcs": [
-    "ANSA",
-    "Websim"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-19/n-2026-12-19-a56cd240.json"
-  },
-  {
-   "id": "n-2026-12-19-12dbb806",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Quando il telefono non è più un alleato",
-   "summary": "La voglia di non rispondere al telefono può nascondere un bisogno di pace mentale e una critica alla dipendenza digitale.",
-   "date": "2026-12-19",
-   "ref": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQW5sY08tQmttbWE5bWN4NERpUG9lOU51bFZkZDBweEVmUnRncGw3enZ2dzU5Ql9XNnVCWWZKWEhuemtPWG9SWEg5em9heHFYZC1xR29zRGJOWVJfOU9HWTlPS3Y0ZHIwdTBiLTJKb2tWZlFyeFdkOE16VkxMeEZ3cGFxMC1LTDV3eDk1YjhyYnU1MlVEc3ZhdW5Oel9tVS1RLXhjN2FGSGZINHFla1h6WWhZd2dqZw?oc=5",
-   "headline": "Provi fastidio quando squilla il telefono? Ecco cosa si nasconde dietro la voglia di non rispondere a nessuno",
-   "srcs": [
-    "Studenti.it"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-19/n-2026-12-19-12dbb806.json"
-  },
-  {
-   "id": "n-2026-12-19-20aef059",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Roma, eventi natalizi e Cinecittà aperta",
-   "summary": "A Roma, Cinecittà ha aperto le porte al pubblico per tre giorni per festeggiare il Natale con mostre e spettacoli.",
-   "date": "2026-12-19",
-   "ref": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeU1iZ0FJbXZSeG5QUC1UVVhIZ1c2b08tc2UyMFUxeWx5cGZsSnllU1VwNXRETjh3Wkxaa2ZHNEI3YUhaUUVwbHl0S3kxNFNLV0lXUHZEMGo1Mmd6b05GNFlHTlZvWkVUenJBb0ttVTBISjBxMFBFS2FVVVZPZVdKUXlZaDhwMmp3b3M2UkFxenA5Q1pxVUdBSnhMUW00OF9MN1Rpci00a1ltNXNjN0pBUFB5Vk9xS0kwS2hfVzd5SHhYTHfSAbcBQVVfeXFMUGpjQ3B6S1kzVUtxbzlHYUM0OEpldmwwRlFYNHV5R05mWWttTk83TWNEbGhkZUtCdG9fbUdVdGZFMUpicmN3Yko2V0lVdUdNaU9fQ1BPVnZSTUlURVZJc1hDWlRTZUtpSzRBTEtYcXJSUk9TUXBoNnlGUjNPV21ydUVmN19IWmY2OVNfa3dFR3FqVjZrTDZISmlOMHNBazBYUmEyNDVTS1hjTklLclRydkZYNmxIX24w?oc=5",
-   "headline": "Roma eventi weekend. Cinecittà aperta, Lo Schiaccianoci all'Olimpico e il mercatino natalizio alla Gnamc",
-   "srcs": [
-    "Il Messaggero"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-19/n-2026-12-19-20aef059.json"
-  },
-  {
    "id": "n-2026-12-20-4cae4843",
    "kind": "notizia",
    "mode": "full",
@@ -972,8 +810,155 @@
    "topic": "economia-comportamentale",
    "chapters": 4,
    "file": "contenuti/2026-12-29/n-2026-12-29-34ea683c.json"
+  },
+  {
+   "id": "n-2026-12-30-a7da6159",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Capodanno 2027: l'Italia si accende",
+   "summary": "Il 31 dicembre 2026, Roma e altre città italiane si preparano a festeggiare il Capodanno con eventi, strade chiuse e misure di sicurezza.",
+   "date": "2026-12-30",
+   "ref": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkJ1UC1mMk0xQWdfWUZYcUpmODlKN1BlR2h1VW1IQjJQRkpPWlRpWUY2ZTl3QXZza2tvcldJR3VkcEdHS2w1ckpkc3EtUzdPSk50NWVkM0sxakhZR2dQZlctZlplNUhxWG9KXzRqdVloMm1La0t0TW9LaDV0SnpMU2dUS0EwLThh?oc=5",
+   "headline": "Capodanno a Roma: eventi, trasporti e strade chiuse. Tutto quello che c'è da sapere per il 31 dicembre",
+   "srcs": [
+    "RomaToday",
+    "Newsrimini"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-30/n-2026-12-30-a7da6159.json"
+  },
+  {
+   "id": "n-2026-12-30-b5d3f88f",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Hacker rubano il codice di due versioni di Gemini",
+   "summary": "Gli hacker hanno rubato il codice di due versioni del modello di intelligenza artificiale Gemini di Google, un evento raro per un gigante tecnologico.",
+   "date": "2026-12-30",
+   "ref": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTk5YUTlmRFhDSUlKT0NXSEpJT3pESklCMV9zeENPa2JhR3AyeVU1cFFUQTB2enNsUmo1d0lKd0xieG41X0J6eEtOUEliX2tsQko1TEZ3bkRNZHdVWmJKa1ZBMFZCOVRGYTdYRnktVEN3WlFMUXJ0WERJYkhhU1B0X1B2VGRuYS0xVXY3RFVKVmxzMkttNmxNX0pVdVRnaGs?oc=5",
+   "headline": "Gli hacker hanno rubato a Google il codice di due versioni di Gemini",
+   "srcs": [
+    "Il Sole 24 ORE",
+    "DDay.it"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-30/n-2026-12-30-b5d3f88f.json"
+  },
+  {
+   "id": "n-2026-12-30-55587796",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Una ragazza morta in casa a Bologna",
+   "summary": "Una giovane è stata trovata morta in casa a Bologna, con il corpo in parte carbonizzato: si indaga sull'omicidio.",
+   "date": "2026-12-30",
+   "ref": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUGpQV0dtT3Z3OUVuWDBnT09fWWpxa19CMkZjV0U0U0JWTDRjSXdMMWhTU0dMUVh6M0FnZGJZU0k5eHVZQ1dGMFVLYVF3Nmt4MEQ1aEhIOWNuVndrcEtNTkdOVjRjU1hOSjl6VVR6UTdqUjNrZ0lHSWVqdzk5QXpTNFh0dWVjRmhHanExTnVhT3l4Y3k1a194V1FlNnFQN2FtUjZRMWptYzhUc3FNU05EVlh4Vk5ZMUpZamJFNFdBTkxJSGVtaV9CVTNjbjY0cFRFSHJNMnNrbFBaQQ?oc=5",
+   "headline": "Ragazza morta in casa a Bologna, ipotesi omicidio",
+   "srcs": [
+    "ANSA",
+    "la Repubblica"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-30/n-2026-12-30-55587796.json"
+  },
+  {
+   "id": "n-2026-12-30-a4dbb51e",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "La Costituzione: il patto che ha cambiato l'Italia",
+   "summary": "Una legge fondamentale scritta nel 1948, che ha dato forma alla Repubblica italiana e ha stabilito come vivere insieme.",
+   "date": "2026-12-30",
+   "ref": "topic:costituzione:2026-12-30",
+   "headline": null,
+   "srcs": [],
+   "topic": "costituzione",
+   "chapters": 4,
+   "file": "contenuti/2026-12-30/n-2026-12-30-a4dbb51e.json"
+  },
+  {
+   "id": "n-2026-12-30-be639761",
+   "kind": "fede",
+   "mode": "parola",
+   "title": "Il bambino, il Tempio e due vegliardi",
+   "summary": "Nella Messa di oggi, Gesù viene presentato al Tempio da Maria e Giuseppe, dove è riconosciuto da Anna, una profetessa che lo annuncia come Messia.",
+   "date": "2026-12-30",
+   "ref": "bibbia:Lc 2,36-40:2026-12-30",
+   "headline": "Lc 2,36-40",
+   "srcs": [],
+   "topic": null,
+   "chapters": 5,
+   "file": "contenuti/2026-12-30/n-2026-12-30-be639761.json"
+  },
+  {
+   "id": "n-2026-12-30-69d40831",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Trump, la Dottrina Donroe e la Cina su Taiwan",
+   "summary": "Un raid Usa su Cuba potrebbe essere un gesto diplomatico verso la Cina, che vede in Taiwan un'opportunità strategica.",
+   "date": "2026-12-30",
+   "ref": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNck1pSGtwVWp6eVNaOG5HeW5WdjVXVUltY21ZblBHUHRhd01KV1N5ckVPTGJFdGxuOFN2Rlo3ck5vLVlaYmNUdEkyY0tkS1ZncU5UdlJOYmJ1OFRQTm40bXFWcmVNdk14RWRyNlExQUwwUnhna2t4M0dEMXRvNmNKb0N5UzQ1cnY2OG9oT2tDYkNMd3RTNmh0YlB3?oc=5",
+   "headline": "Trump e la Dottrina Donroe: un regalo a Xi su Taiwan?",
+   "srcs": [
+    "Il Fatto Quotidiano",
+    "Sky TG24"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-30/n-2026-12-30-69d40831.json"
+  },
+  {
+   "id": "n-2026-12-30-5cfc3a73",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "L'immagine di Niccolò Guidi nel calendario dell'Asi",
+   "summary": "L'immagine di Niccolò Guidi, scelta come immagine del calendario dell'Agenzia spaziale italiana, racconta come la fotografia possa diventare un ponte tra scienza e emozione.",
+   "date": "2026-12-30",
+   "ref": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOemRwbklrTFB6ZF9TV1pYX0FfWTlFTVZ6ajJiSGN1WWpMcVlOaGJ1V2NpYmsxUlItVVd3V1V5RjZfRlc3Vm55eW8zSTBPRlp5WS13X0lhMUN4UHZaYnpYWDRlVXc5U2xkVTNvUHdtNXFaRWw4d2FxaUpJNFBlYVFvWmhnWDVZMlZUSzI4UVFfNElqN2d1aVpqQ2J4R29ETUNzcVNEODBfQngtWEM1cm5qRFVFbk4wRkpwTFZ2Zkx3bnVmckhyNXVEZ0RmajVQMENjeFVLSmJwazFiVTNtcVI3bTUwNFlkTU5CcFA4MmJ6TGtUd0RxSEFoSFQtU0k3a0xmaE1ZT0xTYlM5TmdBM21xQUpyMlhXMm5feU9DNlQ0QzJPRmFpdkxEbEtQNlpPXzRDTldIQ1NhLWhnUnRuNmcyRURjd01jQWliSXFjUll6TjdrR0pKQTNkZnQtckpTZWc2c0HSAecCQVVfeXFMTllmdklOcHNyQXF1Y0lCZWhUMkVJR25UQURPX0oyOTdNNzNjMnZVa0tNRkFmNnkxM292YkdHNlM2UFlnbGtQM0lYVHVvNmtNNUU3Vk9OV1ZqQzB3WTRJM29NN19IYUJFMU84cUM3NnBoMTdGSmlXWFgwdjhBd3JxcUxBZU4xYms5al9ZeUoxZ2tFNTZaeUw0QzRWQzR5Mk91Tk9fOE8wbWU2cWFBZWRGVlZoWEdzQkZDU1dCMDliNTdxZ2ZRb0hESndkRHVHdjg5eWI1Z0hkV190c3U5WnpVVmVIVzBiNVY1eUV1WkItNEVFVDhMVzhtRTRYUWZjaU9YcVYxdFR5QkhxclFoSE51UTdLQzM5OXRhTS1NUk9jNzkyVjM0UWpCZEZTVVBpMUNCdGp4aDRhOUhJLWRjV0dSTTNSUzd5T3Q4T1c0MDVqcG5DQzk4eWw1SXRHemRpdE9RMURDdzNCcmc?oc=5",
+   "headline": "Astro-fotografia, l'immagine di Niccolò Guidi scelta nel calendario dell'Agenzia spaziale italiana: «Ho due figlie, la più grande già riconosce la Luna e le nebulose. La porto con me»",
+   "srcs": [
+    "Corriere del Veneto",
+    "Polesine24"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-30/n-2026-12-30-5cfc3a73.json"
+  },
+  {
+   "id": "n-2026-12-30-f41ea9a9",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "Due studenti hanno hackerato un'antenna Starlink",
+   "summary": "Due studenti hanno scoperto un modo per accedere a un'antenna Starlink da remoto, un evento mai successo prima, e SpaceX ha premiato loro 100mila dollari.",
+   "date": "2026-12-30",
+   "ref": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/antenna-starlink-hackerata-per-la-prima-volta-da-remoto-da-2-studenti_36e60bfb-f1ce-4ef0-b654-029c501c69f2.html",
+   "headline": "Un'antenna Starlink hackerata per la prima volta da remoto",
+   "srcs": [
+    "ANSA",
+    "Il Sole 24 ORE"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-30/n-2026-12-30-f41ea9a9.json"
+  },
+  {
+   "id": "n-2026-12-30-0c942359",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "La fine di Alessandro Falciai",
+   "summary": "Alessandro Falciai, ex presidente della Monte dei Paschi di Siena, si è tolto la vita a Roma, lasciando due lettere per spiegare il suo gesto.",
+   "date": "2026-12-30",
+   "ref": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWmNjZmV5cHFYQlpEVk1Id281QVNpV0JOd3JIc2V4QmwzMWVqOFp4Q09GZ0VTUlY5MVhfZ05WV3RsTGpNVm9lM29lR3RLWWlYQWNFZ18tQnVOb0RmYU54dXJWUkNOZXRSWHdYaGpCUzNKV3hwU0pmMTFyVVl0b0daWDBFWXdoMF9PVlU0Q1RwY1dFSDcyUS1yR3FHbGtqY002dE5HZHYyZmJfOVJI?oc=5",
+   "headline": "Alessandro Falciai, trovato morto a Roma l'ex presidente della Monte dei Paschi di Siena",
+   "srcs": [
+    "RomaToday",
+    "Il Sole 24 ORE"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2026-12-30/n-2026-12-30-0c942359.json"
   }
  ],
- "aggiornato": "2026-12-29T06:56:08.705780+00:00",
+ "aggiornato": "2026-12-30T08:29:46.306893+00:00",
  "modello": "qwen3:8b"
 }
