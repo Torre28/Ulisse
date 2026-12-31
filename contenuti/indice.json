@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-20-4cae4843",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "L'allarme su una 'Chernobyl dell'IA'",
-   "summary": "Un ricercatore di Google ha lasciato il lavoro e avvertito che lo sviluppo dell'IA potrebbe diventare un pericolo simile a Chernobyl.",
-   "date": "2026-12-20",
-   "ref": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWGVxMEJsN3VCUkgwMk1uaVRJM2dxMGZ5NVpLZzhwbVJhTGhfQVJKY3dLWVVGbDhfbDBmczd0N2JPcDBVaFpJT2tKOVRMV3o2bC1MWGNYOUFibmNaVl9zMTZtM05xaDVwVURNY3g5VWNNdWJXS3dtd2tSRlhmX0pzQXQ0RUI5UU5CRTRwSXV6RHZrNHZvN3F1b1JVTmVNbGozMkRncXhJU2p5bms3X1Z1NXAweWsxeXpTTlUtUjFNUktmNG1NUkNrYXRUVGRxZzF6N1hBTzFaeTlUUzZZMm8zeGdIeFpUQXPSAewBQVVfeXFMUGpnX2F4a0lzOXZjemg2M0hwdXhHV1c3NENCcTlNM1ppdUJaQVNETlpKaV9YWUh5M1pmQ05YUW50RS1QQTlpSnIxUm1BVVJ3eVdvbThiWEpQRGhLdDluclZYMWFkX2JLOGU5cGk4cVZqaE1XWjAtcEJzUmgwVVp0Q1ZSVzNaSE5oTU9EREZBTlJyVWV1TGk1YkJiNmFfb090THMtWDhZUHY5S2ljVE5USzZ0THZjbWg4VjNLLVNvUFJhcm5tLUs1QWNjUGpNcFRPSUtkbVN1N1JmNEdDd1dYX29QVXVUN2FLVHFSTVE?oc=5",
-   "headline": "Ricercatore di Google si dimette e lancia l'allarme su una possibile 'Chernobyl dell'IA'",
-   "srcs": [
-    "RaiNews",
-    "ANSA"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-20/n-2026-12-20-4cae4843.json"
-  },
-  {
-   "id": "n-2026-12-20-480361c0",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Bisio e Siani a Verissimo: una lezione di veneto e un film che torna",
-   "summary": "Alessandro Siani e Claudio Bisio tornano a parlare di cinema e dialetto durante un'intervista a Verissimo, mentre il loro film 'Bentornati al Sud' fa parlare di sé.",
-   "date": "2026-12-20",
-   "ref": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRDQtQS1vVl9pSTBCdUROY2VtTE45T0ZFZ2pnWGZpVFFlQWpwM0M4NlBtOUx3WmFtNHZ1SzhVOXU2b3ZPYkZjTXZEWkpWeWVaOVhpekNTVlFVeXY2RnZRaV9KNkpZTGgxQ0hTRE02N2ZuZWdXWlUtQ0U4Qko4SjlBQ3RIQzRRT2h1Q3hXR3hnMHB6WHZMVnNRdndXUXd2amZodXoydWlIOER5cjRiM2FJYk5OQ2puS1k4ZzlWSlF6QVpXS2lpMDkyMdIBaEFVX3lxTE0xUWc1dmhVVVFtaDZMbnhPcFk1dVlNY3FrNkxnX2swMlQ4UFM4UmpFREs0aTlWSmtXTElaQzFwZXNkTEdVTmFyYU8zR0YtckRqY3RRSjg3aHJJUlRnYTBjZlZCaGwtRVRW?oc=5",
-   "headline": "Alessandro Siani e Claudio Bisio a lezione di veneto da Silvia Toffanin",
-   "srcs": [
-    "Tgcom24",
-    "La Stampa"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-20/n-2026-12-20-480361c0.json"
-  },
-  {
-   "id": "n-2026-12-20-289a6453",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Influenza e Covid: un aumento preoccupante",
-   "summary": "Influenza e Covid stanno aumentando in parallelo, con numeri preoccupanti in Italia.",
-   "date": "2026-12-20",
-   "ref": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVEpRZ2k4azAxd2xQNmNSOVdOdlpPY29aSHZwS0dCNkhHTWtHbFJjSDVnSjVPazhuTGcwZUEtX0FiS0lsa3ZfbF9nTTFsSG1nYWxqU3pFRmhfSk0zMnVIX1Blek1NU1hZR3I3c3dnMXBJNmlLVWNpQTBKaFozSEkxb2pSRE52Z3diUFRIbE5ycnYxclVwWEtHRVFmY19fTVBWR0sxdkpJY2s3V2JlU1NqQ1N6alE2eGRON1RyN3pUbTlfWE00UkxfeWVkLTd2amJNNXh3a0I1UkN5by1pc19KYk5ZVjFoZjJXWDltZGE3NVNwNndoUHU1NzlB0gH_AUFVX3lxTFBiR19iZHdWOEhMeU9NWDRhaFRmeW9QbEVuSUdtdlFmWUZSZDZGVVdlekxBWjF3amp6U2ZtNUJLWEhfNDg1N0cyaFg2MkRVa05EbjlyRGZGRWpiYld1bVBqUHBWOVhteklicDRjd2M2MjFSNmQwMVk4Z1hya2dSUnRsZXpJM1ZPREpVMjNSRkhGZWQxZjNMVVJiaVkycDlrTVRtRXA4SVItOS04cGpZTnlYbFB6eVR6cXdNTU9aZnEzS3RNeW96amZUWXNqOVBvT2taNmtYX2t6SnFydXNqWWNEeGdvcVdqb3dmekJ0N05KMm1tLXJHVkNfS1hEMFUtQQ?oc=5",
-   "headline": "Influenza, crescono le infezioni respiratorie: 670mila casi in 7 giorni. Il Covid corre",
-   "srcs": [
-    "RaiNews",
-    "Quotidiano Sanità"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-20/n-2026-12-20-289a6453.json"
-  },
-  {
    "id": "n-2026-12-21-6e914165",
    "kind": "notizia",
    "mode": "full",
@@ -957,8 +906,26 @@
    "topic": null,
    "chapters": 3,
    "file": "contenuti/2026-12-30/n-2026-12-30-0c942359.json"
+  },
+  {
+   "id": "n-2026-12-31-c734191e",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Bombe prima della tregua: guerra, negoziati e il ruolo di Trump",
+   "summary": "Nel 2026, dopo mesi di guerra, Ucraina e Russia hanno un accordo di tregua, ma i bombardamenti continuano e si parla di nuovi negoziati tra Putin e Trump.",
+   "date": "2026-12-31",
+   "ref": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/ucraina-bombe-prima-della-tregua.-trump-sente-putin-nuovo-round_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
+   "headline": "Ucraina, bombe prima della tregua. Trump sente Putin: 'Nuovo round di negoziati a gennaio'",
+   "srcs": [
+    "RaiNews",
+    "ANSA",
+    "Open"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2026-12-31/n-2026-12-31-c734191e.json"
   }
  ],
- "aggiornato": "2026-12-30T08:29:46.306893+00:00",
+ "aggiornato": "2026-12-31T05:35:40.332311+00:00",
  "modello": "qwen3:8b"
 }
