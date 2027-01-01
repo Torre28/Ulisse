@@ -1,70 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-21-6e914165",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Guerra totale: rischio crescente",
-   "summary": "Un rischio di guerra totale cresce per via di tensioni tra Russia e Occidente.",
-   "date": "2026-12-21",
-   "ref": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmU0d2N6dWxpWUZmUWhJR0VFS3cxcmk5d2lKSzAtTXk4OExqSV9Lb1FmVkJzMzZyYlM4NnZYOHdJUU5ySld6Z2QtcC1ZZ0Y0YnU4YXNvQl9kWFdTZGpCYVZKVS1laWFqTlNIcDBsNFo4Q3ZVREJRMzZqWlpYemx3dTJmQlU1NGIyWkVxLVNtQXlJbXdyU05Rbw?oc=5",
-   "headline": "Cresce il rischio di una guerra totale",
-   "srcs": [
-    "la Repubblica",
-    "HuffPost Italia"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-21/n-2026-12-21-6e914165.json"
-  },
-  {
-   "id": "n-2026-12-21-debe3781",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Quando il presidente incontra il Papa",
-   "summary": "Il presidente Sergio Mattarella ha partecipato a sorpresa alla messa del Papa ai Parioli, un momento che ha suscitato interesse per il rapporto tra Stato e Chiesa.",
-   "date": "2026-12-21",
-   "ref": "https://www.ansa.it/sito/notizie/politica/2026/12/20/leone-messa-ai-parioli-a-roma.-mattarella-a-sorpresa-in-chiesa_5fcec0f2-fe34-4e95-a1fa-7447b5f37657.html",
-   "headline": "Leone, messa ai Parioli a Roma. Mattarella a sorpresa in chiesa",
-   "srcs": [
-    "ANSA",
-    "Sky TG24"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-21/n-2026-12-21-debe3781.json"
-  },
-  {
-   "id": "n-2026-12-21-9d4c0424",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Conversioni religiose in India: una legge che cambia",
-   "summary": "In India, il Karnataka ha modificato la legge sulle conversioni religiose, eliminando una norma che rendeva il cambiamento di fede un reato.",
-   "date": "2026-12-21",
-   "ref": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUThvVEVkdGhRYXhnOVhYdURLSFhtQ0F1eGdEV2FhOF9sM3Ztd1RPOEo5UUpUX3lvS082X3pXYVhXeVJSdE9yX1BkQTNSRlN1WFhrWklmTFdrWm9mSWNtVWJVZDFCOU1zT1A4UVQzWmE4VjMtTlFqdGtJNDJ0bzJqUUJtSzU3UDFDbGZIYWJydXdsNHgyNUFPdFYxRkFfQW1LLTV2cDdDZFFMSnNpQkhV?oc=5",
-   "headline": "India, il Karnataka rivede la legislazione sulle conversioni religiose",
-   "srcs": [
-    "Vatican News"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-21/n-2026-12-21-9d4c0424.json"
-  },
-  {
-   "id": "n-2026-12-21-95b5c964",
-   "kind": "passione",
-   "mode": "scoperta",
-   "title": "Guarda il cielo e trova la Via Lattea",
-   "summary": "Scopri come osservare il cielo senza telescopi e impara a riconoscere le stelle, i pianeti e Plutone.",
-   "date": "2026-12-21",
-   "ref": "topic:astronomia:2026-12-21",
-   "headline": null,
-   "srcs": [],
-   "topic": "astronomia",
-   "chapters": 4,
-   "file": "contenuti/2026-12-21/n-2026-12-21-95b5c964.json"
-  },
-  {
    "id": "n-2026-12-22-48211c62",
    "kind": "notizia",
    "mode": "full",
@@ -924,8 +860,59 @@
    "topic": null,
    "chapters": 7,
    "file": "contenuti/2026-12-31/n-2026-12-31-c734191e.json"
+  },
+  {
+   "id": "n-2027-01-01-4b0eb43c",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Cuba e gli Stati Uniti: tensioni e dialogo",
+   "summary": "Trump annuncia un'evacuazione degli americani da Cuba dopo un attacco Usa, mentre Cuba risponde con tensione e preparativi militari.",
+   "date": "2027-01-01",
+   "ref": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oYWpxc0JhVl90aDAwNlUtVXVzckVEMHB6SzktOHhmM2prMnFYZk5pc01qN0NhTFgwYkxtdS1YUjEwSjFPbk1GZHhnbE9CczJkYml0QWlIeVJpdmtnSTlEeE5TMFpqbE1uRUFyaVZIUzBTZw?oc=5",
+   "headline": "Cuba, Trump: 'Lavoriamo a evacuazione'. Soldati cubani a L'Avana",
+   "srcs": [
+    "Sky TG24",
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2027-01-01/n-2027-01-01-4b0eb43c.json"
+  },
+  {
+   "id": "n-2027-01-01-3fba0c9d",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Cuba e Usa: un confronto che ripete la storia",
+   "summary": "Cuba e gli Usa si confrontano di nuovo, come nel passato, con rischi di tensione e scontri.",
+   "date": "2027-01-01",
+   "ref": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUWlIWFBWS0RvRnBiVGlwMXVrOXoyazdsLXpPQUMybnpCdDhWSmZtb001MmJVVGZnLTlGdWxJSUIyUlBYWUFpWlNZYnJ4cHFPdUlBTjFTYlozdEx0Smc3TDF3d2pBcnVYQ2dPVS1WVkE5UTJQMlJoY2dyanpkNTQ4OGN3VVZkUl9IVTBtZUo4UFNpOW0zWlVMd010SjlFTUE?oc=5",
+   "headline": "Cuba: CIA esclude rischio droni per gli Usa, Tajani invoca \"transizione democratica come in Venezuela\"",
+   "srcs": [
+    "Il Fatto Quotidiano",
+    "Corriere della Sera"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2027-01-01/n-2027-01-01-3fba0c9d.json"
+  },
+  {
+   "id": "n-2027-01-01-7cbd122b",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Valanga in Kashmir: una tragedia in un conflitto antico",
+   "summary": "Una valanga ha colpito un villaggio nel Kashmir, causando decine di morti e dispersi in un'area segnata da conflitti di lunga data.",
+   "date": "2027-01-01",
+   "ref": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/valanga-su-villaggio-nel-kashmir-in-india-il-governatore-temiamo-60-morti_e571c537-f8ff-43b4-a269-de975e5003c4.html",
+   "headline": "Valanga su un villaggio nel Kashmir in India, 28 morti e 60 dispersi",
+   "srcs": [
+    "iLMeteo.it",
+    "RaiNews"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2027-01-01/n-2027-01-01-7cbd122b.json"
   }
  ],
- "aggiornato": "2026-12-31T05:35:40.332311+00:00",
+ "aggiornato": "2027-01-01T07:17:22.083573+00:00",
  "modello": "qwen3:8b"
 }
