@@ -1,85 +1,6 @@
 {
  "items": [
   {
-   "id": "n-2026-12-22-48211c62",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "Il Campo Largo trova un accordo",
-   "summary": "Dopo mesi di tensioni, il Campo Largo ha raggiunto un'intesa sul programma politico, con un sostegno all'Ucraina e nuove regole sulle tasse per gli ultra-ricchi.",
-   "date": "2026-12-22",
-   "ref": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma-sintesi-per-litalia_e11ae75e-44d3-4648-b098-7846714b8904.html",
-   "headline": "Il campo largo trova l'intesa sul programma, 'sintesi per l'Italia'",
-   "srcs": [
-    "ANSA",
-    "Sky TG24"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-22/n-2026-12-22-48211c62.json"
-  },
-  {
-   "id": "n-2026-12-22-d7cf57c0",
-   "kind": "notizia",
-   "mode": "full",
-   "title": "I Neanderthal e i morti: un mistero svelato?",
-   "summary": "Un nuovo studio suggerisce che i Neanderthal non mangiavano i corpi dei loro morti, ma ne strappavano la carne per motivi diversi.",
-   "date": "2026-12-22",
-   "ref": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFJoR3kwX1FlMTZhMlhfeWIyTEpXdkVSTDEtVUt1RnRES21yVWhZakdMTl9sSkxnX2VXNy1ZNUhKN3ZfM1RkVUV5b0hJX2s0QjdaSnZObDdXX3o0NVptWWNxc3NNdWtkM2xjRTVodXhORzEzWmVJMlA2SUZRdHltSjhyMGJHTHdsNFJLR19QbDg2ZktoWHRoSVpLVVNDTmt0LWFMcmRsdDJfbV84ZmFQUEd5NEVjTmxCcFN3ZmhDR3Y?oc=5",
-   "headline": "I Neanderthal strappavano la carne dai morti, ma non per mangiarla (probabilmente)",
-   "srcs": [
-    "Fanpage",
-    "Storica National Geographic"
-   ],
-   "topic": null,
-   "chapters": 7,
-   "file": "contenuti/2026-12-22/n-2026-12-22-d7cf57c0.json"
-  },
-  {
-   "id": "n-2026-12-22-39f3fbaa",
-   "kind": "passione",
-   "mode": "scoperta",
-   "title": "La Chiesa pensa all'economia: dalla Rerum Novarum a oggi",
-   "summary": "La Chiesa ha sempre parlato di lavoro, giustizia e bene comune: scopri come si è sviluppata questa dottrina e perché è importante.",
-   "date": "2026-12-22",
-   "ref": "topic:dottrina-sociale:2026-12-22",
-   "headline": null,
-   "srcs": [],
-   "topic": "dottrina-sociale",
-   "chapters": 4,
-   "file": "contenuti/2026-12-22/n-2026-12-22-39f3fbaa.json"
-  },
-  {
-   "id": "n-2026-12-22-e209ae7f",
-   "kind": "fede",
-   "mode": "parola",
-   "title": "Il canto di Maria: un inno alla fede",
-   "summary": "Maria canta la sua fede in un inno che celebra la potenza e la misericordia di Dio, come esempio per tutti.",
-   "date": "2026-12-22",
-   "ref": "bibbia:Lc 1, 46-55:2026-12-22",
-   "headline": "Lc 1, 46-55",
-   "srcs": [],
-   "topic": null,
-   "chapters": 5,
-   "file": "contenuti/2026-12-22/n-2026-12-22-e209ae7f.json"
-  },
-  {
-   "id": "n-2026-12-22-8e2daa81",
-   "kind": "notizia",
-   "mode": "quick",
-   "title": "Abramovich e le sanzioni: un miliardario e la guerra",
-   "summary": "Un miliardario russo potrebbe aver aiutato il governo russo a evitare le sanzioni internazionali, aprendo nuove domande sulla sua collaborazione con il Cremlino.",
-   "date": "2026-12-22",
-   "ref": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVg2X1VuWjVONF9MR0VFVktjZ0ROTElzWlZhVFRUMUtOdFJXNzNFb1hvNldycFlMVEJVNkF6dkRKRXVDcjZEdTlLWFBNSzVhVXAxQXg1RTRvM3g0SE9ybWZ0NkZZcWlHbkFnVG5odFhiejhFcXJaVW82ZlBHOWhEdFl4U1VHU2NibzdtQm9RLTNXbnNBUlVXcGptbXFYS3Y0Qmc5NWQzcXFTUzNYMm5Vek1fTjNPUU5kWW1sdXFZakHSAcYBQVVfeXFMTkZlcXE2UnA3Nk1PV04xUmhyX3REX3VBQmYwaUpZMGloMXNMSjFwRC16OTd5QXMyWjRiOTA3SnNub1RDNnZ5bjhDaVRXYWd2YUJqTEhEb1lmdGRWVTc1MnpKWmNuVWE3SkU3MXZYNXp2N1lnQ0RVcGU2Rjd3SDlLcUpsbDlubTF4ek91SUJTS0x6TXdSVzZzLVQycWtrT1EzajZ0bGdUTnFReDZLWXRWR05odmZ0aXdIcnpSVXVYam1NcUdjM3FB?oc=5",
-   "headline": "Abramovich «ha aiutato il Cremlino a eludere le sanzioni alla Russia». Il ruolo chiave (e misterioso) del miliardario a cui Putin disse: «Zelensky? Lo distruggo»",
-   "srcs": [
-    "Corriere della Sera",
-    "la Repubblica"
-   ],
-   "topic": null,
-   "chapters": 3,
-   "file": "contenuti/2026-12-22/n-2026-12-22-8e2daa81.json"
-  },
-  {
    "id": "n-2026-12-23-c0b46c7a",
    "kind": "notizia",
    "mode": "full",
@@ -911,8 +832,121 @@
    "topic": null,
    "chapters": 7,
    "file": "contenuti/2027-01-01/n-2027-01-01-7cbd122b.json"
+  },
+  {
+   "id": "n-2027-01-02-8cabe464",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Trump attacca Cuba, Raul Castro rompe il silenzio",
+   "summary": "Trump ha bombardato un sito cubano, Raul Castro ha parlato per la prima volta da anni, e l’America e Cuba si preparano a un’altra guerra fredda.",
+   "date": "2027-01-02",
+   "ref": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU2FrREtTa2h1VU9DYWl5MUJkU3ZCYnhqM3pYRzd2RHVtdnM4TExKRURjeTFMNG9yVEE5T3k1Vk4weW9ycjFIWW1XRl9NT0hYSFp3UWJmYVc5dE54NHFIZmhpWklEZEFOZW0wZDd1SmlIUDVtU3JkMUFCc0xpUHppV2RmZFF6dHEteGpSeXZCaWtZWW9JenRHc0pfQTlTZW9nQlA0RDNsQkExVUVDem55OU9oRnpUSDd3SHR0dnJGYmE5VDNYVGJOeTg5Qm9NNnR1eHBnYUx1U3loSEdvZFBqN0ltTkFpTUxfdVdN0gHwAUFVX3lxTFBqRVQ3NDBTeTFjWkVEaDdQWGlBTzJLUGoydFZ2OXJqdnNHSDhLRnVOU3JzY1VTbEJkUnRWSThCeGVQR0tqcVVveFZsRkdxYzJXWkpEY1hlbnNqel9CT0hURjBBTzI4Rk44dWt4cFQzeUpZUHlaT2dFVUJSOGxsajMzekwwdWhva1ZCWnBsWFdDRFdKS1RaSjY5d2E2RlN3eDItMFRaNGhtZTlwSnBoeUlPTVBicjdwdzlBSUI4UVA1ODlJWTd1UnhZVnFtQVpNaFB1a005OThhMWNmUEFZYm50eEdEX2lHSjl4NElIUTc2dQ?oc=5",
+   "headline": "Usa-Cuba, l'attacco di Trump a L'Avana: le ultime notizie | L'Avana ammette: «In sito colpito venivano prodotti droni» ma «solo difensivi». Raul Castro rompe il silenzio: «Supereremo ogni ostacolo»",
+   "srcs": [
+    "Corriere della Sera",
+    "AGI",
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2027-01-02/n-2027-01-02-8cabe464.json"
+  },
+  {
+   "id": "n-2027-01-02-e70e1d56",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Una strage nel mare: migranti morti al largo della Tunisia",
+   "summary": "Un gommone di migranti è andato a sbattere contro una piattaforma petrolifera dismessa al largo della Tunisia, causando almeno 25 morti, tra cui bambini.",
+   "date": "2027-01-02",
+   "ref": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRHk4TEpBQ1dsYXpuNG5JQm9Zemd3MHdSNVVXelJBRVJRN2dVdWUxb0tXZkppQ0pWc3VRcmN0X0lsQ3NVSDFRZFJFaXpFaFJaS052NFlQenBCckE1cGtYdFBQQmZDSWtaTkk3M0o2akU2U0RGTGJzbTJoME1IQkFSWEd0M2VEMzJ1M0VGaWVkYlFQV1ZlclhTYmR5dTJKeU5iVHN3dVF6bUR2RV9LNk8tTnJhNllBYmdPbzZVcUJ0VzVOOW5zbGdRODhkOU5zN1ZCZXIyV3NsYWFlXzJVWlJUSTJxaHJpUQ?oc=5",
+   "headline": "Strage di migranti al largo della Tunisia: almeno 25 vittime, tra loro anche bambini. Il gommone ha urtato una piattaforma petrolifera dismessa",
+   "srcs": [
+    "Corriere della Sera",
+    "Open"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2027-01-02/n-2027-01-02-e70e1d56.json"
+  },
+  {
+   "id": "n-2027-01-02-eb71292e",
+   "kind": "notizia",
+   "mode": "full",
+   "title": "Aumenti del 2027: quando i prezzi salgono",
+   "summary": "Nel 2027 aumentano sigarette, pedaggi, Internet e bollette: scopriamo perché e come cambia la vita quotidiana.",
+   "date": "2027-01-02",
+   "ref": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHVtb2Z4ZUVsRHN4MGtxVm5pVFhiZXl0TV9QZWZ1OGZ0SGF1VFdnUEVEUWJnUlFzaEFMUmJ5bVFFZnlJem9BMWxhUjlyWWtUdzlaWTNhdFItTExLNDRxYWZvMWtIaWZrbzh5bHJtRWRiMVJEeWQtaXk1QVp3UzYxTkNuQ1hGUWxJaTlRZWhhVkhXUnVwWkZBMWFCem1mVnBLVjhOMkFB0gGkAUFVX3lxTE00WGI5bTM1UlgzRDdrRUZUUVNIcFA5QkdTZTlEYWpMeVphc1FxUG1BSHh3TzdoeHJIS3g4UnJVcERiSTB4N0t4bk5UWXJXYnlWcWNOSEZjdmNfZU15TzZQNkdPd2xCeEZ4WVNwb256MWhRQS03RjlnckNWdG1hcTlLSGhVcS1VUmZibENVX2Z0WHpfRmVJSk9aM1NOSFRmdmVSanRn?oc=5",
+   "headline": "Sigarette, pedaggi, trafori e Internet: tutti gli aumenti del 2027 da gennaio in poi, ecco cosa costerà di più",
+   "srcs": [
+    "Il Messaggero",
+    "Corriere della Sera"
+   ],
+   "topic": null,
+   "chapters": 7,
+   "file": "contenuti/2027-01-02/n-2027-01-02-eb71292e.json"
+  },
+  {
+   "id": "n-2027-01-02-a4519363",
+   "kind": "passione",
+   "mode": "scoperta",
+   "title": "Nascondi il messaggio: l'arte di crittografare",
+   "summary": "Scopri come i messaggi segreti si sono evoluti da Cesare a oggi, e perché proteggere le informazioni è importante.",
+   "date": "2027-01-02",
+   "ref": "topic:crittografia:2027-01-02",
+   "headline": null,
+   "srcs": [],
+   "topic": "crittografia",
+   "chapters": 4,
+   "file": "contenuti/2027-01-02/n-2027-01-02-a4519363.json"
+  },
+  {
+   "id": "n-2027-01-02-b79d894f",
+   "kind": "fede",
+   "mode": "parola",
+   "title": "Giovanni il Battista: una voce che non è la luce",
+   "summary": "Giovanni il Battista non è il Messia, ma annuncia Gesù come l'Agnello di Dio, la luce che salva.",
+   "date": "2027-01-02",
+   "ref": "bibbia:Gv 1, 19-28:2027-01-02",
+   "headline": "Gv 1, 19-28",
+   "srcs": [],
+   "topic": null,
+   "chapters": 5,
+   "file": "contenuti/2027-01-02/n-2027-01-02-b79d894f.json"
+  },
+  {
+   "id": "n-2027-01-02-36205a0a",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "La morte di Ettore Salvini e il lutto del leader leghista",
+   "summary": "La morte di Ettore Salvini, padre di Matteo Salvini, ha scosso la politica italiana e ha suscitato un cordoglio diffuso.",
+   "date": "2027-01-02",
+   "ref": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNF9OdTRaeWVHYjVNVXNibHdEdWhldEtkdkpqN0wzNHBIeU1aOWVqYV91UFNoWW9QX3gtZWVKMEloSXJNR0dXbTIxZUtNaDRkLUlpYlh5NFVNejViYWQwVGE5RXVTQUctVDRvSUVMNnBRTnFEMk9sd1JERkxzbTJWQzVvSkkwOW9DV05mVlgwaEc?oc=5",
+   "headline": "È morto il padre di Matteo Salvini, Ettore: aveva 81 anni. Sui social il ricordo del leader leghista",
+   "srcs": [
+    "Il Fatto Quotidiano",
+    "Sky TG24"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2027-01-02/n-2027-01-02-36205a0a.json"
+  },
+  {
+   "id": "n-2027-01-02-4660fc16",
+   "kind": "notizia",
+   "mode": "quick",
+   "title": "La guerra tra Usa, Israele e Iran",
+   "summary": "Nel 2027, il presidente Usa ha dichiarato di aver attaccato l'Iran, mentre Teheran risponde con missili contro Israele e altri paesi del Medio Oriente.",
+   "date": "2027-01-02",
+   "ref": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/trump-abbiamo-attaccato-liran.-nel-mirino-la-guida-suprema-mojtaba-khamenei._2b47a11f-84c8-426a-a446-0a3c81645f10.html",
+   "headline": "Trump: 'Abbiamo attaccato l'Iran'. Dubbi sulla sorte di Mojtaba Khamenei. Forti esplosioni a Tel Aviv",
+   "srcs": [
+    "ANSA"
+   ],
+   "topic": null,
+   "chapters": 3,
+   "file": "contenuti/2027-01-02/n-2027-01-02-4660fc16.json"
   }
  ],
- "aggiornato": "2027-01-01T07:17:22.083573+00:00",
+ "aggiornato": "2027-01-02T09:57:48.990187+00:00",
  "modello": "qwen3:8b"
 }
